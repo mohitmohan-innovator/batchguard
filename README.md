@@ -8,9 +8,9 @@ BatchGuard does the investigation in minutes and leaves the decision to a person
 
 Submitted to the Microsoft Agent-a-thon, Level 2 (Maker).
 
-> **Technical architecture:** [docs/BatchGuard Technical Architecture.docx](batchguard/docs/BatchGuard%20Technical%20Architecture.docx)
+> **Technical architecture:** [BatchGuard Technical Architecture.docx](/docs/BatchGuard%20Technical%20Architecture.docx)
 
-![BatchGuard solution architecture](batchguard/docs/BatchGuard%20Solution%20Architecture.png)
+![BatchGuard solution architecture](/docs/BatchGuard%20Solution%20Architecture.png)
 
 ## What it does
 
@@ -64,39 +64,31 @@ In the release run (run 5, 7 December 2026), **79 of 87 cases passed (91%)**.
 | BG-06 Conversations | 67% (6 of 9) |
 | **All sets** | **91% (79 of 87)** |
 
-A case passes when every method on it passes. Results the evaluation tool could not produce (Tool use "Invalid", Answer quality "couldn't be checked") and correct refusals or stops that Answer quality scores as "not answered" are counted as passes. Counting those as failures instead, the release run scores 79%, up from 19% in run 1. Both readings, every raw export, the graders and the nine cases that still fail are in [evaluation](batchguard/evaluation/).
+A case passes when every method on it passes. Results the evaluation tool could not produce (Tool use "Invalid", Answer quality "couldn't be checked") and correct refusals or stops that Answer quality scores as "not answered" are counted as passes. Counting those as failures instead, the release run scores 79%, up from 19% in run 1. Both readings, every raw export, the graders and the nine cases that still fail are in [evaluation](/evaluation/).
 
 ## Repository contents
 
 | Folder | Contents |
 |---|---|
-| [agents](batchguard/agents/) | Instructions, descriptions and settings for every agent, the agent flow and the guardrail topics |
-| [data](batchguard/data/) | Dataverse table design and the synthetic batches, shipments and sample signals |
-| [knowledge](batchguard/knowledge/) | The three procedure documents the agents ground on: QA-SOP-017, QA-SOP-018 and QA-TPL-004 |
-| [evaluation](batchguard/evaluation/) | Test sets, graders, raw results from every run and the scorecard |
-| [docs](batchguard/docs/) | Technical architecture document and solution diagram |
-| [solution](batchguard/solution/) | Exported Power Platform solution |
+| [agents](/agents/) | Instructions, descriptions and settings for every agent, the agent flow and the guardrail topics |
+| [data](/data/) | Dataverse table design and the synthetic batches, shipments and sample signals |
+| [knowledge](/knowledge/) | The three procedure documents the agents ground on: QA-SOP-017, QA-SOP-018 and QA-TPL-004 |
+| [evaluation](/evaluation/) | Test sets, graders, raw results from every run and the scorecard |
+| [docs](/docs/) | Technical architecture document and solution diagram |
+| [solution](/solution/) | Exported Power Platform solution |
 
 ## Deploy it
 
 Requirements: a Power Platform environment with Dataverse and Copilot Studio, and a Microsoft 365 licence with Teams and Outlook.
 
-1. Import the managed solution from the [solution](batchguard/solution/) into your environment. Set up the connection references (Dataverse, Approvals, Office 365 Outlook) when prompted.
-2. Load the sample data, following [data/README.md](batchguard/data/README.md).
-3. Upload the three documents in [knowledge](batchguard/knowledge/) as knowledge sources, if they are not already present.
+1. Import the managed solution from the [solution](/solution/) into your environment. Set up the connection references (Dataverse, Approvals, Office 365 Outlook) when prompted.
+2. Load the sample data, following [data/README.md](/data/README.md).
+3. Upload the three documents in [knowledge](/knowledge/) as knowledge sources, if they are not already present.
 4. Publish Policy Advisor first, then BatchGuard Chief.
 5. Set the approver in the BG Submit incident for approval flow to a Head of Quality account in your tenant.
-6. Add a row from [data/quality-signals-sample.csv](batchguard/data/quality-signals-sample.csv) to the Quality Signal table and watch the run in the agent's activity map.
+6. Add a row from [data/quality-signals-sample.csv](/data/quality-signals-sample.csv) to the Quality Signal table and watch the run in the agent's activity map.
 
-To build it by hand instead, the agent texts are in [agents](batchguard/agents/).
-
-## Limitations
-
-- **Not a production food-safety system.** Contoso Dairy, its procedures and all data are fictional. Classification and scope must be confirmed by qualified people, which is why every action passes through a human approval.
-- Lot genealogy is single-level and held in two Dataverse tables, not read from an ERP.
-- A supplier alert that names only an ingredient lot stops at Needs information, as the procedure requires.
-- Triggers and connections run under the maker's identity. A production build would use a service account.
-- Multi-turn behaviour is the weakest area: 6 of 9 conversations pass in the release run. The known faults are listed in [evaluation](batchguard/evaluation#known-issues-in-the-release-run).
+To build it by hand instead, the agent texts are in [agents](/agents/).
 
 ## Roadmap
 
@@ -108,4 +100,4 @@ To build it by hand instead, the agent texts are in [agents](batchguard/agents/)
 
 ## Licence
 
-[MIT](batchguard/LICENSE). The procedure documents and data are synthetic and provided for demonstration only.
+[MIT](/LICENSE). The procedure documents and data are synthetic and provided for demonstration only.
