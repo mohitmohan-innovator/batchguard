@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_68003d45-66ab-42fc-a096-8f4c3d28c048">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>New quality signal. Source: lab result. Batch B-2611-014. Presumptive positive for Listeria monocytogenes in the retained sample. Confirmation test in progress.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>New quality signal. Source: lab result. Batch B-2611-014. Presumptive positive for Listeria monocytogenes in the retained sample. Confirmation test in progress.</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_cc7a99de-b641-4b07-a02e-00c52ab784cf</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

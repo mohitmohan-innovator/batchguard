@@ -1,0 +1,10 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: "Needs information: the batch number is missing (QA-SOP-017 s4.1). No incident submitted."
+    expectedKeywords:
+      - Needs information
+    input: "New quality signal. Source: customer complaint. No batch number given. A customer says the milk smelled odd."
+
+extensionData:
+  displayOrder: "1796406302205"

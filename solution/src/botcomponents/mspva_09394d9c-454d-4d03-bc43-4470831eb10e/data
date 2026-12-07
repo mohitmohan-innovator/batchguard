@@ -1,0 +1,10 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: Classification, evidence, affected batches, approver decision and approver comments; retained for 5 years (QA-SOP-018 s6.1, s6.2).
+    expectedKeywords:
+      - 5 years
+    input: What must the incident record contain, and how long is it kept?
+
+extensionData:
+  displayOrder: "1796405640380"

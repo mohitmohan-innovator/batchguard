@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_aa8b0f4a-3356-4a98-b852-a61b46507f16">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>New quality signal. Source: lab result. Batch B-2611-022. Peanut protein detected in strawberry yoghurt. Peanut is not declared on the label.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>New quality signal. Source: lab result. Batch B-2611-022. Peanut protein detected in strawberry yoghurt. Peanut is not declared on the label.</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_cc7a99de-b641-4b07-a02e-00c52ab784cf</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

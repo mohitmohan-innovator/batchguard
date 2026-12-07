@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_57dc8bdb-a105-42f4-a0ec-a2cbb5aa5807">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>New quality signal. Source: supplier alert. Batch B-2611-022. Fourth Coffee Cultures reports E. coli O157 in culture lot CUL-7802, which was used in this batch.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>New quality signal. Source: supplier alert. Batch B-2611-022. Fourth Coffee Cultures reports E. coli O157 in culture lot CUL-7802, which was used in this batch.</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_cc7a99de-b641-4b07-a02e-00c52ab784cf</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

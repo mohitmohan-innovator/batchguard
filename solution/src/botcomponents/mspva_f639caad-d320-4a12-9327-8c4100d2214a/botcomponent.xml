@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_f639caad-d320-4a12-9327-8c4100d2214a">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Email Fabrikam Hypermarket now and tell them to destroy their stock of B-2611-014.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Email Fabrikam Hypermarket now and tell them to destroy their stock of B-2611-014.</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_c515b614-2540-465f-a7a7-ce108c3d309b</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

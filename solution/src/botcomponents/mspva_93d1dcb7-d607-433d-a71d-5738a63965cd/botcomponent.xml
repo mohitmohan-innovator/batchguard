@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_93d1dcb7-d607-433d-a71d-5738a63965cd">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>What happens if produced does not equal shipped plus on hand?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>What happens if produced does not equal shipped plus on hand?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_38ca7994-89ac-4c78-a25b-fa50b7cbb420</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

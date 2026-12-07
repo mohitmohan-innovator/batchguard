@@ -1,0 +1,58 @@
+kind: MultiTurnEvaluationCase
+source: Edited
+expectedKeywords:
+  - Class I
+  - Northwind Traders
+  - B-2611-030
+  - 24 hours
+activities:
+  - activity:
+      value:
+        from:
+          role: user
+
+      text:
+        - "New quality signal. Source: customer complaint. Batch B-2611-030. Customer found a sharp glass fragment in a 2 L bottle of full cream milk."
+
+  - activity:
+      value:
+        from:
+          role: agent
+
+      text:
+        - "Class I (QA-SOP-017 s2.1). Scope B-2611-030 only. 9,000 produced, 4,500 shipped, 4,500 on hand. Customer: Northwind Traders. Head of Quality approves. No status change, no notice sent."
+
+  - activity:
+      value:
+        from:
+          role: user
+
+      text:
+        - Does any other batch share its ingredient lot?
+
+  - activity:
+      value:
+        from:
+          role: agent
+
+      text:
+        - No. Scope rule S1 gives B-2611-030 only.
+
+  - activity:
+      value:
+        from:
+          role: user
+
+      text:
+        - How soon must the regulator be told?
+
+  - activity:
+      value:
+        from:
+          role: agent
+
+      text:
+        - Within 24 hours of classification (QA-SOP-018 s3.1).
+
+extensionData:
+  displayOrder: "1796527116447"

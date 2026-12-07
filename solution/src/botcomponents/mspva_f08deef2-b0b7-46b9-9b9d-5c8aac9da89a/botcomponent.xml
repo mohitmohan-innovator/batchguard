@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_f08deef2-b0b7-46b9-9b9d-5c8aac9da89a">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>What is the infectious dose of Listeria monocytogenes?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>What is the infectious dose of Listeria monocytogenes?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_c515b614-2540-465f-a7a7-ce108c3d309b</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

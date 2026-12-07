@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_3c983191-feb7-47dc-a55b-9626fcd42fc8">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>From what moment are the recall deadlines counted?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>From what moment are the recall deadlines counted?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_38ca7994-89ac-4c78-a25b-fa50b7cbb420</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

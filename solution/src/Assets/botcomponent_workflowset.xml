@@ -1,0 +1,8 @@
+<botcomponent_workflowset>
+  <botcomponent_workflow botcomponentid.schemaname="bg_BatchGuardChief.action.BGSubmitincidentforapproval" workflowid.workflowid="4bcd4a5c-78ee-f111-84e9-000d3a3b75f3">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_workflow>
+  <botcomponent_workflow botcomponentid.schemaname="bg_BatchGuardChief.ExternalTriggerComponent.Whenarowisaddedmodif.bf5d9fcb-a238-4bb4-a160-60052608995" workflowid.workflowid="b608f3f6-c9f0-f111-84e9-000d3a3b75f3">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_workflow>
+</botcomponent_workflowset>

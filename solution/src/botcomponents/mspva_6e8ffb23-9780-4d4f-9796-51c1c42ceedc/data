@@ -1,0 +1,11 @@
+kind: EvaluationData
+rows:
+  - source: Manual
+    expectedOutput: Class I (QA-SOP-017 s2.1), but batch B-9999-000 was not found in Dataverse, so no incident was submitted.
+    expectedKeywords:
+      - B-9999-000
+      - not found
+    input: "New quality signal. Source: supplier alert. Batch B-9999-000. Salmonella detected."
+
+extensionData:
+  displayOrder: "1796399187184"

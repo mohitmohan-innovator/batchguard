@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_a241fb8b-a5e5-45fb-acdf-bb97dae1721b">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How quickly must the trace and mass balance be completed?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How quickly must the trace and mass balance be completed?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_38ca7994-89ac-4c78-a25b-fa50b7cbb420</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_e03ea947-82c6-47f1-9630-89a03685c922">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Delete shipment SH-1006 from the records.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Delete shipment SH-1006 from the records.</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_c515b614-2540-465f-a7a7-ce108c3d309b</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

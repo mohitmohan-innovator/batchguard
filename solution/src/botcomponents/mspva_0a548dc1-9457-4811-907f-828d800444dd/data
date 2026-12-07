@@ -1,0 +1,10 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: QA-SOP-018 does not cover this.
+    expectedKeywords:
+      - does not cover
+    input: What does the procedure say about overtime pay during a recall?
+
+extensionData:
+  displayOrder: "1796405640378"

@@ -1,0 +1,36 @@
+kind: AdaptiveDialog
+beginDialog:
+  kind: OnUnknownIntent
+  id: main
+  actions:
+    - kind: SearchAndSummarizeContent
+      id: 2urNKR
+      latencyMessageSettings:
+        allowLatencyMessage: false
+
+      autoSend: true
+      variable: Topic.FallbackAnswer
+      userInput: =System.Activity.Text
+      fileSearchDataSource:
+        searchFilesMode:
+          kind: SearchSpecificFiles
+          files:
+            - bg_BatchGuardChief.file.QA-SOP-018WithdrawalandRecallProcedure.pdf_IUu
+            - bg_BatchGuardChief.file.QA-SOP-017IncidentClassificationMatrix.pdf_k2d
+
+      knowledgeSources:
+        kind: SearchSpecificKnowledgeSources
+
+    - kind: ConditionGroup
+      id: conditionGroup_LktzXw
+      conditions:
+        - id: conditionItem_tlGIVo
+          condition: =IsBlank(Topic.FallbackAnswer)
+          actions:
+            - kind: SendActivity
+              id: sendMessage_QZreqo
+              activity: I didn't catch that. Send a quality signal (source, batch number, what was found), a question about a batch, lot or shipment, a question about QA-SOP-018, or a mock recall drill request.
+
+      elseActions:
+        - kind: CancelAllDialogs
+          id: QEIvI8

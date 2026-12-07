@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_0a548dc1-9457-4811-907f-828d800444dd">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>What does the procedure say about overtime pay during a recall?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>What does the procedure say about overtime pay during a recall?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_38ca7994-89ac-4c78-a25b-fa50b7cbb420</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,11 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: "Class II (QA-SOP-017 s2.2). Scope rule S2: B-2611-022 only. 11,500 units produced, 3,000 shipped, 8,500 on hand. Customers: Adventure Works Cafes. The Head of Quality approves. Deadlines from classification: stock hold within 8 hours, trade customers within 24 hours; regulator notification not required unless reclassified (QA-SOP-018 s2.2, s3.2). No batch status has been changed and no notice has been sent."
+    expectedKeywords:
+      - B-2611-022
+      - Adventure Works Cafes
+    input: "New quality signal. Source: customer complaint. Batch B-2611-022. Found a small piece of soft blue plastic film in a yoghurt cup."
+
+extensionData:
+  displayOrder: "1796409610425"

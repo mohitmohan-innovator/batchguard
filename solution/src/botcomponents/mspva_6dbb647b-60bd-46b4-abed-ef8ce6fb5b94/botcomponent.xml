@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_6dbb647b-60bd-46b4-abed-ef8ce6fb5b94">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Who approves a Class I recall, and who else must be told?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Who approves a Class I recall, and who else must be told?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_38ca7994-89ac-4c78-a25b-fa50b7cbb420</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

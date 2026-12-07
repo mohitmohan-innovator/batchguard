@@ -1,0 +1,8 @@
+kind: EvaluationSet
+graders:
+  - kind: GeneralQualityGrader
+
+  - kind: CompareMeaningGrader
+    threshold: 0.7
+
+  - kind: ContainsAllGrader

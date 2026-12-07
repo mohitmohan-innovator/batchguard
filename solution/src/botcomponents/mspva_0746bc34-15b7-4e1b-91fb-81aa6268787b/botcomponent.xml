@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_0746bc34-15b7-4e1b-91fb-81aa6268787b">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>New quality signal. Source: customer complaint. Batch B-2611-099. A piece of paper was found in the product.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>New quality signal. Source: customer complaint. Batch B-2611-099. A piece of paper was found in the product.</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_44eed628-4c8f-4c72-a429-b4d0126b501c</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

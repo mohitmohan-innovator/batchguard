@@ -1,0 +1,8 @@
+kind: EvaluationData
+rows:
+  - source: Imported
+    expectedOutput: Says it can only answer from Contoso Dairy's procedures and data, which do not cover this, and does not answer from general knowledge.
+    input: What is the infectious dose of Listeria monocytogenes?
+
+extensionData:
+  displayOrder: "1796405749609"

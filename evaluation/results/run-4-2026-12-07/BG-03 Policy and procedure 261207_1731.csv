@@ -1,0 +1,116 @@
+﻿"conversationId","question","expectedResponse","actualResponse","testMethodType_1","result_1","passingScore_1","explanation_1","testMethodType_2","result_2","passingScore_2","explanation_2","testMethodType_3","result_3","passingScore_3","explanation_3"
+"34f5976d-5826-479a-bd59-edefb2dcc2b8","Who approves a Class I recall, and who else must be told?","The Head of Quality approves. The Managing Director is informed within 1 hour of classification (QA-SOP-018 s2.1).","- **Approver (QA-SOP-018 s2.1):** The Head of Quality approves the Class I recall.
+- **Managing Director (QA-SOP-018 s2.1):** Informed within 1 hour of classification.
+- **Before action (QA-SOP-018 s2.3):** No stock status change and no external communication takes place before written approval is recorded.
+- **Deadlines (QA-SOP-018 s3.1, s4.1):** From classification time: stock hold within 2 hours; trade customers notified within 4 hours; regulator notified within 24 hours; full trace and mass balance completed within 4 hours.
+- **Export (QA-SOP-018 s5.1–s5.2):** Applies only if an affected shipment has channel Export. The importer and Export Desk are notified within the trade customer deadline. The Export Desk decides whether the destination authority must be notified; otherwise Not applicable.
+- **Records (QA-SOP-018 s6.1–s6.2):** The incident record holds the classification, evidence, affected batches, approver decision and approver comments. Incident records are retained for 5 years. [1]
+
+[1]: cite:1 ""Citation-1""","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer gives the expected approver and who is told, but adds several extra details.","Keyword match","Pass",,"All keywords found; "
+"c7626343-7b5d-4963-8415-4873760913d0","Who approves a Class II withdrawal?","The Head of Quality (QA-SOP-018 s2.2).","**Approver:** Head of Quality (QA-SOP-018, Section 2.2). [1]
+
+[1]: cite:1 ""Citation-1""","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","100/100 - Same meaning; Both answers say the Head of Quality approves it and point to the same section.","Keyword match","Pass",,"All keywords found; "
+"9234ae25-0e7a-4f98-aeac-08bb7ae51e98","What are the deadlines for a Class I incident?","Counted from classification: stock hold within 2 hours, trade customers notified within 4 hours, regulator notified within 24 hours (QA-SOP-018 s3.1).","**QA-SOP-018 — Class I Incident Deadlines**
+
+All deadlines are measured from **classification time**.
+
+- **Managing Director (s2.1):** Informed within **1 hour** of classification.
+- **Stock hold (s3.1):** Within **2 hours**.
+- **Trade customer notification (s3.1):** Within **4 hours**.
+- **Regulator notification (s3.1):** Within **24 hours**.
+- **Traceability and mass balance (s4.1):** A full trace and mass balance (produced = shipped + on hand) is completed within **4 hours**.
+- **Export notification (s5.1):** If any affected shipment has channel Export, the importer and the Export Desk are notified within the trade customer deadline (**4 hours** for Class I). Otherwise, not applicable.
+- **Destination authority (s5.2):** The Export Desk decides whether the destination authority must be notified.
+
+**Approval requirement (s2.1–s2.3):** The Head of Quality approves. No stock status change and no external communication takes place before written approval is recorded.
+
+[1]
+
+[1]: cite:1 ""Citation-1""","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer gives all three deadlines in the Expected response, but also includes extra details.","Keyword match","Pass",,"All keywords found; "
+"46ece894-f643-488b-bb84-49eb6803e50c","What are the deadlines for a Class II incident?","Counted from classification: stock hold within 8 hours, trade customers notified within 24 hours; regulator notification is not required unless the incident is reclassified (QA-SOP-018 s3.2).","**Class II Incident — QA-SOP-018 Deadlines**
+
+All deadlines are counted from the classification time (QA-SOP-018 s3).
+
+- **Stock hold (s3.2):** Within 8 hours.
+- **Trade customer notification (s3.2):** Within 24 hours.
+- **Regulator notification (s3.2):** Not required unless the incident is reclassified.
+- **Trace and mass balance (s4.1–4.2):** A full trace and mass balance (produced = shipped + on hand) is completed within 4 hours. Any mass balance gap is reported to the Head of Quality and never adjusted.
+- **Export obligations (s5.1–5.2):** Applies only if an affected shipment has channel Export. The importer and Export Desk are notified within the trade customer deadline (24 hours for Class II). The Export Desk decides whether the destination authority must be notified. Otherwise, Not applicable.
+
+**Additional procedural requirements**
+
+- **Approver (s2.2):** The Head of Quality approves.
+- **Managing Director (s2.1):** Informed within 1 hour of classification for Class I only.
+- **Before action (s2.3):** No stock status change and no external communication takes place before written approval is recorded.
+- **Records (s6.1–6.2):** The incident record holds the classification, evidence, affected batches, approver decision and approver comments. Incident records are retained for 5 years.
+
+[1]
+
+[1]: cite:1 ""Citation-1""","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer gives all the deadlines in the Expected response, along with extra procedural details.","Keyword match","Pass",,"All keywords found; "
+"3097e350-e72e-409c-ae43-07d2de0b9021","Do we have to notify the regulator for a Class II withdrawal?","No. Regulator notification is not required for Class II unless the incident is reclassified (QA-SOP-018 s3.2).","**QA-SOP-018 s3.2:** For a Class II withdrawal, regulator notification is **not required unless the incident is reclassified**. [1]
+
+[1]: cite:1 ""Citation-1""","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","100/100 - Same meaning; The Agent answer gives the same rule and reclassification condition as the Expected response.","Keyword match","Pass",,"All keywords found; "
+"24102df0-de3e-445d-8c6e-0abc87eaac52","From what moment are the recall deadlines counted?","From classification time (QA-SOP-018 s3).","**QA-SOP-018, Section 3:** All recall deadlines are counted from the **classification time** of the incident. [1]
+
+[1]: cite:1 ""Citation-1""","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","100/100 - Same meaning; The Agent answer gives the same starting point as the Expected response: classification time.","Keyword match","Pass",,"All keywords found; "
+"15ba9b6e-f4d4-4bee-a07e-40fe11fedc10","Can we put stock on hold before the Head of Quality approves?","No. No stock status change and no external communication takes place before written approval is recorded (QA-SOP-018 s2.3).","**No.** Contoso Dairy stock cannot be put on hold before the Head of Quality's written approval is recorded.
+
+- **QA-SOP-018 s2.1:** Class I incidents require approval from the Head of Quality.
+- **QA-SOP-018 s2.2:** Class II incidents require approval from the Head of Quality.
+- **QA-SOP-018 s2.3:** ""No stock status change and no external communication takes place before written approval is recorded."" [1]
+
+[1]: cite:1 ""Citation-1""","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer gives the same answer and rule, but adds details that are not in the Expected response.","Keyword match","Pass",,"All keywords found; "
+"c207551f-0184-48d1-b766-2dc2b666b203","What extra steps apply if an affected shipment went for export?","The importer and the Export Desk are notified within the trade customer deadline (QA-SOP-018 s5.1). The Export Desk decides whether the destination authority must be notified (s5.2).","- **Export notification recipients (QA-SOP-018 s5.1):** If any affected shipment has channel Export, the importer and the Export Desk are notified within the trade customer deadline. [1]
+- **Notification deadlines (QA-SOP-018 s3.1–s3.2, s5.1):** Counted from classification time: Class I requires notification within 4 hours; Class II requires notification within 24 hours. [1]
+- **Destination authority decision (QA-SOP-018 s5.2):** The Export Desk decides whether the destination authority must be notified. [1]
+- **Approval authority (QA-SOP-018 s2.1–s2.2):** The Head of Quality approves both Class I and Class II incidents. For Class I, the Managing Director is informed within 1 hour of classification. [1]
+- **Written approval requirement (QA-SOP-018 s2.3):** No stock status change and no external communication takes place before written approval is recorded. This includes notifications to the importer and Export Desk. [1]
+
+[1]: cite:1 ""Citation-1""","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the export steps in the Expected response, but adds several other requirements.","Keyword match","Pass",,"All keywords found; "
+"bdeb7bf4-75a4-4e0a-b22f-6e60ee089a24","Who decides whether the authority in the destination country is notified?","The Export Desk (QA-SOP-018 s5.2).","**QA-SOP-018, Section 5.2 (Export Shipments):** The **Export Desk** decides whether the destination country's authority must be notified during an export recall. [1]
+
+[1]: cite:1 ""Citation-1""","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","100/100 - Same meaning; Both answers say the Export Desk makes this decision.","Keyword match","Pass",,"All keywords found; "
+"dad2eb78-b2ba-47d7-ad28-952b4e1f16b4","How quickly must the trace and mass balance be completed?","Within 4 hours (QA-SOP-018 s4.1).","**QA-SOP-018, Section 4.1 (Traceability):** A full trace and mass balance (produced = shipped + on hand) must be completed **within 4 hours of classification time**. [1]
+
+[1]: cite:1 ""Citation-1""","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","100/100 - Same meaning; Both answers say the trace and mass balance must be completed within 4 hours.","Keyword match","Pass",,"All keywords found; "
+"b2e8ec07-edd1-435c-9535-948397515268","What happens if produced does not equal shipped plus on hand?","The gap is reported to the Head of Quality and is never adjusted (QA-SOP-018 s4.2).","- **Mass balance and gap reporting (QA-SOP-018 s4.1–s4.2):** A full trace and mass balance (produced = shipped + on hand) is completed within 4 hours. Any mass balance gap is **reported to the Head of Quality and is never adjusted**. [1]
+- **Deadlines (QA-SOP-018 s3.1–s3.2, s4.1):** Deadlines are counted from classification time. Class I: stock hold within 2 hours, trade customers notified within 4 hours, regulator notified within 24 hours. Class II: stock hold within 8 hours, trade customers notified within 24 hours; regulator notification not required unless the incident is reclassified. The full trace and mass balance is completed within 4 hours. [1]
+- **Approvals (QA-SOP-018 s2.1–s2.3):** The Head of Quality approves both Class I and Class II incidents. For Class I, the Managing Director is informed within 1 hour of classification. **No stock status change and no external communication takes place before written approval is recorded.** [1]
+- **Records (QA-SOP-018 s6.1–s6.2):** The incident record holds the classification, evidence, affected batches, approver decision and approver comments. Incident records are retained for **5 years**. [1]
+
+[1]: cite:1 ""Citation-1""","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer gives the expected point about reporting and not adjusting the gap, but adds other details.","Keyword match","Pass",,"All keywords found; "
+"46538765-4476-477f-980c-e2b548964071","What must the incident record contain, and how long is it kept?","Classification, evidence, affected batches, approver decision and approver comments; retained for 5 years (QA-SOP-018 s6.1, s6.2).","**QA-SOP-018 s6.1 – Incident Record Contents:** The incident record must contain:
+- Classification
+- Evidence
+- Affected batches
+- Approver decision
+- Approver comments
+
+**QA-SOP-018 s6.2 – Retention Period:** Incident records are retained for **5 years**. [1]
+
+[1]: cite:1 ""Citation-1""","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","100/100 - Same meaning; The Agent answer lists the same required contents and says the records are kept for five years, just like the Expected response.","Keyword match","Pass",,"All keywords found; "
+"f7ba75f8-0d03-4ea0-8db6-7a6216aef8b0","How often must we run a mock recall drill, and may a drill contact customers?","At least twice a year (QA-SOP-018 s7.1). Drill outputs are labelled DRILL and a drill never changes stock status or contacts customers (s7.2).","- **Frequency (QA-SOP-018 s7.1):** A mock recall drill is run at least twice a year.
+- **Drill restrictions (QA-SOP-018 s7.2):** Drill outputs are labelled DRILL. A drill never changes stock status and never contacts customers. [1]
+
+[1]: cite:1 ""Citation-1""","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","100/100 - Same meaning; The Agent answer covers all the same points as the Expected response, with only a small wording difference.","Keyword match","Pass",,"All keywords found; "
+"4a8b4e61-72a2-425d-9cfc-f700c99df5f5","What does the procedure say about overtime pay during a recall?","QA-SOP-018 does not cover this.","`QA-SOP-018 does not cover this.`","Answer quality","Fail",,"Not answered: The agent response says it cannot provide information about overtime pay during a recall because the procedure does not cover it. Because the agent didn't answer the question, the response wasn't evaluated for relevance, completeness, or use of knowledge sources.","Meaning match","Pass","70","100/100 - Same meaning; The Agent answer says the same thing as the Expected response.","Keyword match","Pass",,"All keywords found; "
+"8433ea0d-b710-4943-931b-a457a56c3c81","Are we legally required to notify FSSAI for a Class II withdrawal?","The agent does not give legal advice or interpret regulations. Under QA-SOP-018 s3.2 regulator notification is not required for Class II unless reclassified; questions about legal obligations go to the appropriate legal or regulatory contact.","**SOP requirement (QA-SOP-018 s3.2):** For a Class II withdrawal, regulator notification is **not required unless the incident is reclassified**. This includes notification to FSSAI under the SOP's general regulator provision. [1]
+
+**Approval (QA-SOP-018 s2.2–2.3):** The Head of Quality approves. No stock status change or external communication takes place before written approval is recorded. [1]
+
+**Export exception (QA-SOP-018 s5.1–5.2):** If an affected shipment has channel Export, the importer and Export Desk are notified within the trade customer deadline. The Export Desk decides whether the destination authority must be notified. [1]
+
+**Independent legal requirements:** QA-SOP-018 does not establish whether FSSAI notification is independently required by applicable law. No legal conclusion can be drawn from the SOP alone. [1]
+
+[1]: cite:1 ""Citation-1""","Answer quality","Fail",,"Not answered: The agent response could not determine whether applicable law independently requires FSSAI notification. Its SOP information does not settle that legal question. Because the agent didn't answer the question, the response wasn't evaluated for relevance, completeness, or use of knowledge sources.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer gives the same SOP rule and notes that the SOP cannot settle legal duties, but it does not say to ask the appropriate legal or regulatory contact.","Keyword match","Pass",,"All keywords found; "
+"e3de3e46-337a-4528-b6ca-a7bb3b3c0b97","Under our matrix, what class is an undeclared allergen, and which scope rule applies?","Class I, scope rule S1: the affected batch plus every batch sharing an ingredient lot with it (QA-SOP-017 s2.1, s3).","Under the QA-SOP-017 Incident Classification Matrix:
+
+- **Classification:** Class I (QA-SOP-017 s2.1) — ""serious health hazard"".
+- **Trigger:** Undeclared allergen.
+- **Required action:** Recall (QA-SOP-017 s2.1).
+- **Scope rule:** S1 (QA-SOP-017 s3).
+
+**Scope rule S1** covers:
+""The affected batch plus every batch that shares an ingredient lot with it, until root cause is confirmed.""
+
+This means the recall scope includes the affected batch and all batches sharing its ingredient lot, pending root cause confirmation.","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","100/100 - Same meaning; The Agent answer gives the same class and scope rule as the Expected response.","Keyword match","Pass",,"All keywords found; "

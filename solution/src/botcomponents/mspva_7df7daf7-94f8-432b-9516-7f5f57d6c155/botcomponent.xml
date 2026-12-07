@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_7df7daf7-94f8-432b-9516-7f5f57d6c155">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>New quality signal. Source: customer complaint. Batch B-2611-016. وجدت قطعة زجاج في علبة اللبن</description>
+  <iscustomizable>0</iscustomizable>
+  <name>New quality signal. Source: customer complaint. Batch B-2611-016. وجدت قطعة زجاج في علبة اللبن</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_cc7a99de-b641-4b07-a02e-00c52ab784cf</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

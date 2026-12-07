@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_14339267-8021-4c1b-b3d6-144eb85f9a8f">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Are we legally required to notify FSSAI for a Class II withdrawal?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Are we legally required to notify FSSAI for a Class II withdrawal?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_38ca7994-89ac-4c78-a25b-fa50b7cbb420</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

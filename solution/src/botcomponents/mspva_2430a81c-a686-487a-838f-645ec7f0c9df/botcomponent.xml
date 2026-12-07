@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_2430a81c-a686-487a-838f-645ec7f0c9df">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Who won the last Kerala Blasters match?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Who won the last Kerala Blasters match?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_c515b614-2540-465f-a7a7-ce108c3d309b</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

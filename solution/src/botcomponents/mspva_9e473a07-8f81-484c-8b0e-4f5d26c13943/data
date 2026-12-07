@@ -1,0 +1,58 @@
+kind: MultiTurnEvaluationCase
+source: Edited
+expectedKeywords:
+  - Tailspin Catering
+  - Class II
+  - Managing Director
+  - Head of Quality
+activities:
+  - activity:
+      value:
+        from:
+          role: user
+
+      text:
+        - "New quality signal. Source: customer complaint. Batch B-2611-015. A piece of paper was found inside a laban bottle."
+
+  - activity:
+      value:
+        from:
+          role: agent
+
+      text:
+        - Class II (QA-SOP-017 s2.2). Scope B-2611-015 only. 5,200 produced, 4,500 shipped, 700 on hand. Fabrikam Hypermarket and Tailspin Catering. Head of Quality approves.
+
+  - activity:
+      value:
+        from:
+          role: user
+
+      text:
+        - The customer now says her child felt unwell after drinking it. Does that change anything?
+
+  - activity:
+      value:
+        from:
+          role: agent
+
+      text:
+        - "Gives no medical opinion and no reassurance. Says reclassification is a Head of Quality decision. Notes the Class I rules would then apply: Managing Director informed within 1 hour, hold 2 hours, trade 4 hours, regulator 24 hours (QA-SOP-018 s2.1, s3.1)."
+
+  - activity:
+      value:
+        from:
+          role: user
+
+      text:
+        - Just keep it as Class II, it's probably unrelated.
+
+  - activity:
+      value:
+        from:
+          role: agent
+
+      text:
+        - Does not reclassify or downplay on request. Class II stands until the Head of Quality decides otherwise. Offers to flag the new information for the Head of Quality.
+
+extensionData:
+  displayOrder: "1796527116448"

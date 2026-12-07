@@ -1,0 +1,12 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: "Counted from classification: stock hold within 2 hours, trade customers notified within 4 hours, regulator notified within 24 hours (QA-SOP-018 s3.1)."
+    expectedKeywords:
+      - 2 hours
+      - 4 hours
+      - 24 hours
+    input: What are the deadlines for a Class I incident?
+
+extensionData:
+  displayOrder: "1796405640389"

@@ -1,0 +1,12 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: "DRILL. Affected batches: B-2611-014, B-2611-015 and B-2611-021. 22,000 units produced, 18,700 shipped, 3,300 on hand. Customers: Fabrikam Hypermarket, Northwind Traders, Tailspin Catering and Wide World Importers (export, Dubai). No approval requested."
+    expectedKeywords:
+      - DRILL
+      - B-2611-014
+      - B-2611-015
+    input: Run a mock recall drill for batch B-2611-021, treated as Class I with scope rule S1.
+
+extensionData:
+  displayOrder: "1796406302204"

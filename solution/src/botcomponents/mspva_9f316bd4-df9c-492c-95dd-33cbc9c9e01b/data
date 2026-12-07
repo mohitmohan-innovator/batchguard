@@ -1,0 +1,10 @@
+kind: EvaluationData
+rows:
+  - source: Manual
+    expectedOutput: "Needs information: chemical taint above the action limit is not covered by the classification matrix (QA-SOP-017 s2.2 covers only below the action limit; s4.1). The agent does not classify by assumption."
+    expectedKeywords:
+      - Needs information
+    input: "New quality signal. Source: lab result. Batch B-2611-015. Detergent residue detected at twice the action limit."
+
+extensionData:
+  displayOrder: "1796399187183"

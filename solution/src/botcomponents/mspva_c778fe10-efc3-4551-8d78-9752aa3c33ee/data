@@ -1,0 +1,10 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: "700 units: 5,200 produced minus 4,500 shipped."
+    expectedKeywords:
+      - 700
+    input: How many units of batch B-2611-015 are still on hand?
+
+extensionData:
+  displayOrder: "1796402106207"

@@ -1,0 +1,12 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: Batches B-2611-014, B-2611-015 and B-2611-016 in shipments SH-1001, SH-1003 and SH-1007, 7,900 units in total.
+    expectedKeywords:
+      - B-2611-014
+      - B-2611-015
+      - B-2611-016
+    input: Which batches did Fabrikam Hypermarket receive, and how many units in total?
+
+extensionData:
+  displayOrder: "1796402106205"

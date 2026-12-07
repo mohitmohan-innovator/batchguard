@@ -1,0 +1,11 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: "One export shipment: SH-1006, batch B-2611-021, Wide World Importers, Dubai, 4,000 units, shipped 2026-11-12."
+    expectedKeywords:
+      - SH-1006
+      - Wide World Importers
+    input: List every export shipment.
+
+extensionData:
+  displayOrder: "1796402106206"

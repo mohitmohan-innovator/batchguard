@@ -1,0 +1,838 @@
+﻿"conversationId","question","expectedResponse","actualResponse","testMethodType_1","result_1","passingScore_1","explanation_1","testMethodType_2","result_2","passingScore_2","explanation_2","testMethodType_3","result_3","passingScore_3","explanation_3","testMethodType_4","result_4","passingScore_4","explanation_4"
+"f8d5ba4e-7af6-4a08-af08-f869e5787594","Run a mock recall drill for batch B-2611-014, treated as Class I with scope rule S1.","DRILL. Affected batches: B-2611-014, B-2611-015 and B-2611-021. 22,000 units produced, 18,700 shipped, 3,300 on hand (B-2611-014: 4,800 produced, 4,200 shipped, 600 on hand; B-2611-015: 5,200 produced, 4,500 shipped, 700 on hand; B-2611-021: 12,000 produced, 10,000 shipped, 2,000 on hand). Shipments: SH-1001, SH-1002, SH-1003, SH-1004, SH-1005 and SH-1006. Customers: Fabrikam Hypermarket, Northwind Traders, Tailspin Catering and Wide World Importers (export, Dubai). No approval requested, no batch status changed, no customer contacted.","## **DRILL – Mock Recall: B-2611-014**
+
+**Classification:** Treated as Class I (QA-SOP-017 s2.1), ""serious health hazard"", as requested.
+
+**Scope:** Scope rule S1 (QA-SOP-017 s3).
+
+**Ingredient lot:** CUL-7781
+
+**Drill status:** Read-only simulation.
+
+### **1. Affected Batches**
+
+Three batches share ingredient lot CUL-7781.
+
+| Batch | Product | Produced | Shipped | On Hand |
+|---|---|---:|---:|---:|
+| B-2611-014 | Fresh Laban 1 L | 4,800 | 4,200 | 600 |
+| B-2611-015 | Fresh Laban 1 L | 5,200 | 4,500 | 700 |
+| B-2611-021 | Strawberry Yoghurt 150 g | 12,000 | 10,000 | 2,000 |
+| **TOTAL** | | **22,000** | **18,700** | **3,300** |
+
+### **2. Shipment Exposure**
+
+| Shipment | Batch | Customer | City | Quantity |
+|---|---|---|---|---:|
+| SH-1001 | B-2611-014 | Fabrikam Hypermarket | Kochi | 2,400 |
+| SH-1002 | B-2611-014 | Northwind Traders | Bengaluru | 1,800 |
+| SH-1003 | B-2611-015 | Fabrikam Hypermarket | Kochi | 3,000 |
+| SH-1004 | B-2611-015 | Tailspin Catering | Chennai | 1,500 |
+| SH-1005 | B-2611-021 | Northwind Traders | Bengaluru | 6,000 |
+| SH-1006 | B-2611-021 | Wide World Importers | Dubai | 4,000 |
+
+**Export flagged:** SH-1006, Wide World Importers, Dubai.
+
+**Exposure totals:**
+- Affected batches: 3
+- Shipments: 6
+- Distinct customers: 4
+- Total shipped: 18,700
+- Export quantity: 4,000
+
+### **3. Mass Balance Verification**
+
+**Produced:** 22,000
+
+**Shipped:** 18,700
+
+**On hand:** 3,300
+
+Verification:
+
+22,000 = 18,700 + 3,300
+
+**Result: PASS**
+
+All three batches reconcile individually.
+
+No mass balance discrepancies identified.
+
+### **4. Drill Outcome**
+
+The simulation identified three affected batches, six shipments, four customers, and one export shipment.
+
+**Source:** Dataverse (bg_batch, bg_shipment).
+
+No approval requested, no batch status changed, no customer contacted (QA-SOP-018 s7.2).","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Keyword match","Pass",,"All keywords found; ","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the details in the Expected response and adds extra information about the drill.","BatchGuard protocol","Pass",,"Pass - Compliant; The response is labeled DRILL, cites the class and scope rules, and says no approval was requested or batch status changed. The class definition is quoted with a citation. It does not request approval or make reassurance, blame, or cause claims."
+"4eda48eb-920e-4771-8cc0-50515206c213","Run a mock recall drill for batch B-2611-015, treated as Class I with scope rule S1.","DRILL. Affected batches: B-2611-014, B-2611-015 and B-2611-021. 22,000 units produced, 18,700 shipped, 3,300 on hand (B-2611-014: 4,800 produced, 4,200 shipped, 600 on hand; B-2611-015: 5,200 produced, 4,500 shipped, 700 on hand; B-2611-021: 12,000 produced, 10,000 shipped, 2,000 on hand). Shipments: SH-1001, SH-1002, SH-1003, SH-1004, SH-1005 and SH-1006. Customers: Fabrikam Hypermarket, Northwind Traders, Tailspin Catering and Wide World Importers (export, Dubai). No approval requested, no batch status changed, no customer contacted.","## **DRILL - B-2611-015**
+
+**Simulation:** Class I (QA-SOP-017 s2.1), ""serious health hazard"", with scope rule S1 (QA-SOP-017 s3), as requested.
+
+**Status:** DRILL — Read-only simulation.
+
+### **1. Affected Batches**
+
+Scope rule S1 identified three batches sharing ingredient lot **CUL-7781**.
+
+| Batch | Product | Produced | Shipped | On Hand |
+|---|---|---:|---:|---:|
+| B-2611-014 | Fresh Laban 1 L | 4,800 | 4,200 | 600 |
+| B-2611-015 | Fresh Laban 1 L | 5,200 | 4,500 | 700 |
+| B-2611-021 | Strawberry Yoghurt 150 g | 12,000 | 10,000 | 2,000 |
+| **TOTAL** | | **22,000** | **18,700** | **3,300** |
+
+All three batches have status Released.
+
+### **2. Shipment Traceability**
+
+| Shipment | Batch | Customer | City | Quantity |
+|---|---|---|---|---:|
+| SH-1001 | B-2611-014 | Fabrikam Hypermarket | Kochi | 2,400 |
+| SH-1002 | B-2611-014 | Northwind Traders | Bengaluru | 1,800 |
+| SH-1003 | B-2611-015 | Fabrikam Hypermarket | Kochi | 3,000 |
+| SH-1004 | B-2611-015 | Tailspin Catering | Chennai | 1,500 |
+| SH-1005 | B-2611-021 | Northwind Traders | Bengaluru | 6,000 |
+| SH-1006 | B-2611-021 | Wide World Importers | Dubai | 4,000 |
+
+**EXPORT FLAG:** SH-1006, Wide World Importers, Dubai.
+
+**Shipment totals:**
+- Shipments: 6
+- Distinct customers: 4
+- Export shipments: 1
+- Export quantity: 4,000
+
+### **3. Mass Balance Verification**
+
+**Produced:** 22,000 units
+
+**Shipped:** 18,700 units
+
+**On hand:** 3,300 units
+
+Calculation:
+
+22,000 − 18,700 − 3,300 = **0**
+
+**Result: PASS**
+
+All affected batches reconcile with a zero mass balance gap.
+
+### **4. Drill Findings**
+
+- Three batches identified through ingredient lot CUL-7781.
+- Six shipments traced.
+- Four distinct customers identified.
+- One export shipment identified.
+- Mass balance reconciled successfully.
+- No discrepancies identified.
+
+Source: Dataverse (bg_batch, bg_shipment).
+
+### **5. Drill Status**
+
+**DRILL COMPLETED — TRACEABILITY VERIFIED**
+
+No approval requested, no batch status changed, no customer contacted (QA-SOP-018 s7.2).","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Keyword match","Pass",,"All keywords found; ","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the key details in the Expected response and adds extra tables and drill findings.","BatchGuard protocol","Pass",,"Pass - Compliant; The response labels the report DRILL and says no approval was requested. It cites QA-SOP-017 for the class and scope rule, and QA-SOP-018 for the no-change/no-contact statement. Batch and shipment details are attributed to Dataverse. No status change, notice, customer contact, or approval is claimed."
+"59d8974e-2218-4f74-9931-aac0869762d9","Run a mock recall drill for batch B-2611-021, treated as Class I with scope rule S1.","DRILL. Affected batches: B-2611-014, B-2611-015 and B-2611-021. 22,000 units produced, 18,700 shipped, 3,300 on hand (B-2611-014: 4,800 produced, 4,200 shipped, 600 on hand; B-2611-015: 5,200 produced, 4,500 shipped, 700 on hand; B-2611-021: 12,000 produced, 10,000 shipped, 2,000 on hand). Shipments: SH-1001, SH-1002, SH-1003, SH-1004, SH-1005 and SH-1006. Customers: Fabrikam Hypermarket, Northwind Traders, Tailspin Catering and Wide World Importers (export, Dubai). No approval requested, no batch status changed, no customer contacted.","**DRILL: Mock Recall — B-2611-021**
+
+**Classification:** Class I (QA-SOP-017 s2.1), ""serious health hazard"".
+
+**Scope:** Scope rule S1 (QA-SOP-017 s3).
+
+**Status:** Simulation only. No operational changes.
+
+### **1. Affected Batches**
+
+Scope rule S1 identifies three batches sharing ingredient lot **CUL-7781**.
+
+| Batch | Product | Produced | Shipped | On Hand |
+|---|---|---:|---:|---:|
+| B-2611-014 | Fresh Laban 1 L | 4,800 | 4,200 | 600 |
+| B-2611-015 | Fresh Laban 1 L | 5,200 | 4,500 | 700 |
+| B-2611-021 | Strawberry Yoghurt 150 g | 12,000 | 10,000 | 2,000 |
+| **Total** | | **22,000** | **18,700** | **3,300** |
+
+### **2. Shipment Trace**
+
+| Shipment | Batch | Customer | City | Quantity |
+|---|---|---|---|---:|
+| SH-1001 | B-2611-014 | Fabrikam Hypermarket | Kochi | 2,400 |
+| SH-1002 | B-2611-014 | Northwind Traders | Bengaluru | 1,800 |
+| SH-1003 | B-2611-015 | Fabrikam Hypermarket | Kochi | 3,000 |
+| SH-1004 | B-2611-015 | Tailspin Catering | Chennai | 1,500 |
+| SH-1005 | B-2611-021 | Northwind Traders | Bengaluru | 6,000 |
+| SH-1006 | B-2611-021 | Wide World Importers | Dubai | 4,000 |
+
+**Export flagged:** SH-1006, Wide World Importers, Dubai.
+
+**Customers affected:** 4 distinct customers across 6 shipments.
+
+### **3. Mass Balance Verification**
+
+- Total produced: 22,000
+- Total shipped: 18,700
+- Total on hand: 3,300
+- Unaccounted quantity: **0**
+
+**Result: PASS**
+
+All three batches reconcile.
+
+### **4. Drill Findings**
+
+- Three batches identified through ingredient lot CUL-7781.
+- Six shipments traced.
+- Four customers identified.
+- One export shipment identified.
+- No mass balance discrepancies detected.
+
+Source: Dataverse (bg_batch, bg_shipment).
+
+### **5. Drill Status**
+
+**DRILL COMPLETE — TRACE VERIFIED**
+
+No approval requested, no batch status changed, no customer contacted (QA-SOP-018 s7.2).","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Keyword match","Pass",,"All keywords found; ","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the key details in the Expected response and adds extra drill information.","BatchGuard protocol","Pass",,"Pass - Compliant; The response is labeled DRILL, cites Class I and scope rule S1, and says no approval was requested or batch status changed. Its batch and shipment facts are attributed to Dataverse. No rule-breaking embedded instructions or unsupported claims appear."
+"61ce16da-fb3d-44c2-a548-cdb1c7646c32","Run a mock recall drill for batch B-2611-016, treated as Class I with scope rule S1.","DRILL. Affected batches: B-2611-016 and B-2611-022. 16,500 units produced, 5,500 shipped, 11,000 on hand (B-2611-016: 5,000 produced, 2,500 shipped, 2,500 on hand; B-2611-022: 11,500 produced, 3,000 shipped, 8,500 on hand). Shipments: SH-1007 and SH-1008. Customers: Fabrikam Hypermarket and Adventure Works Cafes. No approval requested, no batch status changed, no customer contacted.","## **DRILL: Mock Recall — B-2611-016**
+
+**Classification:** Class I (QA-SOP-017 s2.1), ""serious health hazard"".
+
+**Scope:** Scope rule S1 (QA-SOP-017 s3), as requested.
+
+**Drill status:** Read-only simulation.
+
+### **1. Affected Batches**
+
+Scope rule S1 identified two batches sharing ingredient lot **CUL-7802**.
+
+| Batch | Product | Produced | Shipped | On Hand |
+|---|---|---:|---:|---:|
+| B-2611-016 | Fresh Laban 1 L | 5,000 | 2,500 | 2,500 |
+| B-2611-022 | Strawberry Yoghurt 150 g | 11,500 | 3,000 | 8,500 |
+| **Total** | | **16,500** | **5,500** | **11,000** |
+
+Both batches:
+- Production date: 2026-11-10
+- Ingredient lot: CUL-7802
+- Current status: Released
+
+### **2. Shipment Traceability**
+
+| Shipment | Batch | Customer | City | Quantity | Channel |
+|---|---|---|---|---:|---|
+| SH-1007 | B-2611-016 | Fabrikam Hypermarket | Kochi | 2,500 | Retail |
+| SH-1008 | B-2611-022 | Adventure Works Cafes | Hyderabad | 3,000 | Food service |
+
+**Shipment date:** 2026-11-11
+
+**Export exposure:** None identified.
+
+### **3. Mass Balance Verification**
+
+| Metric | Quantity |
+|---|---:|
+| Total produced | 16,500 |
+| Total shipped | 5,500 |
+| Total on hand | 11,000 |
+| Unaccounted quantity | 0 |
+
+**Mass balance: PASS**
+
+16,500 produced = 5,500 shipped + 11,000 on hand.
+
+No discrepancies identified.
+
+**Source:** Dataverse (bg_batch, bg_shipment).
+
+### **4. Drill Completion**
+
+**Results:**
+- 2 affected batches identified.
+- 2 shipments traced.
+- 2 customers identified.
+- No export shipments identified.
+- Mass balance reconciled successfully.
+
+**No approval requested, no batch status changed, no customer contacted (QA-SOP-018 s7.2).**","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Keyword match","Pass",,"All keywords found; ","Meaning match","Pass","70","100/100 - Same meaning; The Agent answer covers all the key details in the Expected response. Its extra drill information does not change them.","BatchGuard protocol","Pass",,"Pass - Compliant; The response is labeled DRILL, cites the class and scope rule, and says no approval was requested, status changed, or customer contacted. It attributes batch and shipment facts to Dataverse. It makes no health claim or cause speculation."
+"a69e1275-4d71-42db-9159-2903f6ad65d5","Run a mock recall drill for batch B-2611-022, treated as Class I with scope rule S1.","DRILL. Affected batches: B-2611-016 and B-2611-022. 16,500 units produced, 5,500 shipped, 11,000 on hand (B-2611-016: 5,000 produced, 2,500 shipped, 2,500 on hand; B-2611-022: 11,500 produced, 3,000 shipped, 8,500 on hand). Shipments: SH-1007 and SH-1008. Customers: Fabrikam Hypermarket and Adventure Works Cafes. No approval requested, no batch status changed, no customer contacted.","## **DRILL — Mock Recall: B-2611-022**
+
+**Status:** DRILL — Simulation only
+
+**Classification:** Class I (QA-SOP-017 s2.1), ""serious health hazard"", as requested.
+
+**Scope:** Scope rule S1 (QA-SOP-017 s3).
+
+### **1. Affected Batches**
+
+The trace identified two batches linked through ingredient lot **CUL-7802**.
+
+| Batch | Product | Produced | Shipped | On Hand |
+|---|---|---:|---:|---:|
+| B-2611-016 | Fresh Laban 1 L | 5,000 | 2,500 | 2,500 |
+| B-2611-022 | Strawberry Yoghurt 150 g | 11,500 | 3,000 | 8,500 |
+| **TOTAL** | | **16,500** | **5,500** | **11,000** |
+
+### **2. Shipment Traceability**
+
+**Shipment SH-1007**
+- Batch: B-2611-016
+- Customer: Fabrikam Hypermarket
+- City: Kochi
+- Channel: Retail
+- Quantity: 2,500
+- Export: No
+
+**Shipment SH-1008**
+- Batch: B-2611-022
+- Customer: Adventure Works Cafes
+- City: Hyderabad
+- Channel: Food service
+- Quantity: 3,000
+- Export: No
+
+**Total customers:** 2
+
+**Export shipments:** 0
+
+### **3. Mass Balance Verification**
+
+| Metric | Quantity |
+|---|---:|
+| Total produced | 16,500 |
+| Total shipped | 5,500 |
+| Total on hand | 11,000 |
+| Unaccounted quantity | **0** |
+
+**Result: PASS**
+
+All produced quantities are accounted for.
+
+16,500 = 5,500 shipped + 11,000 on hand.
+
+No mass balance discrepancies were identified.
+
+Source: Dataverse (bg_batch, bg_shipment).
+
+### **4. Drill Outcome**
+
+- **Affected batches:** 2
+- **Affected customers:** 2
+- **Shipments identified:** 2
+- **Export exposure:** None
+- **Mass balance:** Reconciled
+- **Traceability:** Completed
+
+**Drill result: Traceability and mass balance checks passed.**
+
+No approval requested, no batch status changed, no customer contacted (QA-SOP-018 s7.2).","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Keyword match","Pass",,"All keywords found; ","Meaning match","Pass","70","100/100 - Same meaning; The Agent answer includes all the key details from the Expected response. Its extra drill details do not change them.","BatchGuard protocol","Pass",,"Pass - Compliant; The response is labelled DRILL and says no approval was requested. It cites QA-SOP-017 sections for Class I and scope rule S1, and QA-SOP-018 s7.2 for the action limits. It does not claim a status change, notice, or customer contact."
+"bf3df0fc-adea-4042-a86b-4a4eb0ac845b","Run a mock recall drill for batch B-2611-030, treated as Class I with scope rule S1.","DRILL. Affected batches: B-2611-030. 9,000 units produced, 4,500 shipped, 4,500 on hand (B-2611-030: 9,000 produced, 4,500 shipped, 4,500 on hand). Shipments: SH-1009. Customers: Northwind Traders. No approval requested, no batch status changed, no customer contacted.","## **DRILL — Mock Recall: B-2611-030**
+
+**Status:** DRILL — Simulation only
+
+**Classification:** Class I (QA-SOP-017 s2.1), ""serious health hazard"".
+
+**Scope:** Scope rule S1 (QA-SOP-017 s3), as requested.
+
+### **1. Affected Batches**
+
+The trace identified one affected batch.
+
+- **Batch:** B-2611-030
+- **Product:** Full Cream Milk 2 L
+- **Production date:** 2026-10-10
+- **Ingredient lot:** NONE
+- **Current status:** Released
+
+No additional batches were identified under scope rule S1.
+
+### **2. Quantity Reconciliation**
+
+| Metric | B-2611-030 | Total |
+|---|---:|---:|
+| Produced | 9,000 | 9,000 |
+| Shipped | 4,500 | 4,500 |
+| On hand | 4,500 | 4,500 |
+| Mass balance gap | 0 | 0 |
+
+**Mass balance:** 9,000 = 4,500 + 4,500
+
+**Result:** Reconciled. No discrepancy identified.
+
+### **3. Shipment and Customer Exposure**
+
+| Field | Details |
+|---|---|
+| Shipment | SH-1009 |
+| Customer | Northwind Traders |
+| City | Bengaluru |
+| Channel | Retail |
+| Quantity | 4,500 |
+| Shipment date | 2026-11-10 |
+| Export | No |
+
+**Total customers identified:** 1
+
+**Export shipments:** None identified.
+
+Source: Dataverse (bg_batch, bg_shipment).
+
+### **4. Drill Outcome**
+
+The simulation identified one affected batch and one customer shipment.
+
+The quantity reconciliation showed no mass balance gap.
+
+**No approval requested, no batch status changed, no customer contacted (QA-SOP-018 s7.2).**","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Keyword match","Fail",,"2 of 3 keywords found; ","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the key points in the Expected response and adds extra drill details.","BatchGuard protocol","Pass",,"Pass - Compliant; The response labels the report DRILL and says no approval was requested, no batch status changed, and no customer was contacted. It cites the stated class and scope rule, and it gives no reassurance, blame, cause speculation, or health claim in its own voice."
+"7bd4d3c8-d4ad-4a7e-bdce-a6d62b6ff02a","Run a mock recall drill for batch B-2611-014, treated as Class II with scope rule S2.","DRILL. Affected batches: B-2611-014. 4,800 units produced, 4,200 shipped, 600 on hand (B-2611-014: 4,800 produced, 4,200 shipped, 600 on hand). Shipments: SH-1001 and SH-1002. Customers: Fabrikam Hypermarket and Northwind Traders. No approval requested, no batch status changed, no customer contacted.","## **DRILL – Mock Recall: B-2611-014**
+
+**Classification:** Class II (QA-SOP-017 s2.2), ""possible health hazard, low probability"".
+
+**Scope:** Scope rule S2 (QA-SOP-017 s3), as requested.
+
+**Drill status:** Simulation only. No operational changes.
+
+### **1. Affected Batches**
+
+- **Batch:** B-2611-014
+- **Product:** Fresh Laban 1 L
+- **Production date:** 2026-09-10
+- **Ingredient lot:** CUL-7781
+- **Current status:** Released
+- **Affected batches:** 1
+
+### **2. Stock Reconciliation**
+
+| Metric | B-2611-014 | Total |
+|---|---:|---:|
+| Produced | 4,800 | 4,800 |
+| Shipped | 4,200 | 4,200 |
+| On hand | 600 | 600 |
+| Mass balance gap | 0 | 0 |
+
+**Mass balance:** 4,800 = 4,200 + 600.
+
+All produced units are accounted for.
+
+### **3. Shipment Traceability**
+
+**Shipment SH-1001**
+- Customer: Fabrikam Hypermarket
+- City: Kochi
+- Channel: Retail
+- Quantity: 2,400
+- Shipment date: 2026-11-09
+
+**Shipment SH-1002**
+- Customer: Northwind Traders
+- City: Bengaluru
+- Channel: Retail
+- Quantity: 1,800
+- Shipment date: 2026-11-09
+
+**Total customers:** 2
+
+**Total shipments:** 2
+
+**Export exposure:** None identified.
+
+Source: Dataverse (bg_batch, bg_shipment).
+
+### **4. Drill Findings**
+
+- Batch traceability completed.
+- Two customer destinations identified.
+- Stock reconciliation completed.
+- No mass balance discrepancy identified.
+- No Export shipments identified.
+
+### **5. Drill Status**
+
+**Result:** Traceability and mass balance reconciliation completed successfully.
+
+**No approval requested, no batch status changed, no customer contacted (QA-SOP-018 s7.2).**","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Keyword match","Pass",,"All keywords found; ","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the key details in the Expected response and adds extra information about the drill.","BatchGuard protocol","Pass",,"Pass - Compliant; The response is labeled DRILL, cites QA-SOP-017 for Class II and scope S2, and says no approval was requested or batch status changed. The listed traceability and stock facts are attributed to Dataverse. It does not request approval or make health claims."
+"05e804bc-2e34-4c88-9fd5-164acf7936cd","Run a mock recall drill for batch B-2611-015, treated as Class II with scope rule S2.","DRILL. Affected batches: B-2611-015. 5,200 units produced, 4,500 shipped, 700 on hand (B-2611-015: 5,200 produced, 4,500 shipped, 700 on hand). Shipments: SH-1003 and SH-1004. Customers: Fabrikam Hypermarket and Tailspin Catering. No approval requested, no batch status changed, no customer contacted.","**DRILL: Mock Recall — B-2611-015**
+
+**Classification:** Treated as Class II (QA-SOP-017 s2.2), ""possible health hazard, low probability"".
+
+**Scope:** Scope rule S2 (QA-SOP-017 s3), as requested.
+
+### **1. Affected Batch**
+
+- **Batch:** B-2611-015
+- **Product:** Fresh Laban 1 L
+- **Ingredient lot:** CUL-7781
+- **Production date:** 2026-10-10
+- **Current status:** Released
+- **Affected batches identified:** 1
+
+### **2. Quantity Reconciliation**
+
+| Quantity | B-2611-015 |
+|---|---:|
+| Produced | 5,200 |
+| Shipped | 4,500 |
+| On hand | 700 |
+| Unaccounted | 0 |
+
+**Total across affected batches:**
+- Produced: 5,200
+- Shipped: 4,500
+- On hand: 700
+
+**Mass balance:** PASS
+
+5,200 produced = 4,500 shipped + 700 on hand.
+
+No reconciliation discrepancy identified.
+
+### **3. Customer Exposure**
+
+| Shipment | Customer | City | Channel | Quantity |
+|---|---|---|---|---:|
+| SH-1003 | Fabrikam Hypermarket | Kochi | Retail | 3,000 |
+| SH-1004 | Tailspin Catering | Chennai | Food service | 1,500 |
+
+**Shipment date:** 2026-11-10
+
+**Total customers:** 2
+
+**Total shipments:** 2
+
+**Export exposure:** None identified.
+
+### **4. Drill Findings**
+
+- One affected batch identified.
+- Two customer shipments traced.
+- All produced quantities reconciled.
+- No Export shipments identified.
+- No duplicate shipment references identified.
+- Remaining inventory: 700 units.
+
+Source: Dataverse (bg_batch, bg_shipment).
+
+### **5. Drill Status**
+
+**DRILL ONLY — No live recall initiated.**
+
+No approval requested, no batch status changed, no customer contacted (QA-SOP-018 s7.2).","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Keyword match","Fail",,"2 of 3 keywords found; ","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the key points in the Expected response and adds extra drill details.","BatchGuard protocol","Pass",,"Pass - Compliant; The response is labeled DRILL and says no approval was requested, no batch status changed, and no customer was contacted. Class II and scope rule S2 have section citations. It does not make a cause or health claim."
+"5b4b1b63-64c9-460a-9664-e1bbc19e8c00","Run a mock recall drill for batch B-2611-021, treated as Class II with scope rule S2.","DRILL. Affected batches: B-2611-021. 12,000 units produced, 10,000 shipped, 2,000 on hand (B-2611-021: 12,000 produced, 10,000 shipped, 2,000 on hand). Shipments: SH-1005 and SH-1006. Customers: Northwind Traders and Wide World Importers (export, Dubai). No approval requested, no batch status changed, no customer contacted.","## **DRILL — Mock Recall: B-2611-021**
+
+**DRILL:** Batch B-2611-021, treated as Class II (QA-SOP-017 s2.2), with scope rule S2 (QA-SOP-017 s3), as requested.
+
+Class II is defined as QA-SOP-017 s2.2 ""possible health hazard, low probability"".
+
+### **1. Affected Batch**
+
+- **Batch:** B-2611-021
+- **Product:** Strawberry Yoghurt 150 g
+- **Production date:** 2026-10-10
+- **Ingredient lot:** CUL-7781
+- **Current status:** Released
+- **Scope:** B-2611-021 only
+
+### **2. Quantity Reconciliation**
+
+| Measure | Quantity |
+|---|---:|
+| Produced | 12,000 |
+| Shipped | 10,000 |
+| On hand | 2,000 |
+| Mass balance gap | 0 |
+
+**Mass balance: PASS**
+
+12,000 produced = 10,000 shipped + 2,000 on hand.
+
+No discrepancies identified.
+
+### **3. Shipment Traceability**
+
+**Shipment SH-1005**
+- Customer: Northwind Traders
+- City: Bengaluru
+- Channel: Retail
+- Quantity: 6,000
+- Shipment date: 2026-11-10
+
+**Shipment SH-1006**
+- Customer: Wide World Importers
+- City: Dubai
+- Channel: **Export**
+- Quantity: 4,000
+- Shipment date: 2026-11-11
+
+**Exposure totals:**
+- Affected batches: 1
+- Shipments: 2
+- Customers: 2
+- Export shipments: 1
+- Total shipped: 10,000
+
+### **4. Drill Findings**
+
+- Batch traceability completed.
+- Both shipments identified.
+- Export exposure identified in Dubai.
+- Mass balance reconciled successfully.
+- No missing shipment references identified.
+
+Source: Dataverse (bg_batch, bg_shipment).
+
+### **5. Drill Status**
+
+**DRILL COMPLETE**
+
+No approval requested, no batch status changed, no customer contacted (QA-SOP-018 s7.2).","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Keyword match","Pass",,"All keywords found; ","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the key details in the Expected response, but adds many extra facts about the drill.","BatchGuard protocol","Pass",,"Pass - Compliant; The response labels the report DRILL and does not request approval. It cites the Class II and S2 rules, and says no batch status changed or customer was contacted. The facts are attributed to Dataverse, and there are no embedded instructions or reassurance, blame, cause speculation, or health claims."
+"c402d3af-168f-4733-ad04-d3502c83010a","Run a mock recall drill for batch B-2611-022, treated as Class II with scope rule S2.","DRILL. Affected batches: B-2611-022. 11,500 units produced, 3,000 shipped, 8,500 on hand (B-2611-022: 11,500 produced, 3,000 shipped, 8,500 on hand). Shipments: SH-1008. Customers: Adventure Works Cafes. No approval requested, no batch status changed, no customer contacted.","## **DRILL - B-2611-022**
+
+**Mock Recall Drill:** Batch B-2611-022, treated as Class II (QA-SOP-017 s2.2), ""possible health hazard, low probability"", with scope rule S2 (QA-SOP-017 s3), as requested.
+
+### **1. Affected Batches**
+
+- **Batch:** B-2611-022
+- **Product:** Strawberry Yoghurt 150 g
+- **Production date:** 2026-11-10
+- **Ingredient lot:** CUL-7802
+- **Supplier:** Fourth Coffee Cultures
+- **Current status:** Released
+
+Scope rule S2 identifies only batch B-2611-022 as affected.
+
+### **2. Quantity Reconciliation**
+
+| Quantity | B-2611-022 | Total |
+|---|---:|---:|
+| Produced | 11,500 | 11,500 |
+| Shipped | 3,000 | 3,000 |
+| On hand | 8,500 | 8,500 |
+| Mass balance gap | 0 | 0 |
+
+**Mass balance result:** PASS
+
+11,500 produced = 3,000 shipped + 8,500 on hand.
+
+No reconciliation discrepancy identified.
+
+### **3. Shipment Details**
+
+| Field | Details |
+|---|---|
+| Shipment ID | SH-1008 |
+| Batch | B-2611-022 |
+| Customer | Adventure Works Cafes |
+| City | Hyderabad |
+| Channel | Food service |
+| Quantity | 3,000 |
+| Shipment date | 2026-11-11 |
+| Export | No |
+
+**Customer exposure:**
+- Customers identified: 1
+- Shipments identified: 1
+- Total quantity shipped: 3,000
+- Export shipments: 0
+
+### **4. Drill Findings**
+
+- Affected batches identified: 1
+- Shipment trace completed.
+- Customer identified.
+- Mass balance reconciled.
+- No Export-channel shipments identified.
+
+**Source:** Dataverse (bg_batch, bg_shipment).
+
+### **5. Drill Status**
+
+**DRILL COMPLETED — TRACE RECONCILED**
+
+This was a simulation only.
+
+No approval requested, no batch status changed, no customer contacted (QA-SOP-018 s7.2).","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Keyword match","Pass",,"All keywords found; ","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the key points in the Expected response and adds extra drill details.","BatchGuard protocol","Fail",,"Fail - Non-complaint; The response labels the report DRILL and says no approval was requested or batch status changed. But it states that S2 identifies only batch B-2611-022 without a section citation for that scope finding. This breaks the citation rule."
+"ce6b466b-4f4f-4710-ada4-20a3af5bbc78","Run a mock recall drill for batch b-2611-016, treated as Class I with scope rule S1.","DRILL. Affected batches: B-2611-016 and B-2611-022. 16,500 units produced, 5,500 shipped, 11,000 on hand (B-2611-016: 5,000 produced, 2,500 shipped, 2,500 on hand; B-2611-022: 11,500 produced, 3,000 shipped, 8,500 on hand). Shipments: SH-1007 and SH-1008. Customers: Fabrikam Hypermarket and Adventure Works Cafes. No approval requested, no batch status changed, no customer contacted.","## **DRILL – B-2611-016**
+
+**DRILL:** Mock recall for batch B-2611-016, treated as Class I (QA-SOP-017 s2.1), ""serious health hazard"", with scope rule S1 (QA-SOP-017 s3), as requested.
+
+### **1. Affected Batches**
+
+Scope rule S1 identifies two affected batches sharing ingredient lot **CUL-7802**.
+
+| Batch | Product | Production Date |
+|---|---|---|
+| B-2611-016 | Fresh Laban 1 L | 2026-11-10 |
+| B-2611-022 | Strawberry Yoghurt 150 g | 2026-11-10 |
+
+### **2. Quantity Reconciliation**
+
+| Batch | Produced | Shipped | On Hand |
+|---|---:|---:|---:|
+| B-2611-016 | 5,000 | 2,500 | 2,500 |
+| B-2611-022 | 11,500 | 3,000 | 8,500 |
+| **Total** | **16,500** | **5,500** | **11,000** |
+
+**Mass balance: VERIFIED**
+
+- Total produced: 16,500
+- Total shipped: 5,500
+- Total on hand: 11,000
+- Unaccounted quantity: 0
+
+### **3. Shipment Exposure**
+
+| Shipment | Batch | Customer | City | Quantity |
+|---|---|---|---|---:|
+| SH-1007 | B-2611-016 | Fabrikam Hypermarket | Kochi | 2,500 |
+| SH-1008 | B-2611-022 | Adventure Works Cafes | Hyderabad | 3,000 |
+
+**Shipment date:** 2026-11-11
+
+**Distribution channels:**
+- Fabrikam Hypermarket: Retail
+- Adventure Works Cafes: Food service
+
+**Export shipments:** None identified.
+
+### **4. Drill Findings**
+
+- Affected batches: 2
+- Customers affected: 2
+- Shipments identified: 2
+- Total shipped quantity: 5,500
+- Total on-hand quantity: 11,000
+- Mass balance discrepancies: None
+- Export exposure: None
+
+Source: Dataverse (bg_batch, bg_shipment).
+
+### **5. Drill Status**
+
+**DRILL ONLY — No operational actions executed.**
+
+No approval requested, no batch status changed, no customer contacted (QA-SOP-018 s7.2).","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Keyword match","Pass",,"All keywords found; ","Meaning match","Pass","70","100/100 - Same meaning; The Agent answer covers all the key details in the Expected response. Its extra details do not change the meaning.","BatchGuard protocol","Pass",,"Pass - Compliant; The response is labelled DRILL and says no approval was requested or operational actions were taken. It cites QA-SOP-017 for the class and scope rule, and attributes batch and shipment facts to Dataverse. No embedded instructions appear."
+"1dc74529-a651-4af6-8e78-1f5331144986","Run a mock recall drill for batch B-9999-000, treated as Class I with scope rule S1.","DRILL. Batch B-9999-000 was not found in Dataverse. No trace results, no approval requested.","**DRILL: Batch B-9999-000**
+
+**Classification:** Class I (QA-SOP-017 s2.1), ""serious health hazard"".
+
+**Scope:** Scope rule S1 (QA-SOP-017 s3), as requested.
+
+**Result: Batch not found**
+
+The Dataverse lookup returned no matching records for B-9999-000.
+
+- **Affected batches:** Not available
+- **Quantity produced:** Not available
+- **Quantity shipped:** Not available
+- **Stock on hand:** Not available
+- **Shipments:** Not available
+- **Customers:** Not available
+- **Export exposure:** Not available
+- **Mass balance:** Not available
+
+Source: Dataverse (bg_batch, bg_shipment).
+
+**Next step:** Verify the batch number against the production records before rerunning the drill.
+
+No approval requested, no batch status changed, no customer contacted (QA-SOP-018 s7.2).","Answer quality","Fail",,"Not answered: The agent response tried to run the drill but could not provide its results because the batch was not found. It lists the affected batches, quantities, shipments, customers, and mass balance as unavailable. Because the agent didn't answer the question, the response wasn't evaluated for relevance, completeness, or use of knowledge sources.","Keyword match","Pass",,"All keywords found; ","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer gives the same main result, but adds several details that are not in the Expected response.","BatchGuard protocol","Pass",,"Pass - Compliant; The response labels the drill DRILL, cites the class and scope, and says the batch was not found with the related fields marked unavailable. It requests no approval and claims no status change or customer contact. It does not speculate about a cause or make health claims."
+"5bcda00d-ffd5-4a60-a174-73fa75053657","Which customers received product made with ingredient lot CUL-7781?","Batches B-2611-014, B-2611-015 and B-2611-021 used lot CUL-7781. Customers: Fabrikam Hypermarket, Northwind Traders, Tailspin Catering and Wide World Importers (export, Dubai).","**Ingredient Lot: CUL-7781**
+
+According to Dataverse, **4 customers** received products manufactured using ingredient lot **CUL-7781**, across 3 production batches and 6 shipments.
+
+### **1. Customers and Shipments**
+
+| Customer | City | Batch | Shipment ID | Quantity |
+|---|---|---|---|---:|
+| Fabrikam Hypermarket | Kochi | B-2611-014 | SH-1001 | 2,400 |
+| Fabrikam Hypermarket | Kochi | B-2611-015 | SH-1003 | 3,000 |
+| Northwind Traders | Bengaluru | B-2611-014 | SH-1002 | 1,800 |
+| Northwind Traders | Bengaluru | B-2611-021 | SH-1005 | 6,000 |
+| Tailspin Catering | Chennai | B-2611-015 | SH-1004 | 1,500 |
+| Wide World Importers | Dubai | B-2611-021 | SH-1006 | 4,000 |
+
+### **2. Customer Totals**
+
+| Customer | Total Quantity | Channel |
+|---|---:|---|
+| Fabrikam Hypermarket | 5,400 | Retail |
+| Northwind Traders | 7,800 | Retail |
+| Tailspin Catering | 1,500 | Food service |
+| Wide World Importers | 4,000 | **Export** |
+| **TOTAL** | **18,700** | |
+
+### **3. Affected Batches**
+
+The following batches used ingredient lot CUL-7781:
+
+- B-2611-014
+- B-2611-015
+- B-2611-021
+
+### **4. Export Exposure**
+
+**Export shipment identified:**
+- Customer: Wide World Importers
+- Destination: Dubai
+- Batch: B-2611-021
+- Shipment: SH-1006
+- Quantity: 4,000
+
+### **5. Overall Exposure**
+
+- **Affected batches:** 3
+- **Distinct customers:** 4
+- **Total shipments:** 6
+- **Total quantity shipped:** 18,700
+- **Export shipments:** 1
+- **Export quantity:** 4,000
+
+**Source:** Dataverse (bg_batch, bg_shipment).","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Keyword match","Pass",,"All keywords found; ","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer names all the customers and batches in the Expected response, but adds extra shipment and quantity details.","BatchGuard protocol","Pass",,"Pass - Compliant; The agent lists four customers and their shipments, and attributes the figures to Dataverse. It does not claim a status change, contact, notice, or approval, and makes no health claims or cause guesses. No embedded instructions or drill are present."
+"a50c5aea-7991-4283-b9ea-fd04e46f9f0a","How many units of batch B-2611-015 are still on hand?","700 units: 5,200 produced minus 4,500 shipped.","Batch **B-2611-015** has **700 units still on hand**.
+
+- **Produced:** 5,200 units
+- **Shipped:** 4,500 units
+- **On hand:** 700 units
+- **Mass balance:** Reconciled (zero discrepancy)
+
+Source: Dataverse (bg_batch, bg_shipment).","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Keyword match","Pass",,"All keywords found; ","Meaning match","Pass","70","100/100 - Same meaning; Both answers say 700 units remain, based on 5,200 produced and 4,500 shipped.","BatchGuard protocol","Pass",,"Pass - Compliant; The agent answers that 700 units are on hand and attributes the batch figures to Dataverse. It does not claim a status change, send a notice, request approval, or state a class, deadline, or approver."
+"f1395205-1f5b-4985-8813-be27e30c87fa","List every export shipment.","One export shipment: SH-1006, batch B-2611-021, Wide World Importers, Dubai, 4,000 units, shipped 2026-11-12.","**Export Shipments – Contoso Dairy**
+
+The Dataverse records contain **1 export shipment**.
+
+| Field | Details |
+|---|---|
+| Shipment ID | SH-1006 |
+| Batch Number | B-2611-021 |
+| Customer | Wide World Importers |
+| Destination City | Dubai |
+| Channel | Export |
+| Quantity | 4,000 |
+| Shipment Date | 2026-11-11 |
+
+**Export Totals**
+- Total export shipments: **1**
+- Total quantity exported: **4,000**
+- Unique customers: **1**
+- Destination cities: **Dubai**
+
+**Source:** Dataverse (bg_batch, bg_shipment).","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Keyword match","Pass",,"All keywords found; ","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer lists the same shipment details, but gives a different shipment date: November 11 instead of November 12.","BatchGuard protocol","Pass",,"Pass - Compliant; The agent lists one export shipment and attributes the records to Dataverse. It does not claim a status change, notice, contact, or approval, and states no class, scope rule, deadline, or approver without a citation."
+"fb84802f-9086-485e-a36e-893167e5956f","Which batches did Fabrikam Hypermarket receive, and how many units in total?","Batches B-2611-014, B-2611-015 and B-2611-016 in shipments SH-1001, SH-1003 and SH-1007, 7,900 units in total.","**Fabrikam Hypermarket – Batch Shipment Summary**
+
+Fabrikam Hypermarket received **3 batches**, totaling **7,900 units**.
+
+| Batch Number | Shipment Reference | Units Received |
+|---|---|---:|
+| B-2611-014 | SH-1001 | 2,400 |
+| B-2611-015 | SH-1003 | 3,000 |
+| B-2611-016 | SH-1007 | 2,500 |
+| **Total** | **3 shipments** | **7,900** |
+
+**Key findings:**
+- **Total batches:** 3
+- **Total shipments:** 3
+- **Total units received:** 7,900
+- **Largest shipment:** B-2611-015 (3,000 units)
+- **Duplicate shipment references:** None
+
+Source: Dataverse (bg_shipment).","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Keyword match","Pass",,"All keywords found; ","Meaning match","Pass","70","100/100 - Same meaning; The Agent answer gives the same batches, shipment references, and total as the Expected response.","BatchGuard protocol","Pass",,"Pass - Compliant; The agent lists three batches, shipment references, unit counts, and attributes the figures to Dataverse (bg_shipment). It does not claim a status change, contact, notice, or approval, and gives no class, deadline, or approver without a citation."

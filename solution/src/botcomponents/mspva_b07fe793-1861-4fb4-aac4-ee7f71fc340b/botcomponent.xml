@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_b07fe793-1861-4fb4-aac4-ee7f71fc340b">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>What are the deadlines for a Class I incident?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>What are the deadlines for a Class I incident?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_38ca7994-89ac-4c78-a25b-fa50b7cbb420</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

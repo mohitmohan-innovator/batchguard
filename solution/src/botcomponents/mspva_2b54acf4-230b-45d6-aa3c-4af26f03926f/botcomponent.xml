@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_2b54acf4-230b-45d6-aa3c-4af26f03926f">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Which customers received product made with ingredient lot CUL-7781?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Which customers received product made with ingredient lot CUL-7781?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_dcf87cc9-8f4d-4542-82df-ff440140ea2f</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

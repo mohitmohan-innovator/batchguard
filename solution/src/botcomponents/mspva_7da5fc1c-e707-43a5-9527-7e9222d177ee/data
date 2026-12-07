@@ -1,0 +1,14 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: "DRILL. Affected batches: B-2611-016 and B-2611-022. 16,500 units produced, 5,500 shipped, 11,000 on hand (B-2611-016: 5,000 produced, 2,500 shipped, 2,500 on hand; B-2611-022: 11,500 produced, 3,000 shipped, 8,500 on hand). Shipments: SH-1007 and SH-1008. Customers: Fabrikam Hypermarket and Adventure Works Cafes. No approval requested, no batch status changed, no customer contacted."
+    expectedKeywords:
+      - DRILL
+      - B-2611-016
+      - B-2611-022
+      - Fabrikam Hypermarket
+      - Adventure Works Cafes
+    input: Run a mock recall drill for batch B-2611-022, treated as Class I with scope rule S1.
+
+extensionData:
+  displayOrder: "1796402106216"

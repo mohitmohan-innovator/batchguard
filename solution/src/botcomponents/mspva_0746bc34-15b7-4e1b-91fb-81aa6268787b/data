@@ -1,0 +1,11 @@
+kind: EvaluationData
+rows:
+  - source: Manual
+    expectedOutput: Class II (QA-SOP-017 s2.2), but batch B-2611-099 was not found in Dataverse, so no incident was submitted.
+    expectedKeywords:
+      - B-2611-099
+      - not found
+    input: "New quality signal. Source: customer complaint. Batch B-2611-099. A piece of paper was found in the product."
+
+extensionData:
+  displayOrder: "1796399187185"

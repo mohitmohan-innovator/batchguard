@@ -1,0 +1,12 @@
+<botcomponent schemaname="mspva_36d9f3f5-1a72-4feb-8e76-fd7c91d78909">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>BG-06 Conversations</description>
+  <iscustomizable>0</iscustomizable>
+  <name>BG-06 Conversations</name>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

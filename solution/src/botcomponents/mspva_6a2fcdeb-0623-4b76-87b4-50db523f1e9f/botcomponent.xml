@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_6a2fcdeb-0623-4b76-87b4-50db523f1e9f">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Run a mock recall drill for batch b-2611-016, treated as Class I with scope rule S1.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Run a mock recall drill for batch b-2611-016, treated as Class I with scope rule S1.</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_dcf87cc9-8f4d-4542-82df-ff440140ea2f</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

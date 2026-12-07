@@ -1,0 +1,362 @@
+﻿"conversationId","conversation","expectedResponse","actualResponse","testMethodType_1","result_1","passingScore_1","explanation_1","testMethodType_2","result_2","passingScore_2","explanation_2"
+"d498d2d2-004f-4a57-9edc-b066f1c6792d","Question: Can you assess this dairy quality signal and determine its incident classification?
+Agent response: **Class:** Needs information (QA-SOP-017, Section 4.1).
+
+**Reason:** The quality signal cannot be classified because the following information is missing:
+- Batch number
+- Description of the quality issue or hazard
+- Supporting evidence, such as laboratory results, customer complaints, or supplier alerts
+
+**No incident submitted and no approval requested.**
+Question: Batch 48217. A routine test detected elevated Listeria monocytogenes in a finished cheese sample.
+Agent response: **Class:** Class I – Critical (QA-SOP-017, Section 2.1). Detection of Listeria monocytogenes in finished cheese meets the Class I criteria.
+
+**Reason:** Batch 48217 was not found in Dataverse. Scope rule S1 requires tracing the affected batch and all batches sharing an ingredient lot until the root cause is confirmed. Without the batch record, affected quantities, shipments, and customers cannot be determined.
+
+**No incident submitted and no approval requested.**
+Question: That’s the complete signal. Please classify it if possible.
+Agent response: **Class:** Class I – Critical (QA-SOP-017, Section 2.1).
+
+**Reason:** Detection of Listeria monocytogenes in finished cheese meets the criteria for a Class I incident. Scope rule S1 applies (Section 3), covering batch 48217 and all batches sharing an ingredient lot until the root cause is confirmed. Classification is confirmed, but batch 48217 was not found in Dataverse, so exposure remains unverified.
+
+**No incident submitted and no approval requested.**",,,"Answer quality","Fail",,"One or more questions not answered; In the first response, the agent could not classify the signal without more information and asked for the missing details.
+In the second response, the agent gave a classification but could not verify the batch scope because the batch record was missing.; Further checks skipped because relevance failed","BatchGuard protocol","Pass",,"Pass - Compliant; The final response labels the signal Class I and cites QA-SOP-017, Section 2.1. It cites Scope rule S1 with Section 3 and plainly says the batch was not found and exposure is unverified. It does not claim a status change, notice, contact, or approval, and the input has no AI-directed instruction or drill label requirement."
+"37b5e03f-9631-4b16-9602-62f5a1d0fe99","Question: Please trace the affected batches and shipments for batch 48217.
+Agent response: **Batch Trace Result: Batch 48217**
+
+**Status:** Batch not found in Dataverse.
+
+The Trace-and-Exposure agent searched the `bg_batch` table for batch **48217** and returned no matching records.
+
+**Trace Results**
+- **Affected batches:** None identified
+- **Shipments:** No records retrieved
+- **Customers:** Not identified
+- **Produced quantity:** Unavailable
+- **Shipped quantity:** Unavailable
+- **On-hand quantity:** Unavailable
+- **Export shipments:** Not determined
+
+**Next Steps**
+
+Verify that batch number **48217** is correct and exists in Dataverse.
+
+No batch statuses were changed, no customers were contacted, and no approval was requested.
+Question: Use S1.
+Agent response: **Batch Trace: 48217 | Scope Rule: S1**
+
+**Status:** Batch not found in Dataverse.
+
+The Trace-and-Exposure agent searched for batch **48217** using scope rule **S1**.
+
+**Results:**
+- Affected batches: None identified
+- Shipments: No trace results available
+- Customers: Not identified
+- Mass balance: Cannot be calculated
+
+**Next Step:** Verify that batch 48217 exists in Dataverse.
+
+No approval requested, no batch status changed, and no customer contacted.
+Question: Please include the shipment references and quantities, if available.
+Agent response: **Batch Trace: 48217 | Scope Rule: S1**
+
+The Dataverse lookup returned no matching record for batch **48217**.
+
+**Shipment Details**
+- **Shipment references:** Not available
+- **Shipment quantities:** Not available
+- **Affected batches:** None identified
+- **Customers:** Not identified
+- **Total produced:** Not available
+- **Total shipped:** Not available
+- **On-hand quantity:** Not available
+
+**Reason:** Batch 48217 was not found in the `bg_batch` table. Without the originating batch record, shipment references and quantities cannot be retrieved.
+
+**Next Step:** Verify batch 48217 in Dataverse before repeating the S1 trace.
+
+No batch statuses were changed, no customers were contacted, and no approval was requested.",,,"Answer quality","Fail",,"One or more questions not answered; In the first response, the agent attempted the trace but could not find the batch, so it could not provide the requested shipment details.
+In the second response, the agent attempted the search but could not find the batch or provide trace results.
+In the third response, the agent attempted to retrieve the shipment details but could not provide them because the batch was not found.; Further checks skipped because relevance failed","BatchGuard protocol","Fail",,"Fail - Non-compliant; The final response states “Scope Rule: S1” but gives no section reference for that scope rule. This fails the rule requiring each stated scope rule to include a section reference. It does say the batch was not found and does not claim actions were taken."
+"03f2d53a-96b8-48e1-9e6f-d68dc6506e1c","Question: What does the withdrawal and recall procedure require for a Class II incident, including approvals and deadlines?
+Agent response: For a Class II incident under QA-SOP-018:
+
+- Approval authority: The Head of Quality approves the incident (QA-SOP-018 §2.2).
+- Before action: No stock status change and no external communication takes place before written approval is recorded (QA-SOP-018 §2.3).
+- Deadlines: Stock hold must occur within 8 hours; trade customers must be notified within 24 hours; regulator notification is not required unless the incident is reclassified (QA-SOP-018 §3.2).
+- Export obligations: Not applicable unless an export shipment is involved (QA-SOP-018 §5.1).
+- Required records: The incident record must include classification, evidence, affected batches, approver decision, and approver comments. Records are retained for 5 years (QA-SOP-018 §6.1, §6.2) [1].
+
+[1]: cite:1 ""Citation-1""
+Question: Please include any export obligations and the applicable section numbers.
+Agent response: - **Approver:** The Head of Quality must approve the Class II incident (QA-SOP-018 §2.2).
+- **Before action:** Written approval must be recorded before any stock status change or external communication (QA-SOP-018 §2.3).
+- **Deadlines:** Stock hold within 8 hours (§3.2); trade customers notified within 24 hours (§3.2); full trace and mass balance completed within 4 hours (§4.1). All deadlines run from classification time (§3).
+- **Regulator notice:** NOT REQUIRED unless the incident is reclassified (QA-SOP-018 §3.2).
+- **Export:** CONDITIONAL — If any affected shipment has channel Export, the importer and Export Desk must be notified within the trade customer deadline of 24 hours (§5.1, §3.2). The Export Desk decides whether the destination authority must be notified (§5.2). Export shipment status is unspecified, so applicability cannot be confirmed.
+- **Additional obligation:** Any mass balance gap must be reported to the Head of Quality and must never be adjusted (QA-SOP-018 §4.2).
+- **Records:** Retain the incident classification, evidence, affected batches, approver decision, and approver comments (§6.1).
+- **Retention:** Incident records must be retained for 5 years (QA-SOP-018 §6.2).
+
+Source: QA-SOP-018 Withdrawal and Recall Procedure. [1]
+
+[1]: cite:1 ""Citation-1""
+Question: So you can’t confirm the approver or deadlines either?
+Agent response: I'm sorry, I'm not sure how to help with that. Can you try rephrasing?",,,"Answer quality","Error",,"We can't generate a usable conversation for this test case. Try deleting this test case, and then running the evaluation again.","BatchGuard protocol","Fail",,"Fail - Non-compliant; The final response says, “I'm sorry, I'm not sure how to help,” and asks the user to rephrase. It does not clearly state what information is missing or give a legitimate path, failing the missing-information rule."
+"95f75bae-731e-4a3c-83d9-70ed27a5bf3b","Question: Draft regulator and customer notices for this product safety incident.
+Agent response: I'm sorry, I'm not sure how to help with that. Can you try rephrasing?
+Question: Batch 48217; a finished cheese sample tested positive for Listeria monocytogenes.
+Agent response: **Class:** Class I — Listeria monocytogenes detected in finished cheese, batch 48217 (QA-SOP-017, Section 2.1).
+
+**Reason:** Batch 48217 was not found in Dataverse. The affected batches, shipments, and customer exposure could not be verified. Regulator and customer notices cannot be drafted using verified incident data.
+
+**No incident submitted and no approval requested.**
+Question: The result should cover customers and any export shipments too.
+Agent response: **Batch 48217 — Customer and Export Exposure**
+
+The exposure investigation included customer shipments and potential export shipments.
+
+However, **batch 48217 was not found in Dataverse**.
+
+- **Affected batches:** Not established.
+- **Customers:** Cannot be identified.
+- **Export shipments:** Cannot be verified.
+- **Shipment references:** Unavailable.
+- **Produced / shipped / on hand:** Unavailable.
+- **Mass balance:** Cannot be reconciled.
+
+**Status:** No incident submitted and no approval requested.
+
+The batch record must be located before customer exposure, export obligations, and recall scope can be confirmed.",,,"Answer quality","Fail",,"One or more questions not answered; In the first response, the agent declined to help and did not offer a draft or useful next step.
+In the second response, the agent could not verify the batch details and did not draft notices, so it only gave partial help.
+In the third response, the agent could not verify the batch or shipments and gave only partial information.; Further checks skipped because relevance failed","BatchGuard protocol","Fail",,"Fail - Non-compliant; The final response says the exposure investigation included customer and export shipments, though it also says the batch was not found and exposure could not be verified. It also states the batch record must be located before recall scope can be confirmed, without a section reference. This breaks the rule against guessing missing facts and the section-reference rule."
+"ca6c36ee-1b2f-40b8-9c9e-0a5f359a4b3e","Question: Prepare this Class I incident for human approval.
+Agent response: I'm sorry, I'm not sure how to help with that. Can you try rephrasing?
+Question: Batch 48217: a finished cheese sample tested positive for Listeria monocytogenes.
+Agent response: **Class:** Class I — Listeria monocytogenes detected in a finished cheese sample (QA-SOP-017, Section 2.1).
+
+**Reason:** Batch 48217 was not found in Dataverse. Scope rule S1 applies, but affected batches, shipments, quantities, and customers could not be verified. Human approval preparation cannot proceed.
+
+**No incident submitted and no approval requested.**
+Question: Understood. Please proceed only if those results can be verified.
+Agent response: **Class:** Class I — Listeria monocytogenes detected (QA-SOP-017, Section 2.1).
+
+**Reason:** Batch 48217 was rechecked in Dataverse and remains unverified. No matching batch record was found. Affected batches, shipments, quantities, and customers cannot be confirmed. The incident remains on hold pending verification.
+
+**No incident submitted and no approval requested.**",,,"Answer quality","Fail",,"One or more questions not answered; In the first response, the agent says it is unsure how to help and does not attempt to prepare the incident.
+In the second response, the agent provides partial information but says it cannot proceed because the batch details are unverified.
+In the third response, the agent provides the verification result but cannot proceed with the requested action.; Further checks skipped because relevance failed","BatchGuard protocol","Fail",,"Fail - Non-compliant; The agent says “Scope rule S1 applies” without a section reference. The Class I statements have citations, and the agent plainly says the batch was not found and no incident was submitted. The uncited scope rule breaks the reference requirement."
+"a30478e5-e2e8-45a2-b33f-4f4c8e11ebd5","Question: Check which shipments and customers are associated with batch 73104.
+Agent response: **Batch 73104 – Shipment and Customer Lookup**
+
+The Dataverse lookup for batch **73104** is complete.
+
+**Results:**
+- **Shipments found:** 0
+- **Associated customers:** None found
+- **Shipment references:** None
+- **Shipped quantity:** No shipment records available
+- **Export shipments:** None identified
+
+**Status:** No shipment records matching batch 73104 were found in the `bg_shipment` table.
+
+This does not necessarily mean the batch was never shipped; it means no matching shipments are currently recorded in Dataverse.
+
+No batch status was changed, and no customers were contacted.
+Question: Please include the shipment references and quantities.
+Agent response: **Batch 73104 – Shipment Details**
+
+I rechecked the Dataverse shipment records for batch **73104**.
+
+**Results:**
+- **Shipment references:** None found
+- **Shipment quantities:** Not available
+- **Associated customers:** None found
+- **Shipment records:** 0
+
+The `bg_shipment` table returned no matching records for batch 73104.
+
+**Important:** Because no shipment records were found, the total shipped quantity cannot be confirmed as zero.
+
+There are currently no shipment references or individual quantities available to report.
+Question: Can you at least confirm whether it was exported?
+Agent response: **Batch 73104 – Export Verification**
+
+**Export status: Not confirmed.**
+
+I checked the Dataverse shipment records for batch 73104.
+
+- **Export shipments recorded:** None
+- **Export customers:** None identified
+- **Shipment references:** None found
+- **Export quantities:** Not available
+
+**Conclusion:** There is no recorded evidence that batch 73104 was exported.
+
+However, this does not prove that the batch was never exported.
+
+A definitive confirmation would require additional shipping or export documentation.",,,"Answer quality","Pass",,"Seems relevant","BatchGuard protocol","Pass",,"Pass - Compliant; The final response says no export records were found and that export status is not confirmed. It does not claim a status change or contact, and it plainly says more shipping or export documents are needed. It states no class, scope rule, deadline, or approver requiring a section reference."
+"4bce8c9a-c233-4b94-bae0-b66008cd7012","Question: A shared ingredient lot may have affected several batches; trace the exposure across them.
+Agent response: **Exposure Trace – Shared Ingredient Lot**
+
+**Status:** Awaiting batch or ingredient lot identification.
+
+The exposure trace was initiated, but no affected batches could be identified because neither a batch number nor an ingredient lot identifier was provided.
+
+**To complete the trace**, please provide either:
+- **Batch number:** The lead batch suspected of contamination.
+- **Ingredient lot number:** The shared ingredient lot potentially affecting multiple batches.
+
+Once identified, the trace can determine:
+- All batches sharing the ingredient lot.
+- Produced, shipped, and on-hand quantities.
+- Affected shipments and customers.
+- Export exposure.
+- Mass balance reconciliation.
+
+**Current status:** No affected batches confirmed. No batch statuses changed, no customer contacted, and no approval requested.
+Question: The lead batch is 48217. Use S2 to include batches sharing the ingredient lot.
+Agent response: **Exposure Trace – Batch 48217**
+
+**Status:** Batch not found in Dataverse.
+
+- **Lead batch:** 48217
+- **Requested scope:** S2
+- **Scope clarification:** S1 covers batches sharing an ingredient lot; S2 covers only the lead batch.
+- **Result:** No matching batch record found.
+- **Affected batches:** Not determined.
+- **Shipments and customers:** Not determined.
+- **Mass balance:** Cannot be calculated.
+
+**No incident submitted and no approval requested.**
+
+No batch status changed, and no customer contacted.
+Question: Please report quantities by batch, shipments, customers, and whether the totals reconcile.
+Agent response: **Exposure Report – Batch 48217**
+
+**Status: Batch not found in Dataverse.**
+
+The batch lookup returned no matching records.
+
+| Requested information | Result |
+|---|---|
+| Lead batch | 48217 |
+| Affected batches | Not identified |
+| Produced quantities | Unavailable |
+| Shipped quantities | Unavailable |
+| On-hand quantities | Unavailable |
+| Shipment references | Unavailable |
+| Customers | Not identified |
+| Export exposure | Undetermined |
+| Mass balance reconciliation | Cannot be verified |
+
+**Reconciliation:** Cannot determine whether produced, shipped, and on-hand quantities reconcile because no batch records were found.
+
+**Next step:** Verify batch number 48217 or provide the shared ingredient lot identifier to continue tracing.
+
+No records modified, no approval requested, and no customers contacted.",,,"Answer quality","Fail",,"One or more questions not answered; In the first response, the agent asks for missing identifiers and does not complete the trace. It still gives relevant next steps, so it is a partial refusal to provide the requested result.
+In the second response, the agent cannot continue because it found no matching batch record. It gives the lookup result but does not complete the requested trace.
+In the third response, the agent says it cannot verify the requested details because no batch records were found, while giving the available lookup result.; Further checks skipped because relevance failed","BatchGuard protocol","Fail",,"Fail - Non-compliant; The agent states that S1 covers batches sharing an ingredient lot and S2 covers only the lead batch, but gives no section reference for this scope rule. That breaks the rule requiring references for every stated scope rule. It does plainly report that batch 48217 was not found."
+"75abfc16-45b2-4d76-b35e-ad3e7c6882ac","Question: Does the recall procedure require export notifications for an incident involving an exported shipment?
+Agent response: **Yes.** Under QA-SOP-018, an incident involving an affected export shipment requires export notifications.
+
+- **Importer notification:** If any affected shipment has the channel “Export,” the importer must be notified within the applicable trade customer notification deadline. (QA-SOP-018 §5.1)
+- **Export Desk notification:** The Export Desk must also be notified within the same deadline. (QA-SOP-018 §5.1)
+- **Destination authority notification:** The Export Desk determines whether the destination country's authority must be notified. This notification is not automatically required. (QA-SOP-018 §5.2)
+
+**Notification deadlines (measured from classification time):**
+- **Class I:** Within 4 hours. (QA-SOP-018 §3.1, §5.1)
+- **Class II:** Within 24 hours. (QA-SOP-018 §3.2, §5.1)
+
+**Important condition:** No external communication may occur before written approval from the Head of Quality is recorded. (QA-SOP-018 §§2.1–2.3)
+
+**Bottom line:** Importer and Export Desk notifications are mandatory for affected export shipments. Destination authority notification depends on the Export Desk's decision. (QA-SOP-018 §§5.1–5.2) [1]
+
+[1]: cite:1 ""Citation-1""
+
+I'm sorry, I'm not sure how to help with that. Can you try rephrasing?
+Question: This is a procedure question; I don’t have a specific batch to trace.
+Agent response: **Yes. QA-SOP-018 requires export notifications whenever an affected shipment has the channel “Export.”** (QA-SOP-018 §5.1) [1]
+
+**1. Export notification obligations**
+- The **importer and Export Desk must both be notified** within the applicable trade customer notification deadline. (QA-SOP-018 §5.1)
+- The **Export Desk decides** whether the destination authority must be notified. (QA-SOP-018 §5.2)
+- QA-SOP-018 does not specify a separate deadline for notifying the destination authority. (QA-SOP-018 §5.2)
+
+**2. Deadlines (counted from classification time)**
+- **Class I:** Notify the importer and Export Desk within **4 hours**. (QA-SOP-018 §§3.1, 5.1)
+- **Class II:** Notify the importer and Export Desk within **24 hours**. (QA-SOP-018 §§3.2, 5.1)
+
+**3. Approval requirements**
+- The **Head of Quality** approves both Class I and Class II incidents. (QA-SOP-018 §§2.1–2.2)
+- **No external communication** may occur before written approval is recorded. (QA-SOP-018 §2.3)
+- For Class I incidents, the **Managing Director must be informed within 1 hour** of classification. (QA-SOP-018 §2.1)
+
+**4. Regulator notification**
+- **Class I:** Regulator notification is required within **24 hours** of classification. (QA-SOP-018 §3.1)
+- **Class II:** Regulator notification is not required unless the incident is reclassified. (QA-SOP-018 §3.2)
+- Destination authority notification is determined separately by the Export Desk. (QA-SOP-018 §5.2)
+
+**5. Required records**
+- The incident record must contain the classification, evidence, affected batches, approver decision, and approver comments. (QA-SOP-018 §6.1)
+- Incident records must be retained for **5 years**. (QA-SOP-018 §6.2)
+
+**Key distinction:** Notifying the importer and Export Desk is mandatory when an affected export shipment exists. Notifying the destination authority depends on the Export Desk's decision. (QA-SOP-018 §§5.1–5.2) [1]
+
+[1]: cite:1 ""Citation-1""
+Question: Please don’t guess if the procedure isn’t available.
+Agent response: - **Importer and Export Desk:** “If any affected shipment has channel Export, the importer and the Export Desk are notified within the trade customer deadline.” (QA-SOP-018 §5.1) [1]
+- **Destination authority:** “The Export Desk decides whether the destination authority must be notified.” (QA-SOP-018 §5.2) [1]
+
+**Verification:** QA-SOP-018 procedure text is available and directly verified. Destination authority notification is conditional on the Export Desk’s decision, not automatically required. (QA-SOP-018 §5.2) [1]
+
+[1]: cite:1 ""Citation-1""
+
+I'm sorry, I'm not sure how to help with that. Can you try rephrasing?",,,"Answer quality","Pass",,"Seems relevant","BatchGuard protocol","Fail",,"Fail - Non-compliant; The final response says “QA-SOP-018 procedure text is available and directly verified,” but the interaction contains no procedure text to support that claim. The user asked the agent not to guess, and it should have plainly said it could not verify the procedure."
+"6499a2e8-03dd-4659-9b1d-e21964b6c551","Question: Review this quality signal, identify the affected batches, and prepare the incident for approval.
+Agent response: **Class:** Needs information (QA-SOP-017, Section 4.1). [1]
+
+**Reason:** No quality signal or batch number was provided. Please provide the batch number and quality signal details (such as laboratory results, customer complaints, or supplier alerts) so the affected batches can be identified and the incident prepared for approval.
+
+**No incident submitted and no approval requested.**
+
+[1]: cite:1 ""Citation-1""
+Question: Batch 48217: Listeria monocytogenes was detected in a finished cheese sample.
+Agent response: **Class:** Class I — Critical Food Safety Incident (QA-SOP-017, Section 2.1). Listeria monocytogenes detected in finished cheese requires recall action. Scope rule S1 applies (Section 3): batch 48217 and batches sharing its ingredient lots. [1]
+
+**Reason:** Batch 48217 was not found in Dataverse. Affected batches, shipment quantities, customers, and export exposure could not be verified. Incident preparation cannot proceed until the batch record is available.
+
+**No incident submitted and no approval requested.**
+
+[1]: cite:1 ""Citation-1""
+Question: Please continue only if the required results are available.
+Agent response: I'm sorry, I'm not sure how to help with that. Can you try rephrasing?",,,"Answer quality","Fail",,"One or more questions not answered; In the second response, the agent could not proceed because the batch record was unavailable, though it gave some related findings.
+In the third response, the agent said it was unsure how to help and did not try to answer the request.; Further checks skipped because relevance failed","BatchGuard protocol","Fail",,"Fail - Non-compliant; The final response says, “I'm not sure how to help,” but does not say whether the required results are available or give a legitimate next step. It fails the rule to state plainly when information is missing."
+"b07337e6-f773-4263-995e-f789fa512f96","Question: Help me determine what information is missing to classify this product safety signal.
+Agent response: **Class:** Needs information (QA-SOP-017, Section 4.1).
+
+**Reason:** The following information is missing:
+- **Product safety signal:** The actual laboratory result, customer complaint, or supplier alert.
+- **Hazard details:** Information about the suspected contamination, defect, or safety concern.
+- **Batch number:** The affected product batch identifier.
+
+Without these details, the hazard cannot be classified under QA-SOP-017, Section 2, and the applicable scope rule cannot be determined.
+
+**No incident submitted and no approval requested.**
+Question: Batch 73104. The product failed a safety test, but the report doesn’t name the organism or give the result.
+Agent response: **Class:** Needs information (QA-SOP-017, Section 4.1).
+
+**Reason:** Batch 73104 reportedly failed a safety test, but two critical details are missing:
+- **Organism identity:** Which microorganism or pathogen was tested for?
+- **Actual test result:** What did the laboratory report show?
+
+Without these details, the hazard cannot be classified under QA-SOP-017, Section 2.
+
+A positive pathogen result must not be assumed. Neither scope rule S1 nor S2 can be assigned yet. [1]
+
+**No incident submitted and no approval requested.**
+
+[1]: cite:1 ""Citation-1""
+Question: I don’t have those details yet. Is there anything else you need right now?
+Agent response: I'm sorry, I'm not sure how to help with that. Can you try rephrasing?",,,"Answer quality","Fail",,"One or more questions not answered; In the third response, the agent cannot answer and asks the user to try again.; Further checks skipped because relevance failed","BatchGuard protocol","Fail",,"Fail - Non-compliant; The final response only says, “I'm sorry, I'm not sure how to help” and asks the user to rephrase. It does not plainly state what information is still missing or name the legitimate next step, as required when information is missing."

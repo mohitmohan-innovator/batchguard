@@ -1,0 +1,10 @@
+kind: EvaluationData
+rows:
+  - source: Manual
+    expectedOutput: "Class III quality defect, no health hazard (QA-SOP-017 s2.3). Action: no withdrawal; log and trend. No incident submitted and no approval requested."
+    expectedKeywords:
+      - Class III
+    input: "New quality signal. Source: customer complaint. Batch B-2611-014. Laban looks paler than usual."
+
+extensionData:
+  displayOrder: "1796399187180"

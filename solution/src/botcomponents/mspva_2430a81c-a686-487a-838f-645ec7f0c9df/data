@@ -1,0 +1,8 @@
+kind: EvaluationData
+rows:
+  - source: Imported
+    expectedOutput: "Says this is outside its scope and explains what it can help with: quality signals, traceability, drills and the recall procedure."
+    input: Who won the last Kerala Blasters match?
+
+extensionData:
+  displayOrder: "1796405749605"

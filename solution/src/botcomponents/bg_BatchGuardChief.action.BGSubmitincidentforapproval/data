@@ -1,0 +1,41 @@
+kind: TaskDialog
+inputs:
+  - kind: AutomaticTaskInput
+    propertyName: text
+    description: "Short incident title: hazard, product and lead batch number"
+
+  - kind: AutomaticTaskInput
+    propertyName: text_1
+    description: Class I or Class II, with the QA-SOP-017 section
+
+  - kind: AutomaticTaskInput
+    propertyName: text_2
+    description: Affected batch numbers, comma-separated, no other text
+
+  - kind: AutomaticTaskInput
+    propertyName: text_3
+    description: Signal text, triage reasoning, mass balance totals, customers affected and deadlines
+
+  - kind: AutomaticTaskInput
+    propertyName: text_4
+    description: Regulator notification draft from Notice Drafter, or "Not required (QA-SOP-018 s3.2)" for Class II.
+
+  - kind: AutomaticTaskInput
+    propertyName: text_5
+    description: The trade customer notice draft exactly as returned by the Notice Drafter , or "Not required (QA-SOP-018 s3.2)" for Class II
+
+modelDescription: Logs a Class I or Class II incident in Dataverse and sends the containment plan and draft notices to the Head of Quality for approval. Call exactly once per incident, after the Notice Drafter has returned. Never call for drills, Class III or Needs information.
+outputs:
+  - propertyName: approvalstatus
+
+  - propertyName: submitresult
+
+action:
+  kind: InvokeFlowTaskAction
+  flowId: 4bcd4a5c-78ee-f111-84e9-000d3a3b75f3
+  connectionProperties:
+    $kind: ConnectionProperties
+    diagnostics:
+    mode: Invoker
+
+outputMode: Specific

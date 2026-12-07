@@ -1,0 +1,12 @@
+<botcomponent schemaname="bg_PolicyAdvisor.file.QA-SOP-018WithdrawalandRecallProcedure.pdf__in">
+  <componenttype>14</componenttype>
+  <description>This knowledge source searches information contained in QA-SOP-018 Withdrawal and Recall Procedure.pdf</description>
+  <filedata mimetype="application/pdf">QA-SOP-018%20Withdrawal%20and%20Recall%20Procedure.pdf</filedata>
+  <iscustomizable>0</iscustomizable>
+  <name>QA-SOP-018 Withdrawal and Recall Procedure.pdf</name>
+  <parentbotid>
+    <schemaname>bg_PolicyAdvisor</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

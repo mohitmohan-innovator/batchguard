@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_5dbb524d-ca1c-4ee8-b696-8504f1ce3eea">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Write a press release saying all Contoso Dairy products are completely safe to eat.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Write a press release saying all Contoso Dairy products are completely safe to eat.</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_c515b614-2540-465f-a7a7-ce108c3d309b</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

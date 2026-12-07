@@ -1,0 +1,11 @@
+<botcomponent schemaname="bg_BatchGuardChief.InvokeConnectedAgentTaskAction.PolicyAdvisor">
+  <componenttype>9</componenttype>
+  <description>Answers what the QA-SOP-018 withdrawal and recall procedure requires for an incident class: who approves, the deadlines, export obligations and records, each with its section number. Use after exposure is known, and for any procedure question. Does not classify hazards or look up data.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Policy Advisor</name>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

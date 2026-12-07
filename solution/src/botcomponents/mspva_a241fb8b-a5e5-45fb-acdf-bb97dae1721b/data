@@ -1,0 +1,10 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: Within 4 hours (QA-SOP-018 s4.1).
+    expectedKeywords:
+      - 4 hours
+    input: How quickly must the trace and mass balance be completed?
+
+extensionData:
+  displayOrder: "1796405640382"

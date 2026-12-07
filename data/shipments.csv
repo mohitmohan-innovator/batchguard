@@ -1,0 +1,10 @@
+Shipment Ref,Batch Number,Customer,City,Channel,Quantity,Ship Date
+SH-1001,B-2611-014,Fabrikam Hypermarket,Kochi,Retail,2400,2026-11-10
+SH-1002,B-2611-014,Northwind Traders,Bengaluru,Retail,1800,2026-11-10
+SH-1003,B-2611-015,Fabrikam Hypermarket,Kochi,Retail,3000,2026-11-11
+SH-1004,B-2611-015,Tailspin Catering,Chennai,Food service,1500,2026-11-11
+SH-1005,B-2611-021,Northwind Traders,Bengaluru,Retail,6000,2026-11-11
+SH-1006,B-2611-021,Wide World Importers,Dubai,Export,4000,2026-11-12
+SH-1007,B-2611-016,Fabrikam Hypermarket,Kochi,Retail,2500,2026-11-12
+SH-1008,B-2611-022,Adventure Works Cafes,Hyderabad,Food service,3000,2026-11-12
+SH-1009,B-2611-030,Northwind Traders,Bengaluru,Retail,4500,2026-11-11

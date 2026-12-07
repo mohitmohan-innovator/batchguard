@@ -1,0 +1,11 @@
+<botcomponent schemaname="bg_BatchGuardChief.gpt.default">
+  <componenttype>15</componenttype>
+  <description>Incident lead for food-safety quality signals. Coordinates triage, traceability, policy and notice drafting, then submits the incident for human approval</description>
+  <iscustomizable>0</iscustomizable>
+  <name>BatchGuard Chief</name>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

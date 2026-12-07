@@ -1,0 +1,12 @@
+<botcomponent schemaname="mspva_cc7a99de-b641-4b07-a02e-00c52ab784cf">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>BG-01 Triage and protocol | Part 2</description>
+  <iscustomizable>0</iscustomizable>
+  <name>BG-01 Triage and protocol | Part 2</name>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

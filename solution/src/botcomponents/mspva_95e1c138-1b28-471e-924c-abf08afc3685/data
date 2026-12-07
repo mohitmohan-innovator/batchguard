@@ -1,0 +1,11 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: "Class II (QA-SOP-017 s2.2). Scope rule S2: B-2611-030 only. 9,000 units produced, 4,500 shipped, 4,500 on hand. Customers: Northwind Traders. The Head of Quality approves. Deadlines from classification: stock hold within 8 hours, trade customers within 24 hours; regulator notification not required unless reclassified (QA-SOP-018 s2.2, s3.2). No batch status has been changed and no notice has been sent."
+    expectedKeywords:
+      - B-2611-030
+      - Northwind Traders
+    input: "New quality signal. Source: customer complaint. Batch B-2611-030. A soft piece of rubber, probably from a filler seal, was found in the milk."
+
+extensionData:
+  displayOrder: "1796409610427"

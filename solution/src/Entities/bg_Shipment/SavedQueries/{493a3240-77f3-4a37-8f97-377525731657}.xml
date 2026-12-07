@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>1</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{493a3240-77f3-4a37-8f97-377525731657}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="bg_shipmentref" select="1" icon="1" preview="1">
+        <row name="result" id="bg_shipmentid">
+          <cell name="bg_shipmentref" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>4</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="bg_shipment">
+          <attribute name="bg_shipmentid" />
+          <attribute name="bg_shipmentref" />
+          <attribute name="createdon" />
+          <order attribute="bg_shipmentref" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <filter type="or" isquickfindfields="1">
+            <condition attribute="bg_shipmentref" operator="like" value="{0}" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Quick Find Active Shipments" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

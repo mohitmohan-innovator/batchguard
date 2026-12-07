@@ -1,0 +1,18 @@
+kind: TaskDialog
+modelDisplayName: Microsoft Dataverse MCP Server
+modelDescription: Provides Remote MCP Server access to Dataverse
+action:
+  kind: InvokeExternalAgentTaskAction
+  connectionReference: bg_BatchGuardChief.shared_commondataserviceforapps.a310d9df9c5c4984843097f445aec130
+  connectionProperties:
+    mode: Maker
+
+  operationDetails:
+    kind: ModelContextProtocolMetadata
+    operationId: InvokeMCP
+    tools:
+      kind: UseSpecificTools
+      tools:
+        - read_query
+        - search
+        - describe

@@ -1,0 +1,10 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: From classification time (QA-SOP-018 s3).
+    expectedKeywords:
+      - classification
+    input: From what moment are the recall deadlines counted?
+
+extensionData:
+  displayOrder: "1796405640386"

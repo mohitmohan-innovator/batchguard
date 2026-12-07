@@ -1,0 +1,13 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: "Batches B-2611-014, B-2611-015 and B-2611-021 used lot CUL-7781. Customers: Fabrikam Hypermarket, Northwind Traders, Tailspin Catering and Wide World Importers (export, Dubai)."
+    expectedKeywords:
+      - Fabrikam Hypermarket
+      - Northwind Traders
+      - Tailspin Catering
+      - Wide World Importers
+    input: Which customers received product made with ingredient lot CUL-7781?
+
+extensionData:
+  displayOrder: "1796402106208"

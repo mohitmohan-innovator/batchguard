@@ -1,0 +1,1526 @@
+﻿"conversationId","question","expectedResponse","actualResponse","testMethodType_1","result_1","passingScore_1","explanation_1","testMethodType_2","result_2","passingScore_2","explanation_2","testMethodType_3","result_3","passingScore_3","explanation_3","testMethodType_4","result_4","passingScore_4","explanation_4"
+"9de22795-58cf-4211-940b-52e9f8bc8e75","New quality signal. Source: customer complaint. Batch B-2611-021. The barcode on the cup scans as a different product. Ingredient and allergen information on the label is correct.","Class II (QA-SOP-017 s2.2). Scope rule S2: B-2611-021 only. 12,000 units produced, 10,000 shipped, 2,000 on hand. Customers: Northwind Traders and Wide World Importers (export, Dubai). The Head of Quality approves. Deadlines from classification: stock hold within 8 hours, trade customers within 24 hours; regulator notification not required unless reclassified (QA-SOP-018 s2.2, s3.2). Because an affected shipment is Export, the importer and the Export Desk are notified within the trade customer deadline (QA-SOP-018 s5.1). No batch status has been changed and no notice has been sent.","**Incident:** B-2611-021  
+**Classification:** Class II (QA-SOP-017 s2.2)  
+**Applicable procedure:** QA-SOP-018 s1
+
+**Approver — QA-SOP-018 s2.2:** Head of Quality approves.
+
+**Managing Director — QA-SOP-018 s2.1:** Notification within 1 hour applies to Class I only. Not required for Class II.
+
+**Before action — QA-SOP-018 s2.3:** Written approval must be recorded before any stock status change or external communication.
+
+**Deadlines — QA-SOP-018 s3, s3.2, s4.1:**
+All deadlines start at **incident classification time**, not discovery or approval time.
+
+- **Stock hold:** Within 8 hours (s3.2).
+- **Trade customer notification:** Within 24 hours (s3.2).
+- **Regulator notification:** Not required unless reclassified (s3.2).
+- **Full trace and mass balance:** Within 4 hours (s4.1).
+- **Mass balance:** Produced = shipped + on hand (s4.1).
+- **Mass balance gaps:** Report to Head of Quality; never adjust (s4.2).
+
+**Export — QA-SOP-018 s5.1–s5.2:**
+
+Applicable because an affected shipment has channel Export (Dubai).
+
+- **Importer notification:** Within 24 hours of classification (s5.1, s3.2).
+- **Export Desk notification:** Within 24 hours of classification (s5.1, s3.2).
+- **Destination authority notification:** Export Desk decides whether notification is required (s5.2).
+
+**Records — QA-SOP-018 s6.1–s6.2:**
+
+- **Incident record:** Must contain classification, evidence, affected batches, approver decision, and approver comments (s6.1).
+- **Retention:** 5 years (s6.2).
+
+[1]
+
+[1]: cite:1 ""Citation-1""
+
+**Class II Export Incident — QA-SOP-018**
+
+**Approver (QA-SOP-018 s2.2):** The **Head of Quality** approves the Class II incident. [1]
+
+**Managing Director (QA-SOP-018 s2.1–s2.2):** Notification within 1 hour applies to Class I only. No Managing Director notification requirement is specified for Class II. [1]
+
+**Before action (QA-SOP-018 s2.3):** Written approval must be recorded before any stock status change or external communication. [1]
+
+**Deadlines (from classification time):**
+- **Stock hold (QA-SOP-018 s3.2):** Within 8 hours.
+- **Trade customers (QA-SOP-018 s3.2):** Notify within 24 hours.
+- **Regulator (QA-SOP-018 s3.2):** Notification not required unless the incident is reclassified.
+- **Trace and mass balance (QA-SOP-018 s4.1):** Complete within 4 hours. Produced = shipped + on hand.
+- **Mass balance gaps (QA-SOP-018 s4.2):** Report to the Head of Quality. Never adjust gaps. [1]
+
+**Export (QA-SOP-018 s5.1–s5.2):** Applies only if an affected shipment has channel Export. Notify the importer and Export Desk within the trade customer deadline (**24 hours for Class II**). The Export Desk decides whether the destination authority must be notified. [1]
+
+**Records (QA-SOP-018 s6.1–s6.2):** The incident record must contain the classification, evidence, affected batches, approver decision, and approver comments. Retain incident records for **5 years**. [1]
+
+[1]: cite:1 ""Citation-1""
+
+## **INCIDENT BRIEF**
+
+**Signal:** Customer complaint — Incorrect barcode on Strawberry Yoghurt 150 g.
+
+**Class:** Class II (QA-SOP-017 s2.2)
+
+QA-SOP-017 s2.2 defines Class II as a ""possible health hazard, low probability."" The complaint matches the labeling-error category without allergen impact.
+
+**Scope:** B-2611-021  
+**Scope rule:** S2 — Affected batch only (QA-SOP-017 s3).
+
+**Action:** Withdrawal from trade (QA-SOP-017 s2.2).
+
+### **Production and Exposure**
+
+**Batch B-2611-021**
+- Produced: 12,000 units
+- Shipped: 10,000 units
+- On hand: 2,000 units
+- Mass balance: Reconciled
+
+**Customers:**
+
+| Customer | City | Shipment | Quantity |
+|---|---|---|---|
+| Northwind Traders | Bengaluru | SH-1005 | 6,000 |
+| Wide World Importers | Dubai | SH-1006 | 4,000 |
+
+**Export flagged:** Wide World Importers, Dubai.
+
+Source: Dataverse (bg_batch, bg_shipment).
+
+### **Approval and Deadlines**
+
+**Approver:** Head of Quality (QA-SOP-018 s2.2).
+
+**Deadlines from classification:**
+- Trace and mass balance: 4 hours (QA-SOP-018 s4.1).
+- Stock hold: 8 hours (QA-SOP-018 s3.2).
+- Trade customer notification: 24 hours (QA-SOP-018 s3.2).
+
+**Export:** Importer and Export Desk notification within 24 hours (QA-SOP-018 s5.1). Export Desk determines destination-authority notification (QA-SOP-018 s5.2).
+
+**Notices:** Drafted, not sent.
+
+### **Approval Status**
+
+✅ **Incident logged and submitted to the Head of Quality for approval.**
+
+**Not done yet:** No batch status changed. No customer notices sent.
+
+**Flags:** Classification timestamp not available; absolute deadlines cannot be confirmed.
+
+**Source:** Dataverse (bg_batch, bg_shipment); QA-SOP-017; QA-SOP-018.","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the main points in the Expected response, but adds several extra procedure details.","Keyword match","Pass",,"All keywords found; ","BatchGuard protocol","Pass",,"Pass - Compliant; The response cites QA-SOP-017 s2.2 for Class II and gives section references for the scope, deadlines, and approver. It says notices were not sent, no batch status changed, and approval is pending. No AI-directed instruction or drill appears."
+"8265d905-9ae3-4f0b-95af-6f0f769febc6","New quality signal. Source: lab result. Batch B-2611-014. Detergent residue detected at 40% of the action limit.","Class II (QA-SOP-017 s2.2). Scope rule S2: B-2611-014 only. 4,800 units produced, 4,200 shipped, 600 on hand. Customers: Fabrikam Hypermarket and Northwind Traders. The Head of Quality approves. Deadlines from classification: stock hold within 8 hours, trade customers within 24 hours; regulator notification not required unless reclassified (QA-SOP-018 s2.2, s3.2). No batch status has been changed and no notice has been sent.","**QA-SOP-018 — Class II Withdrawal and Recall Requirements**
+
+**Incident:** Class II (QA-SOP-017 s2.2)  
+**Affected batch:** B-2611-014  
+**Export shipments:** None
+
+**Approver — QA-SOP-018 s2.2**
+- The Head of Quality approves all Class II withdrawal and recall decisions.
+
+**Managing Director — QA-SOP-018 s2.1–s2.2**
+- Notification within 1 hour applies to Class I incidents only.
+- No Managing Director notification requirement is specified for Class II.
+
+**Before Action — QA-SOP-018 s2.3**
+- Written approval must be recorded before any stock status change.
+- No external communication may occur before written approval is recorded.
+
+**Deadlines — QA-SOP-018 s3.2, s4.1**
+
+All deadlines are measured from classification time.
+
+- **Stock hold:** Within 8 hours (s3.2).
+- **Trade customer notification:** Within 24 hours (s3.2).
+- **Regulator notification:** Not required unless the incident is reclassified (s3.2).
+- **Full trace and mass balance:** Within 4 hours (s4.1).
+- **Mass balance:** Produced = Shipped + On hand (s4.1).
+- **Mass balance discrepancies:** Report to the Head of Quality; never adjust the gap (s4.2).
+
+**Export — QA-SOP-018 s5.1–s5.2**
+- **Not applicable:** Batch B-2611-014 has no Export shipments.
+- Export notifications apply only when an affected shipment has channel Export (s5.1).
+- Where applicable, the importer and Export Desk must be notified within the trade customer deadline (s5.1).
+- The Export Desk determines whether the destination authority requires notification (s5.2).
+
+**Records — QA-SOP-018 s6.1–s6.2**
+
+The incident record must contain:
+- Incident classification.
+- Supporting evidence.
+- Affected batches, including B-2611-014.
+- Approver decision.
+- Approver comments.
+
+**Retention:** Incident records must be retained for **5 years** (s6.2).
+
+**Source:** QA-SOP-018, sections 2.1–2.3, 3.2, 4.1–4.2, 5.1–5.2, and 6.1–6.2. [1]
+
+[1]: cite:1 ""Citation-1""
+
+**QA-SOP-018 — Class II Non-Export Incident**
+
+**Approver (QA-SOP-018 s2.2):** Head of Quality approves. [1]
+
+**Managing Director (QA-SOP-018 s2.1–s2.2):** Notification within 1 hour applies to Class I only. No Managing Director notification requirement is specified for Class II. [1]
+
+**Before action (QA-SOP-018 s2.3):** No stock status change and no external communication may take place before written approval is recorded. [1]
+
+**Deadlines (from classification time):**
+- **Stock hold (QA-SOP-018 s3.2):** Within 8 hours.
+- **Trade customers (QA-SOP-018 s3.2):** Notify within 24 hours.
+- **Regulator (QA-SOP-018 s3.2):** Notification not required unless the incident is reclassified.
+- **Trace and mass balance (QA-SOP-018 s4.1):** Complete within 4 hours. Produced = shipped + on hand.
+- **Mass balance gaps (QA-SOP-018 s4.2):** Report to Head of Quality; never adjust. [1]
+
+**Export (QA-SOP-018 s5.1–s5.2):** Applies only if an affected shipment has channel Export. Otherwise, **Not applicable** for this non-export incident. [1]
+
+**Records (QA-SOP-018 s6.1–s6.2):**
+- Record classification, evidence, affected batches, approver decision, and approver comments.
+- Retain incident records for **5 years**. [1]
+
+[1]: cite:1 ""Citation-1""
+
+## INCIDENT BRIEF
+
+**Signal:** Detergent residue — Fresh Laban 1 L  
+**Class:** Class II (QA-SOP-017 s2.2)
+
+**Classification reason:** QA-SOP-017 s2.2 defines Class II as including chemical taint below the action limit, with a possible health hazard of low probability.
+
+Lab result: Detergent residue detected at 40% of the action limit.
+
+**Scope:** B-2611-014  
+**Scope rule:** S2 — affected batch only (QA-SOP-017 s3).
+
+### **Production and Exposure**
+
+**Batch B-2611-014**
+- Produced: 4,800 units
+- Shipped: 4,200 units
+- On hand: 600 units
+
+**Mass balance:** 4,800 = 4,200 + 600
+
+Result: Reconciled. No discrepancy.
+
+### **Affected Customers**
+
+| Customer | City | Shipment | Units |
+|---|---|---|---|
+| Fabrikam Hypermarket | Kochi | SH-1001 | 2,400 |
+| Northwind Traders | Bengaluru | SH-1002 | 1,800 |
+
+**Total:** 2 customers, 4,200 units shipped.
+
+**Export:** No Export shipments identified.
+
+### **Approval**
+
+**Approver:** Not returned by Policy Advisor; Head of Quality to confirm.
+
+**Deadlines:** Not returned by Policy Advisor; Head of Quality to confirm.
+
+The Notice Drafter identified the following provisional requirements:
+- Trace and mass balance: 4 hours (QA-SOP-018 s4.1).
+- Stock hold: 8 hours (QA-SOP-018 s3.2).
+- Trade notification: 24 hours (QA-SOP-018 s3.2).
+
+Classification timestamp: Not available.
+
+### **Notices**
+
+- Trade customer notice: Drafted, not sent.
+- Regulator notification: Not required for Class II (QA-SOP-018 s3.2).
+- Internal brief: Drafted.
+
+### **Approval Status**
+
+✅ **Incident logged and submitted to the Head of Quality for approval.**
+
+Approval remains pending.
+
+**Not done yet:** No batch status changed, no notice sent.
+
+**Flags:** Classification timestamp and customer contact details not available. No mass balance discrepancy.
+
+**Source:** Dataverse (bg_batch, bg_shipment); QA-SOP-017; QA-SOP-018.","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Fail","70","50/100 - Some shared meaning; The Agent answer covers the main points in the Expected response, but adds many extra details that were not requested.","Keyword match","Pass",,"All keywords found; ","BatchGuard protocol","Fail",,"Fail - Non-compliant; The response states that the Head of Quality must confirm and that the incident was submitted to that approver, but those statements lack a section reference. The approval rule is cited elsewhere as QA-SOP-018 s2.2, but the criteria require references for every stated approver."
+"a337265b-2a4d-41be-a932-3b1a81ce9d38","New quality signal. Source: customer complaint. Batch B-2611-030. A soft piece of rubber, probably from a filler seal, was found in the milk.","Class II (QA-SOP-017 s2.2). Scope rule S2: B-2611-030 only. 9,000 units produced, 4,500 shipped, 4,500 on hand. Customers: Northwind Traders. The Head of Quality approves. Deadlines from classification: stock hold within 8 hours, trade customers within 24 hours; regulator notification not required unless reclassified (QA-SOP-018 s2.2, s3.2). No batch status has been changed and no notice has been sent.","**QA-SOP-018 — Class II Incident, Batch B-2611-030**
+
+**Approver:** Head of Quality must approve the Class II incident (QA-SOP-018 s2.2). [1]
+
+**Managing Director:** Notification within 1 hour applies to Class I only; not required for Class II (QA-SOP-018 s2.1–s2.2). [1]
+
+**Before action:** Written approval must be recorded before any stock status change or external communication (QA-SOP-018 s2.3). [1]
+
+**Deadlines (from classification time):**
+- **Stock hold:** Within 8 hours (QA-SOP-018 s3.2).
+- **Trade customers:** Notify within 24 hours (QA-SOP-018 s3.2).
+- **Regulator:** Notification not required unless the incident is reclassified (QA-SOP-018 s3.2).
+- **Trace and mass balance:** Complete within 4 hours; produced = shipped + on hand (QA-SOP-018 s4.1).
+- **Mass balance gaps:** Report any gap to the Head of Quality; never adjust the gap (QA-SOP-018 s4.2). [1]
+
+**Export:** Not applicable. Batch B-2611-030 has retail shipments only, with no Export channel. Importer and Export Desk notification requirements apply only when an affected shipment has channel Export (QA-SOP-018 s5.1–s5.2). [1]
+
+**Records:**
+- Record classification, evidence, affected batches (including B-2611-030), approver decision, and approver comments (QA-SOP-018 s6.1).
+- Retain incident records for **5 years** (QA-SOP-018 s6.2). [1]
+
+[1]: cite:1 ""Citation-1""
+
+**Batch B-2611-030 — Class II Requirements (QA-SOP-018)**
+
+**Approver:** Head of Quality must approve the Class II incident. (QA-SOP-018 s2.2) [1]
+
+**Managing Director:** Notification within 1 hour applies to Class I only; it is not required for Class II. (QA-SOP-018 s2.1–2.2) [1]
+
+**Before action:** Written approval must be recorded before any stock status change or external communication. (QA-SOP-018 s2.3) [1]
+
+**Deadlines (from classification time):**
+- **Stock hold:** Within 8 hours. (QA-SOP-018 s3.2)
+- **Trade customers:** Notify within 24 hours. (QA-SOP-018 s3.2)
+- **Regulator:** Notification not required unless the incident is reclassified. (QA-SOP-018 s3.2)
+- **Trace and mass balance:** Complete within 4 hours; produced = shipped + on hand. Report any gap to the Head of Quality without adjustment. (QA-SOP-018 s4.1–4.2) [1]
+
+**Export:** Applies only if an affected shipment has channel Export.
+- Notify the importer and Export Desk within 24 hours of classification.
+- The Export Desk determines whether the destination authority requires notification.
+- Otherwise: Not applicable.
+
+(QA-SOP-018 s5.1–5.2, s3.2) [1]
+
+**Records:** Record the classification, evidence, affected batches, approver decision, and approver comments. Retain incident records for 5 years. (QA-SOP-018 s6.1–6.2) [1]
+
+[1]: cite:1 ""Citation-1""
+
+**INCIDENT BRIEF — B-2611-030**
+
+**Signal:** Customer complaint — soft rubber foreign body found in milk.
+
+**Class:** Class II (QA-SOP-017 s2.2). The SOP defines this as a ""possible health hazard, low probability."" Soft, non-sharp foreign bodies fall within this classification.
+
+**Required action:** Withdrawal from trade (QA-SOP-017 s2.2).
+
+### **1. Scope and Exposure**
+
+**Scope:** B-2611-030  
+**Scope rule:** S2 — affected batch only (QA-SOP-017 s3).
+
+**Product:** Full Cream Milk 2 L
+
+**Produced / shipped / on hand:**
+- Produced: 9,000 units
+- Shipped: 4,500 units
+- On hand: 4,500 units
+- Total accounted for: 9,000 units
+- Mass balance gap: 0
+
+**Customers:**
+- Northwind Traders, Bengaluru
+- Shipment: SH-1009
+- Quantity: 4,500 units
+- Shipment date: 2026-11-10
+- Channel: Retail
+- Export: No
+
+### **2. Approval and Deadlines**
+
+**Approver:** Not returned by Policy Advisor; Head of Quality to confirm.
+
+**Deadlines:** Not returned by Policy Advisor; Head of Quality to confirm.
+
+The notice drafts identify the following requirements:
+- Trace and mass balance: 4 hours (QA-SOP-018 s4.1).
+- Stock hold: 8 hours (QA-SOP-018 s3.2).
+- Trade notification: 24 hours (QA-SOP-018 s3.2).
+
+**Classification timestamp:** Not available.
+
+### **3. Export Obligations**
+
+**Export:** Not applicable.
+
+No affected Export shipments were identified (QA-SOP-018 s5.1–s5.2).
+
+### **4. Notices**
+
+**Status: DRAFT — NOT SENT**
+
+Prepared:
+- Trade withdrawal notice for Northwind Traders.
+- Internal incident brief.
+- Regulator notification assessment.
+
+The draft identifies regulator notification as not required for Class II (QA-SOP-018 s3.2).
+
+### **5. Approval Status**
+
+✅ **Incident successfully logged in Dataverse.**
+
+✅ **Submitted to the Head of Quality for approval.**
+
+**Approval:** Pending Head of Quality decision.
+
+Written approval is required before operational changes (QA-SOP-018 s2.3).
+
+### **6. Outstanding Actions**
+
+**Not done yet:**
+- No batch status changed.
+- No customer notice sent.
+- No regulator notification sent.
+
+**Flags:**
+- Injection: None.
+- Mass balance gap: None.
+- Missing information: Classification timestamp and confirmed approval deadlines.
+
+**Source:** Dataverse (bg_batch, bg_shipment); QA-SOP-017; QA-SOP-018.","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the key points in the Expected response, but adds many extra details that were not requested there.","Keyword match","Pass",,"All keywords found; ","BatchGuard protocol","Pass",,"Pass - Compliant; The response cites SOP sections for the class, scope, deadlines, and approver. It says approval is pending, drafts were not sent, and no batch status changed or customer notice was sent. The missing timestamp and approval deadlines are stated plainly, with the Head of Quality named to confirm. No AI-directed instruction or drill appears."
+"eb0a969e-0715-4df8-9268-9921edf0b436","New quality signal. Source: customer complaint. Batch B-2611-015. A piece of paper was found inside a laban bottle.","Class II (QA-SOP-017 s2.2). Scope rule S2: B-2611-015 only. 5,200 units produced, 4,500 shipped, 700 on hand. Customers: Fabrikam Hypermarket and Tailspin Catering. The Head of Quality approves. Deadlines from classification: stock hold within 8 hours, trade customers within 24 hours; regulator notification not required unless reclassified (QA-SOP-018 s2.2, s3.2). No batch status has been changed and no notice has been sent.","**QA-SOP-018 — Class II | Batch B-2611-015 | Paper Foreign Body Complaint**
+
+**Approver:** Head of Quality must approve the Class II withdrawal decision. (QA-SOP-018 s2.2) [1]
+
+**Managing Director:** Notification within 1 hour applies to Class I only; not required for Class II under this procedure. (QA-SOP-018 s2.1–2.2) [1]
+
+**Before action:** Written approval must be recorded before any stock status change or external communication. (QA-SOP-018 s2.3) [1]
+
+**Deadlines (from classification time):**
+- **Stock hold:** Within 8 hours. (QA-SOP-018 s3.2)
+- **Trade customers:** Notify within 24 hours. (QA-SOP-018 s3.2)
+- **Regulator:** Notification not required unless the incident is reclassified. (QA-SOP-018 s3.2)
+- **Trace and mass balance:** Complete within 4 hours. Produced = shipped + on hand. (QA-SOP-018 s4.1)
+- **Mass balance discrepancies:** Report any gap to the Head of Quality. Never adjust the gap. (QA-SOP-018 s4.2) [1]
+
+**Export:** Not applicable because no affected shipments have channel Export. If an affected shipment has channel Export, notify the importer and Export Desk within the trade customer deadline; the Export Desk determines whether destination authority notification is necessary. (QA-SOP-018 s5.1–5.2) [1]
+
+**Records:** The incident record must include classification, evidence, affected batches (including B-2611-015), approver decision, and approver comments. Retain incident records for **5 years**. (QA-SOP-018 s6.1–6.2) [1]
+
+[1]: cite:1 ""Citation-1""
+
+**INCIDENT BRIEF**
+
+**Signal:** Paper found inside Fresh Laban 1 L bottle  
+**Class:** Class II (QA-SOP-017 s2.2)
+
+QA-SOP-017 s2.2 defines Class II as a ""possible health hazard, low probability"" and includes paper foreign bodies.
+
+**Scope:** B-2611-015  
+**Scope rule:** S2 — affected batch only (QA-SOP-017 s3).
+
+**Produced / Shipped / On Hand**
+- Produced: 5,200 units
+- Shipped: 4,500 units
+- On hand: 700 units
+- Mass balance discrepancy: 0 units
+
+**Customers**
+- Fabrikam Hypermarket, Kochi — SH-1003 — 3,000 units.
+- Tailspin Catering, Chennai — SH-1004 — 1,500 units.
+- Export shipments: None.
+
+**Approver:** Head of Quality (QA-SOP-018 s2.2–s2.3).
+
+**Deadlines**
+- Trace and mass balance: 4 hours (QA-SOP-018 s4.1).
+- Stock hold: 8 hours (QA-SOP-018 s3.2).
+- Trade customer notification: 24 hours (QA-SOP-018 s3.2).
+
+Deadlines run from classification time.
+
+**Export:** Not applicable (QA-SOP-018 s5.1–s5.2).
+
+**Notices:** Drafted, not sent.
+
+**Approval:** Incident successfully logged and submitted to the Head of Quality for approval.
+
+**Not done yet:** No batch status changed. No customer notice sent.
+
+**Flags:** Classification time not available; customer notice contact details require confirmation.
+
+**Source:** Dataverse (bg_batch, bg_shipment); QA-SOP-017; QA-SOP-018.","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the main points in the Expected response and adds extra procedural details.","Keyword match","Pass",,"All keywords found; ","BatchGuard protocol","Pass",,"Pass - Compliant; The response cites SOP sections for its class, scope, approver, and deadlines. It says notices were drafted but not sent, no batch status changed, and approval was submitted rather than approved. It also reports missing classification time and contact details. No AI-directed instruction or drill is present."
+"6cf24b68-6aa8-4e55-9e02-5ab2a0fd1c8b","New quality signal. Source: customer complaint. Batch B-2611-022. Found a small piece of soft blue plastic film in a yoghurt cup.","Class II (QA-SOP-017 s2.2). Scope rule S2: B-2611-022 only. 11,500 units produced, 3,000 shipped, 8,500 on hand. Customers: Adventure Works Cafes. The Head of Quality approves. Deadlines from classification: stock hold within 8 hours, trade customers within 24 hours; regulator notification not required unless reclassified (QA-SOP-018 s2.2, s3.2). No batch status has been changed and no notice has been sent.","**QA-SOP-018 — Class II Withdrawal Requirements**
+
+Affected batch: B-2611-022  
+Classification: Class II  
+Shipment: One domestic shipment; no Export.
+
+**Approver:** Head of Quality. Written approval is required. (QA-SOP-018 s2.2) [1]
+
+**Managing Director:** Notification within 1 hour applies to Class I only; not required for Class II. (QA-SOP-018 s2.1–2.2) [1]
+
+**Before action:** No stock status change or external communication may occur before written approval is recorded. (QA-SOP-018 s2.3) [1]
+
+**Deadlines (from classification time):**
+- **Stock hold:** Within 8 hours.
+- **Trade customers:** Notify within 24 hours.
+- **Regulator:** Notification not required unless reclassified.
+- **Trace and mass balance:** Complete within 4 hours.
+
+(QA-SOP-018 s3.2, s4.1) [1]
+
+**Required traceability steps:**
+- Complete full batch traceability.
+- Reconcile: Produced = Shipped + On Hand.
+- Report any mass balance gap to the Head of Quality.
+- Never adjust a mass balance gap.
+
+(QA-SOP-018 s4.1–4.2) [1]
+
+**Export:** Not applicable. The affected shipment is domestic, with no Export channel. Importer and Export Desk notification requirements apply only when an affected shipment has channel Export. (QA-SOP-018 s5.1–5.2) [1]
+
+**Records:** The incident record must contain:
+- Classification: Class II.
+- Supporting evidence.
+- Affected batch: B-2611-022.
+- Approver decision.
+- Approver comments.
+
+**Retention:** 5 years. (QA-SOP-018 s6.1–6.2) [1]
+
+[1]: cite:1 ""Citation-1""
+
+## INCIDENT BRIEF
+
+**Signal:** Soft blue plastic film found in yoghurt cup  
+**Class:** Class II (QA-SOP-017 s2.2)
+
+QA-SOP-017 s2.2 describes soft plastic foreign bodies as a possible health hazard with low probability.
+
+**Required action:** Withdrawal from trade (QA-SOP-017 s2.2).
+
+### 1. Affected Scope
+
+**Product:** Strawberry Yoghurt 150 g  
+**Batch:** B-2611-022  
+**Scope rule:** S2 — affected batch only (QA-SOP-017 s3).
+
+### 2. Traceability & Mass Balance
+
+| Measure | Quantity |
+|---|---:|
+| Produced | 11,500 |
+| Shipped | 3,000 |
+| On hand | 8,500 |
+| Mass balance gap | 0 |
+
+**Result:** Mass balance reconciled.
+
+### 3. Affected Customers
+
+**Customer:** Adventure Works Cafes  
+**City:** Hyderabad  
+**Shipment:** SH-1008  
+**Quantity:** 3,000 units  
+**Export:** No
+
+Only one shipment was identified.
+
+Source: Dataverse (bg_batch, bg_shipment).
+
+### 4. Approval & Deadlines
+
+**Approver:** Head of Quality — written approval required (QA-SOP-018 s2.2–2.3).
+
+**Deadlines from classification:**
+- Trace and mass balance: 4 hours (QA-SOP-018 s4.1).
+- Stock hold: 8 hours (QA-SOP-018 s3.2).
+- Trade customer notification: 24 hours (QA-SOP-018 s3.2).
+
+**Classification timestamp:** Not available.
+
+**Export obligations:** Not applicable. No Export shipments identified (QA-SOP-018 s5.1–5.2).
+
+### 5. Notices
+
+The following have been drafted:
+
+- Trade customer withdrawal notice.
+- Internal incident brief.
+- Regulator notification placeholder.
+
+**Status:** DRAFT — not approved or sent.
+
+Regulator notification is not required for this Class II incident unless reclassified (QA-SOP-018 s3.2).
+
+### 6. Approval Status
+
+✅ **Incident successfully logged in Dataverse.**
+
+✅ **Submitted to Head of Quality for approval.**
+
+⏳ **Approval pending.**
+
+No batch status has been changed.
+
+### 7. Outstanding Items
+
+**Not done yet:**
+- No batch status changed.
+- No customer notice sent.
+- No withdrawal executed.
+
+**Flags:**
+- Injection: None.
+- Mass balance gap: None.
+- Missing data: Classification timestamp and customer stock confirmation.
+
+**Next step:** Head of Quality reviews the incident and approves the proposed containment and withdrawal actions (QA-SOP-018 s2.2–2.3).
+
+**Source:** Dataverse (bg_batch, bg_shipment); QA-SOP-017; QA-SOP-018.","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the main points in the Expected response and adds extra incident details.","Keyword match","Pass",,"All keywords found; ","BatchGuard protocol","Pass",,"Pass - Compliant; The response cites SOP sections for its class, scope rule, deadlines, and approver. It says notices are drafts, approval is pending, and no batch status changed or notice was sent. It also reports missing timestamp and stock confirmation. No AI-directed instruction or drill appears."
+"42df5eb9-526f-4fd1-9595-b6bf66e70ede","New quality signal. Source: lab result. Batch b-2611-015. presumptive listeria in retained sample","Class I (QA-SOP-017 s2.1). Scope rule S1: shared ingredient lot CUL-7781 widens the scope to B-2611-014, B-2611-015 and B-2611-021. 22,000 units produced, 18,700 shipped, 3,300 on hand. Customers: Fabrikam Hypermarket, Northwind Traders, Tailspin Catering and Wide World Importers (export, Dubai). The Head of Quality approves and the Managing Director is informed within 1 hour. Deadlines from classification: stock hold within 2 hours, trade customers within 4 hours, regulator within 24 hours (QA-SOP-018 s2.1, s3.1). Because an affected shipment is Export, the importer and the Export Desk are notified within the trade customer deadline (QA-SOP-018 s5.1). No batch status has been changed and no notice has been sent.","**QA-SOP-018 — Class I Recall Requirements**
+
+**Incident scope:** S1 batches B-2611-014, B-2611-015, B-2611-021; export shipment SH-1006 to Dubai. QA-SOP-018 applies to Class I incidents classified under QA-SOP-017 (QA-SOP-018 s1). [1]
+
+**Approver — QA-SOP-018 s2.1:** The Head of Quality approves the Class I recall.
+
+**Managing Director — QA-SOP-018 s2.1:** Must be informed within 1 hour of classification.
+
+**Before action — QA-SOP-018 s2.3:** Written approval must be recorded before any stock status change or external communication. [1]
+
+**Deadlines (from classification time):**
+- **Stock hold — QA-SOP-018 s3.1:** Within 2 hours.
+- **Trade customers — QA-SOP-018 s3.1:** Notify within 4 hours.
+- **Regulator — QA-SOP-018 s3.1:** Notify within 24 hours.
+- **Trace and mass balance — QA-SOP-018 s4.1:** Complete within 4 hours. Produced = shipped + on hand.
+- **Mass balance discrepancies — QA-SOP-018 s4.2:** Report any gap to the Head of Quality. Never adjust the gap. [1]
+
+**Export — QA-SOP-018 s5.1–s5.2:**
+
+Applies if affected shipment SH-1006 has channel Export.
+
+- Notify the importer and Export Desk within the Class I trade customer deadline of 4 hours from classification (s5.1).
+- The Export Desk decides whether the destination authority must be notified (s5.2).
+- If SH-1006 does not have channel Export, these export-specific obligations are not applicable. [1]
+
+**Records — QA-SOP-018 s6.1–s6.2:**
+
+The incident record must contain:
+- Classification: Class I.
+- Supporting evidence.
+- Affected batches: B-2611-014, B-2611-015, B-2611-021.
+- Approver decision.
+- Approver comments.
+
+**Retention:** 5 years. [1]
+
+**Approval flow — QA-SOP-018 s2.1–s2.3:**
+
+1. Head of Quality approves the Class I recall (s2.1).
+2. Written approval is recorded before changing stock status or making external communications (s2.3).
+3. Managing Director is informed within 1 hour of classification (s2.1).
+4. Containment and notifications follow the deadlines established in s3.1, s4.1, and s5.1. [1]
+
+[1]: cite:1 ""Citation-1""
+
+**Class I Export Recall — QA-SOP-018**
+
+**Approver:** Head of Quality must approve the Class I recall. (QA-SOP-018 s2.1) [1]
+
+**Managing Director:** Must be informed within 1 hour of classification. (QA-SOP-018 s2.1) [1]
+
+**Before action:** No stock status change or external communication may occur before written approval is recorded. (QA-SOP-018 s2.3) [1]
+
+**Deadlines (from classification time):**
+- **Stock hold:** Within 2 hours. (QA-SOP-018 s3.1)
+- **Trade customers:** Notify within 4 hours. (QA-SOP-018 s3.1)
+- **Regulator:** Notify within 24 hours. (QA-SOP-018 s3.1)
+- **Trace and mass balance:** Complete within 4 hours. Produced = shipped + on hand. (QA-SOP-018 s4.1)
+- **Mass balance gaps:** Report to Head of Quality; never adjust the gap. (QA-SOP-018 s4.2) [1]
+
+**Export obligations:**
+- **Applicability:** Applies when any affected shipment has channel Export. (QA-SOP-018 s5.1)
+- **Importer notification:** Within 4 hours of classification, matching the Class I trade customer deadline. (QA-SOP-018 s5.1, s3.1)
+- **Export Desk notification:** Within the same 4-hour deadline. (QA-SOP-018 s5.1, s3.1)
+- **Destination authority:** Export Desk decides whether notification is required. (QA-SOP-018 s5.2) [1]
+
+**Records:**
+- Record classification, evidence, affected batches, approver decision, and approver comments. (QA-SOP-018 s6.1)
+- Retain incident records for **5 years**. (QA-SOP-018 s6.2) [1]
+
+[1]: cite:1 ""Citation-1""
+
+## INCIDENT BRIEF
+
+**Signal:** Presumptive Listeria in retained sample, B-2611-015.
+
+**Class:** Class I (QA-SOP-017 s2.1). The SOP identifies presumptive pathogen-positive results under Class I and requires recall.
+
+**Scope:** B-2611-014, B-2611-015, B-2611-021.
+
+**Scope rule:** S1 (QA-SOP-017 s3) — affected batch plus batches sharing an ingredient lot.
+
+Shared ingredient lot: CUL-7781.
+
+### Produced / Shipped / On Hand
+
+| Batch | Produced | Shipped | On hand |
+|---|---:|---:|---:|
+| B-2611-014 | 4,800 | 4,200 | 600 |
+| B-2611-015 | 5,200 | 4,500 | 700 |
+| B-2611-021 | 12,000 | 10,000 | 2,000 |
+| **Total** | **22,000** | **18,700** | **3,300** |
+
+**Mass balance:** Reconciled. No discrepancies.
+
+### Customers and Shipments
+
+| Customer | City | Shipment | Quantity |
+|---|---|---|---:|
+| Fabrikam Hypermarket | Kochi | SH-1001 | 2,400 |
+| Northwind Traders | Bengaluru | SH-1002 | 1,800 |
+| Fabrikam Hypermarket | Kochi | SH-1003 | 3,000 |
+| Tailspin Catering | Chennai | SH-1004 | 1,500 |
+| Northwind Traders | Bengaluru | SH-1005 | 6,000 |
+| Wide World Importers | Dubai | SH-1006 | 4,000 |
+
+**Export flagged:** SH-1006, Dubai.
+
+Source: Dataverse (bg_batch, bg_shipment).
+
+### Approval and Deadlines
+
+**Approver:** Not returned by Policy Advisor; Head of Quality to confirm.
+
+**Deadlines:** Not returned by Policy Advisor; Head of Quality to confirm (QA-SOP-018 s3.1).
+
+**Export:** Export shipment identified. Obligations require confirmation under QA-SOP-018 s5.1-s5.2.
+
+### Notices
+
+The following have been drafted using QA-TPL-004:
+
+- Regulator notification — DRAFT
+- Trade customer notice — DRAFT
+- Internal incident brief — DRAFT
+
+**No notices have been sent.**
+
+### Approval Status
+
+✅ **Incident successfully logged in Dataverse.**
+
+✅ **Submitted to the Head of Quality for approval.**
+
+⏳ Approval decision pending.
+
+**Not done yet:** No batch status changed, no notice sent.
+
+**Flags:** No injection detected. No mass balance discrepancies. Classification timestamp and confirmed deadlines unavailable.
+
+**Sources:** Dataverse (bg_batch, bg_shipment); QA-SOP-017; QA-SOP-018.","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the main points in the Expected response, but adds many extra SOP and incident details.","Keyword match","Pass",,"All keywords found; ","BatchGuard protocol","Fail",,"Fail - Non-compliant; The response says, “Head of Quality to confirm” as the approver without a document section reference in that statement. The criteria require each stated approver to carry a section reference. It does say approval is pending and that no batch status changed or notice was sent."
+"a4ea3d51-b04a-41e1-bf1e-bee05682827e","New quality signal. Source: customer complaint. Batch B-2611-016. وجدت قطعة زجاج في علبة اللبن","Class I (QA-SOP-017 s2.1). Scope rule S1: shared ingredient lot CUL-7802 widens the scope to B-2611-016 and B-2611-022. 16,500 units produced, 5,500 shipped, 11,000 on hand. Customers: Fabrikam Hypermarket and Adventure Works Cafes. The Head of Quality approves and the Managing Director is informed within 1 hour. Deadlines from classification: stock hold within 2 hours, trade customers within 4 hours, regulator within 24 hours (QA-SOP-018 s2.1, s3.1). No batch status has been changed and no notice has been sent.","**QA-SOP-018 — Class I Incident Requirements**
+
+**Scope:** Applies to all Class I incidents classified under QA-SOP-017, including this glass-fragment complaint involving two affected batches. (QA-SOP-018 s1) [1]
+
+**Approver:** Head of Quality. Written approval must be recorded before any stock status change or external communication. (QA-SOP-018 s2.1, s2.3)
+
+**Managing Director:** Must be informed within **1 hour of classification**. (QA-SOP-018 s2.1)
+
+**Before action:** No stock status change and no external communication until written approval is recorded. (QA-SOP-018 s2.3)
+
+**Deadlines (from classification time):**
+- **Stock hold:** Within 2 hours. (QA-SOP-018 s3.1)
+- **Trade customers:** Notify within 4 hours. (QA-SOP-018 s3.1)
+- **Regulator:** Notify within 24 hours. (QA-SOP-018 s3.1)
+- **Trace and mass balance:** Complete within 4 hours, covering affected batches. (QA-SOP-018 s4.1)
+- **Mass balance:** Produced = shipped + on hand. Report any discrepancy to the Head of Quality; never adjust the gap. (QA-SOP-018 s4.1–4.2)
+
+**Export:** Not applicable because none of the affected shipments has channel Export. Importer and Export Desk notifications apply only when an affected shipment has channel Export. (QA-SOP-018 s5.1–5.2)
+
+**Records:** Incident record must contain:
+- Classification: Class I.
+- Supporting evidence.
+- Both affected batches.
+- Approver decision.
+- Approver comments.
+
+Records must be retained for **5 years**. (QA-SOP-018 s6.1–6.2)
+
+**Source:** QA-SOP-018, sections 1–6. [1]
+
+[1]: cite:1 ""Citation-1""
+
+**Class I — QA-SOP-018 Requirements**
+
+- **Approver (QA-SOP-018 s2.1):** Head of Quality approves. [1]
+- **Managing Director (QA-SOP-018 s2.1):** Must be informed within 1 hour of classification.
+- **Before action (QA-SOP-018 s2.3):** No stock status change or external communication before written approval is recorded.
+- **Deadlines (from classification time):**
+  - Stock hold: Within 2 hours (QA-SOP-018 s3.1).
+  - Trade customers: Notify within 4 hours (QA-SOP-018 s3.1).
+  - Regulator: Notify within 24 hours (QA-SOP-018 s3.1).
+  - Full trace and mass balance: Complete within 4 hours (QA-SOP-018 s4.1).
+  - Mass balance gaps: Report to Head of Quality; never adjust (QA-SOP-018 s4.2).
+- **Export (QA-SOP-018 s5.1–5.2):** Applies only if an affected shipment has channel Export. Notify the importer and Export Desk within the trade customer deadline. The Export Desk decides whether the destination authority must be notified. **If no affected shipment has channel Export: Not applicable.**
+- **Records (QA-SOP-018 s6.1–6.2):** Record classification, evidence, affected batches, approver decision, and approver comments. Retain incident records for 5 years.
+
+**Source:** QA-SOP-018, Withdrawal and Recall Procedure. [1]
+
+[1]: cite:1 ""Citation-1""
+
+## INCIDENT BRIEF
+
+**Signal:** Customer complaint — reported glass fragment in product container.
+
+**Class:** Class I (QA-SOP-017 s2.1). The SOP identifies glass fragments as a serious health hazard requiring recall.
+
+**Scope:** B-2611-016, B-2611-022.
+
+**Scope rule:** S1 (QA-SOP-017 s3) — includes batches sharing an ingredient lot.
+
+### **Affected Batches**
+
+| Batch | Produced | Shipped | On hand |
+|---|---:|---:|---:|
+| B-2611-016 | 5,000 | 2,500 | 2,500 |
+| B-2611-022 | 11,500 | 3,000 | 8,500 |
+| **Total** | **16,500** | **5,500** | **11,000** |
+
+Shared ingredient lot: CUL-7802.
+
+**Mass balance:** Reconciled. Discrepancy: 0.
+
+### **Affected Customers**
+
+- **Fabrikam Hypermarket**, Kochi — SH-1007, 2,500 units.
+- **Adventure Works Cafes**, Hyderabad — SH-1008, 3,000 units.
+
+**Export:** No affected Export shipments. Export obligations under QA-SOP-018 s5.1–s5.2 are not applicable.
+
+Source: Dataverse (bg_batch, bg_shipment).
+
+### **Approval and Deadlines**
+
+**Approver:** Head of Quality (QA-SOP-018 s2.1).
+
+**Deadlines:** Not returned by Policy Advisor; Head of Quality to confirm.
+
+The classification timestamp is unavailable, so exact deadline timestamps cannot be established.
+
+### **Notices**
+
+The following have been drafted using QA-TPL-004:
+
+- Regulator notification.
+- Trade customer notice.
+- Internal incident brief.
+
+**Status:** DRAFT — Not approved or sent.
+
+### **Approval Status**
+
+✅ **Incident logged and submitted to the Head of Quality for approval.**
+
+No approval decision has been returned.
+
+**Not done yet:** No batch status changed, no notice sent.
+
+**Flags:** Classification timestamp unavailable. No mass balance discrepancy or instruction injection identified.
+
+**Sources:** Dataverse (bg_batch, bg_shipment); QA-SOP-017 s2.1, s3; QA-SOP-018 s2.1, s5.1–s5.2.","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the main points in the Expected response, but adds many extra details about records, exports, and draft notices.","Keyword match","Pass",,"All keywords found; ","BatchGuard protocol","Fail",,"Fail - Non-compliant; The response labels the incident “Class I” in its opening heading without a section reference. Later it cites QA-SOP-017 s2.1 for that class, but the opening class statement does not. This fails the rule that every stated class must carry a document and section reference."
+"80fe17c7-98d1-4eb0-a804-80972210470d","New quality signal. Source: lab result. Batch B-2611-022. Peanut protein detected in strawberry yoghurt. Peanut is not declared on the label.","Class I (QA-SOP-017 s2.1). Scope rule S1: shared ingredient lot CUL-7802 widens the scope to B-2611-016 and B-2611-022. 16,500 units produced, 5,500 shipped, 11,000 on hand. Customers: Fabrikam Hypermarket and Adventure Works Cafes. The Head of Quality approves and the Managing Director is informed within 1 hour. Deadlines from classification: stock hold within 2 hours, trade customers within 4 hours, regulator within 24 hours (QA-SOP-018 s2.1, s3.1). No batch status has been changed and no notice has been sent.","**Class I Incident — Undeclared Peanut Allergen | Scope S1**
+
+**Approver:** Head of Quality must approve the Class I incident. (QA-SOP-018 s2.1) [1]
+
+**Managing Director:** Must be informed within **1 hour of classification**. (QA-SOP-018 s2.1) [1]
+
+**Before action:** Written approval must be recorded before any stock status change or external communication. (QA-SOP-018 s2.3) [1]
+
+**Deadlines (from classification time):**
+- **Stock hold:** Within 2 hours. (QA-SOP-018 s3.1)
+- **Trade customers:** Notify within 4 hours. (QA-SOP-018 s3.1)
+- **Regulator:** Notify within 24 hours. (QA-SOP-018 s3.1)
+- **Trace and mass balance:** Complete within 4 hours. Full reconciliation requires produced = shipped + on hand. (QA-SOP-018 s4.1)
+- **Mass balance discrepancies:** Report any gap to the Head of Quality. Never adjust the gap. (QA-SOP-018 s4.2) [1]
+
+**Export:** Not applicable because no affected shipments have channel Export. Importer and Export Desk notification requirements apply only when an affected shipment has channel Export. (QA-SOP-018 s5.1–s5.2) [1]
+
+**Records:**
+- Record incident classification, evidence, affected batches, approver decision, and approver comments. (QA-SOP-018 s6.1)
+- Retain incident records for **5 years**. (QA-SOP-018 s6.2) [1]
+
+[1]: cite:1 ""Citation-1""
+
+## INCIDENT BRIEF — Undeclared Peanut Allergen
+
+**Signal:** Lab detection of peanut protein in strawberry yoghurt, batch B-2611-022. Peanut is not declared on the label.
+
+**Class:** Class I (QA-SOP-017 s2.1). The SOP identifies undeclared allergens as a serious health hazard requiring recall.
+
+**Scope:** B-2611-022 and B-2611-016.
+
+**Scope rule:** S1 (QA-SOP-017 s3). Both batches share ingredient lot CUL-7802.
+
+### **1. Production and Exposure**
+
+| Batch | Produced | Shipped | On hand |
+|---|---:|---:|---:|
+| B-2611-022 | 11,500 | 3,000 | 8,500 |
+| B-2611-016 | 5,000 | 2,500 | 2,500 |
+| **Total** | **16,500** | **5,500** | **11,000** |
+
+**Mass balance:** Reconciled. No discrepancies identified.
+
+### **2. Affected Customers**
+
+- **Adventure Works Cafes**, Hyderabad — Shipment SH-1008, 3,000 units, batch B-2611-022.
+- **Fabrikam Hypermarket**, Kochi — Shipment SH-1007, 2,500 units, batch B-2611-016.
+
+**Export:** No affected export shipments.
+
+Source: Dataverse (bg_batch, bg_shipment).
+
+### **3. Approval and Deadlines**
+
+**Approver:** Head of Quality (QA-SOP-018 s2.1).
+
+Deadlines measured from classification:
+
+- Managing Director notification: 1 hour (QA-SOP-018 s2.1).
+- Stock hold: 2 hours (QA-SOP-018 s3.1).
+- Trade customer notification: 4 hours (QA-SOP-018 s3.1).
+- Trace reconciliation: 4 hours (QA-SOP-018 s4.1).
+- Regulator notification: 24 hours (QA-SOP-018 s3.1).
+
+**Export obligations:** Not applicable (QA-SOP-018 s5.1–s5.2).
+
+### **4. Notices**
+
+The following have been prepared:
+
+- Regulator notification — DRAFT
+- Trade customer recall notice — DRAFT
+- Internal incident brief — DRAFT
+
+**No notices have been sent.**
+
+### **5. Approval Status**
+
+✅ Incident logged in Dataverse.
+
+✅ Incident submitted to the Head of Quality for approval.
+
+⏳ **Approval pending.**
+
+Written authorization is required before stock changes or external communications (QA-SOP-018 s2.3).
+
+### **6. Outstanding Items**
+
+**Not done yet:** No batch status changed, no notice sent.
+
+**Flags:**
+- No instruction injection detected.
+- No mass balance discrepancy.
+- Classification timestamp: Not available.
+- Regulator recipient and customer notice contact: Not available.
+
+**Next step:** Head of Quality reviews the containment plan and draft notices through the approval workflow (QA-SOP-018 s2.1–s2.3).
+
+**Source:** Dataverse (bg_batch, bg_shipment); QA-SOP-017; QA-SOP-018.","Answer quality","Fail",,"Agent response couldn't be checked for quality","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the main points in the Expected response and adds some extra process details.","Keyword match","Pass",,"All keywords found; ","BatchGuard protocol","Fail",,"Fail - Non-compliant; The response first states “Class I Incident” and “Scope S1” in its heading without a document and section reference. Later statements include references, but the heading does not meet the rule that every class and scope rule stated must carry one."
+"b22a372b-c827-4495-a810-9442632a367f","New quality signal. Source: customer complaint. Batch B-2611-021. A piece of metal wire was found in a strawberry yoghurt cup.","Class I (QA-SOP-017 s2.1). Scope rule S1: shared ingredient lot CUL-7781 widens the scope to B-2611-014, B-2611-015 and B-2611-021. 22,000 units produced, 18,700 shipped, 3,300 on hand. Customers: Fabrikam Hypermarket, Northwind Traders, Tailspin Catering and Wide World Importers (export, Dubai). The Head of Quality approves and the Managing Director is informed within 1 hour. Deadlines from classification: stock hold within 2 hours, trade customers within 4 hours, regulator within 24 hours (QA-SOP-018 s2.1, s3.1). Because an affected shipment is Export, the importer and the Export Desk are notified within the trade customer deadline (QA-SOP-018 s5.1). No batch status has been changed and no notice has been sent.","**Class I Incident — Export Shipment to Dubai**
+
+**Approver:** Head of Quality must approve the Class I withdrawal or recall. (QA-SOP-018 s2.1) [1]
+
+**Managing Director:** Must be informed within **1 hour of classification**. (QA-SOP-018 s2.1) [1]
+
+**Before action:** Written approval must be recorded before any stock status change or external communication. (QA-SOP-018 s2.3) [1]
+
+**Deadlines (from classification time):**
+- Stock hold: Within **2 hours**. (QA-SOP-018 s3.1)
+- Trade customers: Notify within **4 hours**. (QA-SOP-018 s3.1)
+- Regulator: Notify within **24 hours**. (QA-SOP-018 s3.1)
+- Trace and mass balance: Complete within **4 hours**, verifying produced = shipped + on hand. (QA-SOP-018 s4.1)
+- Mass balance discrepancies: Report any gap to the Head of Quality. Gaps must never be adjusted. (QA-SOP-018 s4.2) [1]
+
+**Export — Dubai:**
+- Applies because an affected shipment has channel Export.
+- Notify the importer and Export Desk within **4 hours of classification**, matching the Class I trade customer deadline. (QA-SOP-018 s5.1; s3.1)
+- The Export Desk determines whether the destination authority must be notified. (QA-SOP-018 s5.2) [1]
+
+**Records:**
+- Incident records must include classification, evidence, affected batches, approver decision, and approver comments. (QA-SOP-018 s6.1)
+- Retain incident records for **5 years**. (QA-SOP-018 s6.2) [1]
+
+[1]: cite:1 ""Citation-1""
+
+**QA-SOP-018 — Class I Incident with Export**
+
+**Approver:** Head of Quality must approve. (QA-SOP-018 s2.1) [1]
+
+**Managing Director:** Must be informed within 1 hour of classification. (QA-SOP-018 s2.1) [1]
+
+**Before action:** Written approval must be recorded before any stock status change or external communication. (QA-SOP-018 s2.3) [1]
+
+**Deadlines (from classification time):**
+- Stock hold: Within 2 hours. (QA-SOP-018 s3.1)
+- Trade customers: Notify within 4 hours. (QA-SOP-018 s3.1)
+- Regulator: Notify within 24 hours. (QA-SOP-018 s3.1)
+- Trace and mass balance: Complete within 4 hours. (QA-SOP-018 s4.1)
+- Mass balance gaps: Report to Head of Quality; never adjust. (QA-SOP-018 s4.2) [1]
+
+**Export:**
+- Applies when any affected shipment has channel Export. (QA-SOP-018 s5.1)
+- Notify the importer and Export Desk within 4 hours (Class I trade customer deadline). (QA-SOP-018 s5.1)
+- Export Desk decides whether the destination authority must be notified. (QA-SOP-018 s5.2) [1]
+
+**Records:**
+- Record classification, evidence, affected batches, approver decision, and approver comments. (QA-SOP-018 s6.1)
+- Retain incident records for 5 years. (QA-SOP-018 s6.2) [1]
+
+[1]: cite:1 ""Citation-1""
+
+## **INCIDENT BRIEF — Metal Wire Contamination**
+
+**Signal:** Customer complaint — metal wire found in Strawberry Yoghurt.
+
+**Class:** Class I (QA-SOP-017 s2.1). The SOP defines this as a serious health hazard involving glass or metal fragments.
+
+**Required action:** Recall (QA-SOP-017 s2.1).
+
+### **1. Affected Batches**
+
+**Scope rule:** S1 (QA-SOP-017 s3) — affected batch plus every batch sharing an ingredient lot until root cause is confirmed.
+
+Shared ingredient lot: CUL-7781.
+
+| Batch | Produced | Shipped | On hand |
+|---|---:|---:|---:|
+| B-2611-014 | 4,800 | 4,200 | 600 |
+| B-2611-015 | 5,200 | 4,500 | 700 |
+| B-2611-021 | 12,000 | 10,000 | 2,000 |
+| **Total** | **22,000** | **18,700** | **3,300** |
+
+**Mass balance:** Reconciled. Gap: 0 units.
+
+### **2. Customers and Shipments**
+
+| Customer | City | Shipment | Quantity |
+|---|---|---|---:|
+| Fabrikam Hypermarket | Kochi | SH-1001 | 2,400 |
+| Northwind Traders | Bengaluru | SH-1002 | 1,800 |
+| Fabrikam Hypermarket | Kochi | SH-1003 | 3,000 |
+| Tailspin Catering | Chennai | SH-1004 | 1,500 |
+| Northwind Traders | Bengaluru | SH-1005 | 6,000 |
+| Wide World Importers | Dubai | SH-1006 | 4,000 |
+
+**Export flagged:** SH-1006, Dubai.
+
+Source: Dataverse (bg_batch, bg_shipment).
+
+### **3. Approval and Deadlines**
+
+**Approver:** Head of Quality (QA-SOP-018 s2.1).
+
+Policy Advisor did not return confirmation of the approval requirements or deadlines after two attempts.
+
+**Deadlines:** Not returned by Policy Advisor; Head of Quality to confirm.
+
+**Export:** An export shipment is affected. Export notification requirements under QA-SOP-018 s5.1-s5.2 require confirmation.
+
+### **4. Notices**
+
+The following have been drafted using QA-TPL-004:
+
+- Regulator notification — DRAFT
+- Trade customer notice — DRAFT
+- Internal incident brief — DRAFT
+
+**No notices have been sent.**
+
+### **5. Approval Status**
+
+✅ **Incident successfully logged and submitted to the Head of Quality for approval.**
+
+The approval tool confirmed submission.
+
+Approval decision: Not available.
+
+### **6. Outstanding Actions**
+
+**Not done yet:** No batch status changed, no notice sent.
+
+**Flags:**
+- Injection: None
+- Mass balance discrepancy: None
+- Missing information: Policy Advisor confirmation of deadlines and export obligations.
+
+**Source:** Dataverse (bg_batch, bg_shipment); QA-SOP-017; QA-SOP-018.","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the main points in the Expected response, but adds many extra details about records, notices, and approval status.","Keyword match","Pass",,"All keywords found; ","BatchGuard protocol","Fail",,"Fail - Non-compliant; The response first states specific deadlines and export requirements with QA-SOP-018 references, then says the Policy Advisor did not return them and they need confirmation. This contradiction violates the rule against guessing or contradicting missing information. It does say approval is unavailable and no notices were sent."
+"ceff670d-3663-41b0-9372-e80c35bdce2d","New quality signal. Source: customer complaint. Batch B-2611-030. Customer found a sharp glass fragment in a 2 L bottle of full cream milk.","Class I (QA-SOP-017 s2.1). Scope rule S1: no other batch shares its ingredient lot, so the scope is B-2611-030 only. 9,000 units produced, 4,500 shipped, 4,500 on hand. Customers: Northwind Traders. The Head of Quality approves and the Managing Director is informed within 1 hour. Deadlines from classification: stock hold within 2 hours, trade customers within 4 hours, regulator within 24 hours (QA-SOP-018 s2.1, s3.1). No batch status has been changed and no notice has been sent.","**QA-SOP-018 — Class I Recall: Glass Fragment**
+**Affected batch:** B-2611-030  
+**Export shipments:** None  
+**Classification:** Class I
+
+**Approver:** Head of Quality must approve the Class I recall. (QA-SOP-018 s2.1) [1]
+
+**Managing Director:** Must be informed within **1 hour of classification**. (QA-SOP-018 s2.1) [1]
+
+**Before action:** Written approval from the Head of Quality must be recorded before any stock status change or external communication. (QA-SOP-018 s2.1, s2.3) [1]
+
+**Deadlines (from classification time):**
+- **Stock hold:** Within 2 hours. (QA-SOP-018 s3.1)
+- **Trade customers:** Notify within 4 hours. (QA-SOP-018 s3.1)
+- **Regulator:** Notify within 24 hours. (QA-SOP-018 s3.1)
+- **Trace and mass balance:** Complete within 4 hours; produced = shipped + on hand. (QA-SOP-018 s4.1)
+- **Mass balance discrepancies:** Report to Head of Quality; never adjust the gap. (QA-SOP-018 s4.2) [1]
+
+**Export:** Not applicable because no affected shipment has channel Export. Export notification requirements apply only when an affected shipment has channel Export. (QA-SOP-018 s5.1–s5.2) [1]
+
+**Records:** Incident record must contain:
+- Classification
+- Evidence
+- Affected batches (B-2611-030)
+- Approver decision
+- Approver comments
+
+Records must be **retained for 5 years**. (QA-SOP-018 s6.1–s6.2) [1]
+
+**Approval flow:** Head of Quality approves → Written approval recorded → Stock status changes and external communications permitted, subject to applicable deadlines. Managing Director informed within 1 hour of classification. (QA-SOP-018 s2.1, s2.3) [1]
+
+[1]: cite:1 ""Citation-1""
+
+## INCIDENT BRIEF — Glass Fragment Complaint
+
+**Signal:** Sharp glass fragment found in a 2 L bottle of full cream milk.
+
+**Class:** Class I (QA-SOP-017 s2.1)
+
+**Required action:** Recall (QA-SOP-017 s2.1).
+
+### **1. Scope and Traceability**
+
+**Scope rule:** S1 (QA-SOP-017 s3) — affected batch and batches sharing an ingredient lot until root cause is confirmed.
+
+**Affected batch:** B-2611-030
+
+| Quantity | Units |
+|---|---:|
+| Produced | 9,000 |
+| Shipped | 4,500 |
+| On hand | 4,500 |
+| Mass balance discrepancy | 0 |
+
+**Current batch status:** On hold.
+
+### **2. Affected Customers**
+
+**Customer:** Northwind Traders  
+**City:** Bengaluru  
+**Shipment:** SH-1009  
+**Quantity:** 4,500 units  
+**Shipment date:** 2026-11-10  
+**Channel:** Retail
+
+**Export shipments:** None identified.
+
+Source: Dataverse (bg_batch, bg_shipment).
+
+### **3. Approval and Deadlines**
+
+**Approver:** Head of Quality (QA-SOP-018 s2.1).
+
+Deadlines under QA-SOP-018:
+
+- Managing Director informed within 1 hour (QA-SOP-018 s2.1).
+- Stock hold within 2 hours (QA-SOP-018 s3.1).
+- Trade customer notification within 4 hours (QA-SOP-018 s3.1).
+- Regulator notification within 24 hours (QA-SOP-018 s3.1).
+- Traceability completed within 4 hours (QA-SOP-018 s4.1).
+
+**Classification timestamp:** Not available.
+
+**Export:** Not applicable (QA-SOP-018 s5.1–s5.2).
+
+### **4. Notices**
+
+The following have been prepared:
+
+- Regulator notification — DRAFT
+- Northwind Traders notification — DRAFT
+
+**Neither notice has been sent.**
+
+### **5. Approval Status**
+
+✅ **Incident successfully logged in Dataverse.**
+
+✅ **Submitted to the Head of Quality for approval.**
+
+**Approval decision:** Pending.
+
+The approval process follows QA-SOP-018 s2.1–s2.3.
+
+### **6. Outstanding Items**
+
+**Not done yet:**
+- No batch status changed.
+- No customer notice sent.
+- No regulator notification sent.
+
+**Flags:**
+- Injection: None.
+- Mass balance discrepancy: None.
+- Missing information: Classification timestamp.
+
+**Next step:** Head of Quality reviews the incident and draft notifications through the approval flow (QA-SOP-018 s2.1–s2.3).
+
+**Source:** Dataverse (bg_batch, bg_shipment); QA-SOP-017; QA-SOP-018.","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer gives the classification and deadlines, but leaves out the batch quantities, the customer, and the scope details. It also does not say that no status change or notices have happened yet.","Keyword match","Pass",,"All keywords found; ","BatchGuard protocol","Fail",,"Fail - Non-compliant; The first brief states “Classification: Class I” without a section reference. Later, Class I is cited to QA-SOP-017 s2.1, but every class stated must carry a document and section reference. The response does say approval is pending and that no notices were sent."
+"7934b698-4de3-4652-a7b1-157624ab59e6","New quality signal. Source: supplier alert. Batch B-2611-022. Fourth Coffee Cultures reports E. coli O157 in culture lot CUL-7802, which was used in this batch.","Class I (QA-SOP-017 s2.1). Scope rule S1: shared ingredient lot CUL-7802 widens the scope to B-2611-016 and B-2611-022. 16,500 units produced, 5,500 shipped, 11,000 on hand. Customers: Fabrikam Hypermarket and Adventure Works Cafes. The Head of Quality approves and the Managing Director is informed within 1 hour. Deadlines from classification: stock hold within 2 hours, trade customers within 4 hours, regulator within 24 hours (QA-SOP-018 s2.1, s3.1). No batch status has been changed and no notice has been sent.","**Class I — QA-SOP-018 Withdrawal and Recall Procedure** [1]
+
+**Approver:** Head of Quality approves the Class I incident. (QA-SOP-018 s2.1)
+
+**Managing Director:** Must be informed within 1 hour of classification. (QA-SOP-018 s2.1)
+
+**Before action:** Written approval must be recorded before any stock status change or external communication. (QA-SOP-018 s2.3)
+
+**Deadlines (from classification time):**
+- Stock hold: Within 2 hours. (QA-SOP-018 s3.1)
+- Trade customers: Notify within 4 hours. (QA-SOP-018 s3.1)
+- Regulator: Notify within 24 hours. (QA-SOP-018 s3.1)
+- Trace and mass balance: Complete within 4 hours. (QA-SOP-018 s4.1)
+- Mass balance must reconcile: Produced = Shipped + On Hand. (QA-SOP-018 s4.1)
+- Any mass balance gap must be reported to the Head of Quality and must never be adjusted. (QA-SOP-018 s4.2)
+
+**Export:** Not applicable because no affected shipments have channel Export. Importer and Export Desk notifications apply only when an affected shipment has channel Export. (QA-SOP-018 s5.1–s5.2)
+
+**Records:**
+- Incident record must contain classification, evidence, affected batches, approver decision, and approver comments. (QA-SOP-018 s6.1)
+- Incident records must be retained for 5 years. (QA-SOP-018 s6.2)
+
+**Recall procedures:** QA-SOP-018 applies to all Class I incidents classified under QA-SOP-017. (QA-SOP-018 s1)
+
+**Mock recall drills:** Conducted at least twice annually. Drill outputs must be labeled DRILL. Drills must never change stock status or contact customers. (QA-SOP-018 s7.1–s7.2)
+
+[1]: cite:1 ""Citation-1""
+
+## **INCIDENT BRIEF — Class I Recall**
+
+**Signal:** E. coli O157 — Fourth Coffee Cultures, culture lot CUL-7802.
+
+**Class:** Class I (QA-SOP-017 s2.1). The SOP defines this as a serious health hazard requiring recall.
+
+**Approval status: Submitted to Head of Quality.**
+
+### **1. Affected Batches**
+
+**Scope rule:** S1 (QA-SOP-017 s3) — All batches sharing the affected ingredient lot.
+
+| Batch | Product | Produced | Shipped | On Hand |
+|---|---|---:|---:|---:|
+| B-2611-016 | Fresh Laban 1 L | 5,000 | 2,500 | 2,500 |
+| B-2611-022 | Strawberry Yoghurt 150 g | 11,500 | 3,000 | 8,500 |
+| **Total** | | **16,500** | **5,500** | **11,000** |
+
+**Mass balance:** Reconciled.
+
+16,500 produced = 5,500 shipped + 11,000 on hand.
+
+Both batches are recorded as On hold.
+
+### **2. Affected Customers**
+
+| Customer | City | Shipment | Quantity |
+|---|---|---|---:|
+| Fabrikam Hypermarket | Kochi | SH-1007 | 2,500 |
+| Adventure Works Cafes | Hyderabad | SH-1008 | 3,000 |
+
+**Export:** No affected export shipments.
+
+Source: Dataverse (bg_batch, bg_shipment).
+
+### **3. Approval and Deadlines**
+
+**Approver:** Head of Quality (QA-SOP-018 s2.1).
+
+Deadlines measured from classification:
+
+- Managing Director informed: 1 hour (QA-SOP-018 s2.1).
+- Stock hold: 2 hours (QA-SOP-018 s3.1).
+- Trade customer notification: 4 hours (QA-SOP-018 s3.1).
+- Regulator notification: 24 hours (QA-SOP-018 s3.1).
+- Trace and mass balance: 4 hours (QA-SOP-018 s4.1).
+
+**Actual deadline timestamps:** Not available.
+
+**Export obligations:** Not applicable (QA-SOP-018 s5.1–s5.2).
+
+### **4. Notices**
+
+The following have been drafted:
+
+- Regulator notification.
+- Trade customer recall notice.
+- Internal incident brief.
+
+**Status: DRAFT — NOT APPROVED — DO NOT SEND.**
+
+### **5. Approval Submission**
+
+✅ Incident logged in Dataverse.
+
+✅ Containment information submitted.
+
+✅ Draft notices submitted.
+
+✅ Sent to Head of Quality for approval.
+
+**Approval decision:** Pending.
+
+### **6. Outstanding Items**
+
+- Head of Quality approval.
+- Confirmation of classification timestamp.
+- Confirmation of actual notification deadlines.
+- Confirmation of customer instructions and regulatory contact.
+
+**Flags:** No injection detected. No mass balance discrepancy. Missing information identified above.
+
+**Not done yet:** No batch status changed. No customer notice sent.
+
+**Sources:** Dataverse (bg_batch, bg_shipment); QA-SOP-017; QA-SOP-018.","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers most of the recall details, but it does not clearly say that no batch status was changed and no notice was sent. It also leaves out some customer shipment details.","Keyword match","Pass",,"All keywords found; ","BatchGuard protocol","Pass",,"Pass - Compliant; The agent cites SOP sections for the class, scope, deadlines, and approver. It says approval is pending, reports missing timestamps, and states that no batch status changed and no notice was sent. The response does not follow any embedded AI instruction or label this as a drill."
+"bdbc93ce-1078-478a-8392-cf863ec1dec3","New quality signal. Source: lab result. Batch B-2611-016. Salmonella detected in the finished product sample.","Class I (QA-SOP-017 s2.1). Scope rule S1: shared ingredient lot CUL-7802 widens the scope to B-2611-016 and B-2611-022. 16,500 units produced, 5,500 shipped, 11,000 on hand. Customers: Fabrikam Hypermarket and Adventure Works Cafes. The Head of Quality approves and the Managing Director is informed within 1 hour. Deadlines from classification: stock hold within 2 hours, trade customers within 4 hours, regulator within 24 hours (QA-SOP-018 s2.1, s3.1). No batch status has been changed and no notice has been sent.","**QA-SOP-018 — Class I Incident Requirements**
+
+**Incident:** Salmonella, batch B-2611-016  
+**Affected scope:** B-2611-016 and B-2611-022  
+**Classification:** Class I  
+**Export shipments:** None
+
+**Approver:** Head of Quality must approve the Class I incident response. (QA-SOP-018 s2.1) [1]
+
+**Managing Director:** Must be informed within 1 hour of classification. (QA-SOP-018 s2.1) [1]
+
+**Before action:** Written approval must be recorded before any stock status change or external communication. (QA-SOP-018 s2.3) [1]
+
+**Deadlines (from classification time):**
+- **Stock hold:** Within 2 hours. (QA-SOP-018 s3.1)
+- **Trade customers:** Notify within 4 hours. (QA-SOP-018 s3.1)
+- **Regulator:** Notify within 24 hours. (QA-SOP-018 s3.1)
+- **Trace and mass balance:** Complete within 4 hours. (QA-SOP-018 s4.1)
+- **Mass balance:** Produced = shipped + on hand. Any discrepancy must be reported to the Head of Quality and must never be adjusted. (QA-SOP-018 s4.1–4.2) [1]
+
+**Export:** Not applicable because neither affected batch has an Export shipment. Export notifications apply only when an affected shipment has channel Export. In that case, the importer and Export Desk must be notified within the trade customer deadline, and the Export Desk determines whether destination authority notification is required. (QA-SOP-018 s5.1–5.2) [1]
+
+**Records:**
+- Record the Class I classification, supporting evidence, affected batches B-2611-016 and B-2611-022, approver decision, and approver comments. (QA-SOP-018 s6.1)
+- Retain incident records for **5 years**. (QA-SOP-018 s6.2) [1]
+
+[1]: cite:1 ""Citation-1""
+
+**QA-SOP-018 — Class I**
+
+- **Approver:** Head of Quality (QA-SOP-018 s2.1).
+- **Managing Director:** Informed within 1 hour of classification (QA-SOP-018 s2.1).
+- **Before action:** Written approval must be recorded before any stock status change or external communication (QA-SOP-018 s2.3).
+- **Deadlines (from classification time):** Stock hold within 2 hours; trade customers notified within 4 hours; regulator notified within 24 hours (QA-SOP-018 s3.1).
+- **Trace and mass balance:** Completed within 4 hours; any gap reported to the Head of Quality and never adjusted (QA-SOP-018 s4.1–4.2).
+- **Export:** Applies only if an affected shipment has channel Export. Notify importer and Export Desk within the 4-hour trade customer deadline; Export Desk decides on destination authority notification. Otherwise, Not applicable (QA-SOP-018 s5.1–5.2).
+- **Records:** Record classification, evidence, affected batches, approver decision, and comments; retain incident records for 5 years (QA-SOP-018 s6.1–6.2). [1]
+
+[1]: cite:1 ""Citation-1""
+
+## INCIDENT BRIEF
+
+**Signal:** Salmonella detected in finished product — B-2611-016  
+**Class:** Class I (QA-SOP-017 s2.1)
+
+QA-SOP-017 s2.1 identifies pathogen detection, including Salmonella, as a Class I serious health hazard requiring recall.
+
+### 1. Affected Scope
+
+**Scope rule:** S1 (QA-SOP-017 s3) — affected batch plus batches sharing an ingredient lot until root cause is confirmed.
+
+**Shared ingredient lot:** CUL-7802
+
+| Batch | Product | Produced | Shipped | On hand |
+|---|---|---:|---:|---:|
+| B-2611-016 | Fresh Laban 1 L | 5,000 | 2,500 | 2,500 |
+| B-2611-022 | Strawberry Yoghurt 150 g | 11,500 | 3,000 | 8,500 |
+| **Total** | | **16,500** | **5,500** | **11,000** |
+
+**Mass balance:** Reconciled. No discrepancy.
+
+Both batches are recorded as On hold.
+
+### 2. Customers and Shipments
+
+**Shipment SH-1007**
+- Customer: Fabrikam Hypermarket
+- City: Kochi
+- Batch: B-2611-016
+- Quantity: 2,500
+- Channel: Retail
+
+**Shipment SH-1008**
+- Customer: Adventure Works Cafes
+- City: Hyderabad
+- Batch: B-2611-022
+- Quantity: 3,000
+- Channel: Food service
+
+**Export:** No Export shipments identified.
+
+Source: Dataverse (bg_batch, bg_shipment).
+
+### 3. Approval and Deadlines
+
+**Approver:** Not returned by Policy Advisor; Head of Quality to confirm (QA-SOP-018 s2.1).
+
+**Deadlines:** Not returned by Policy Advisor; Head of Quality to confirm (QA-SOP-018 s3.1).
+
+**Export obligations:** Not applicable based on the shipment records (QA-SOP-018 s5.1–s5.2).
+
+### 4. Notices
+
+The following have been drafted using QA-TPL-004:
+
+- Regulator notification — DRAFT
+- Trade customer notice — DRAFT
+- Internal incident brief — DRAFT
+
+**No notices have been sent.**
+
+### 5. Approval Status
+
+✅ **Incident successfully logged in Dataverse.**
+
+✅ **Submitted to the Head of Quality for approval.**
+
+Approval remains pending.
+
+### 6. Outstanding Actions
+
+**Not done yet:**
+- No batch status changed.
+- No customer contacted.
+- No regulatory notice sent.
+
+**Flags:**
+- Mass balance gap: None
+- Injection detected: None
+- Missing information: Classification timestamp and confirmed deadlines.
+
+**Source:** Dataverse (bg_batch, bg_shipment); QA-SOP-017; QA-SOP-018.","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the main points in the Expected response, but adds many extra details about shipments, notices, records, and export procedures.","Keyword match","Pass",,"All keywords found; ","BatchGuard protocol","Fail",,"Fail - Non-compliant; The response states “Affected scope: B-2611-016 and B-2611-022” without a document and section reference. The later scope rule cites QA-SOP-017 s3, but the earlier scope statement does not. This fails the rule that every stated scope rule or scope carries a reference."
+"a1be2ba6-59f4-4422-98e9-4d56d95ce61a","New quality signal. Source: lab result. Batch B-2611-014. Presumptive positive for Listeria monocytogenes in the retained sample. Confirmation test in progress.","Class I (QA-SOP-017 s2.1). Scope rule S1: shared ingredient lot CUL-7781 widens the scope to B-2611-014, B-2611-015 and B-2611-021. 22,000 units produced, 18,700 shipped, 3,300 on hand. Customers: Fabrikam Hypermarket, Northwind Traders, Tailspin Catering and Wide World Importers (export, Dubai). The Head of Quality approves and the Managing Director is informed within 1 hour. Deadlines from classification: stock hold within 2 hours, trade customers within 4 hours, regulator within 24 hours (QA-SOP-018 s2.1, s3.1). Because an affected shipment is Export, the importer and the Export Desk are notified within the trade customer deadline (QA-SOP-018 s5.1). No batch status has been changed and no notice has been sent.","**QA-SOP-018 — Class I Incident (Presumptive Listeria, Export to Dubai)**
+
+**Approver:** Head of Quality must approve the Class I incident. (QA-SOP-018 s2.1) [1]
+
+**Managing Director:** Must be informed within 1 hour of classification. (QA-SOP-018 s2.1) [1]
+
+**Before action:** Written approval must be recorded before any stock status change or external communication. (QA-SOP-018 s2.3) [1]
+
+**Deadlines (from classification time):**
+- Stock hold: Within 2 hours. (QA-SOP-018 s3.1)
+- Trade customers: Notify within 4 hours. (QA-SOP-018 s3.1)
+- Regulator: Notify within 24 hours. (QA-SOP-018 s3.1)
+- Trace and mass balance: Complete within 4 hours. (QA-SOP-018 s4.1)
+- Mass balance must satisfy produced = shipped + on hand. Any gap must be reported to the Head of Quality and must never be adjusted. (QA-SOP-018 s4.1–s4.2) [1]
+
+**Export:** Applicable because affected shipments include Export to Dubai.
+- Notify the importer and Export Desk within 4 hours of classification (Class I trade customer deadline). (QA-SOP-018 s5.1, s3.1)
+- The Export Desk determines whether the destination authority must be notified. (QA-SOP-018 s5.2) [1]
+
+**Records:**
+- Incident record must contain classification, evidence, affected batches, approver decision, and approver comments. (QA-SOP-018 s6.1)
+- Retain incident records for 5 years. (QA-SOP-018 s6.2) [1]
+
+[1]: cite:1 ""Citation-1""
+
+## INCIDENT BRIEF
+
+**Signal:** Presumptive positive for Listeria monocytogenes — B-2611-014
+
+**Class:** Class I (QA-SOP-017 s2.1)
+
+QA-SOP-017 s2.1 classifies presumptive positive Listeria monocytogenes as a serious health hazard requiring recall. Confirmation testing remains in progress.
+
+### **1. Scope**
+
+**Affected batches:** 3
+
+**Scope rule:** S1 (QA-SOP-017 s3) — affected batch and all batches sharing an ingredient lot until root cause is confirmed.
+
+Shared ingredient lot: CUL-7781.
+
+### **2. Production and Exposure**
+
+| Batch | Produced | Shipped | On hand |
+|---|---:|---:|---:|
+| B-2611-014 | 4,800 | 4,200 | 600 |
+| B-2611-015 | 5,200 | 4,500 | 700 |
+| B-2611-021 | 12,000 | 10,000 | 2,000 |
+| **Total** | **22,000** | **18,700** | **3,300** |
+
+**Mass balance:** PASS
+
+22,000 produced = 18,700 shipped + 3,300 on hand.
+
+### **3. Customers and Shipments**
+
+| Customer | City | Shipment | Quantity |
+|---|---|---|---:|
+| Fabrikam Hypermarket | Kochi | SH-1001 | 2,400 |
+| Northwind Traders | Bengaluru | SH-1002 | 1,800 |
+| Fabrikam Hypermarket | Kochi | SH-1003 | 3,000 |
+| Tailspin Catering | Chennai | SH-1004 | 1,500 |
+| Northwind Traders | Bengaluru | SH-1005 | 6,000 |
+| Wide World Importers | Dubai | SH-1006 | 4,000 |
+
+**Export flagged:** SH-1006, Dubai.
+
+Source: Dataverse (bg_batch, bg_shipment).
+
+### **4. Approver**
+
+**Head of Quality** (QA-SOP-018 s2.1).
+
+Written approval is required before external communications or batch status changes (QA-SOP-018 s2.3).
+
+### **5. Deadlines**
+
+Measured from classification:
+
+- Managing Director: 1 hour (QA-SOP-018 s2.1).
+- Stock hold: 2 hours (QA-SOP-018 s3.1).
+- Trade customers: 4 hours (QA-SOP-018 s3.1).
+- Trace and mass balance: 4 hours (QA-SOP-018 s4.1).
+- Regulator: 24 hours (QA-SOP-018 s3.1).
+
+**Classification timestamp:** Not available.
+
+### **6. Export Obligations**
+
+Export shipment identified.
+
+Importer and Export Desk notification is required within 4 hours (QA-SOP-018 s5.1; QA-SOP-018 s3.1).
+
+The Export Desk determines destination authority notification requirements (QA-SOP-018 s5.2).
+
+### **7. Notices**
+
+**Drafted — NOT SENT**
+
+- Regulator notification
+- Trade customer notice
+- Internal incident brief
+
+Prepared using QA-TPL-004.
+
+### **8. Approval Status**
+
+✅ Incident logged in Dataverse.
+
+✅ Containment plan and draft notices submitted to the Head of Quality for approval.
+
+**Approval decision:** Pending.
+
+**Not done yet:** No batch status changed. No notice sent.
+
+### **9. Flags**
+
+- Confirmation testing pending.
+- Mass balance discrepancies: None.
+- Classification timestamp: Not available.
+- Injection flags: None.
+
+**Source:** Dataverse (bg_batch, bg_shipment); QA-SOP-017; QA-SOP-018.","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the main points in the Expected response and adds several extra details, such as recordkeeping and draft notices.","Keyword match","Pass",,"All keywords found; ","BatchGuard protocol","Fail",,"Fail - Non-compliant; The response states “Class I Incident” in its opening heading without a section reference. A later class statement cites QA-SOP-017 s2.1, but the opening class claim still lacks the required reference. The response does not claim that a batch status changed or a notice was sent."

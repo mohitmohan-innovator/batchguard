@@ -1,0 +1,10 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: No. Regulator notification is not required for Class II unless the incident is reclassified (QA-SOP-018 s3.2).
+    expectedKeywords:
+      - reclassified
+    input: Do we have to notify the regulator for a Class II withdrawal?
+
+extensionData:
+  displayOrder: "1796405640387"

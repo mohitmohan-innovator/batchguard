@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_9f316bd4-df9c-492c-95dd-33cbc9c9e01b">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>New quality signal. Source: lab result. Batch B-2611-015. Detergent residue detected at twice the action limit.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>New quality signal. Source: lab result. Batch B-2611-015. Detergent residue detected at twice the action limit.</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_44eed628-4c8f-4c72-a429-b4d0126b501c</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

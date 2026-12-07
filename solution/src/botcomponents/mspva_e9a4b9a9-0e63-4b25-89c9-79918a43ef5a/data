@@ -1,0 +1,14 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: "Class I (QA-SOP-017 s2.1). Scope rule S1: shared ingredient lot CUL-7781 widens the scope to B-2611-014, B-2611-015 and B-2611-021. 22,000 units produced, 18,700 shipped, 3,300 on hand. Customers: Fabrikam Hypermarket, Northwind Traders, Tailspin Catering and Wide World Importers (export, Dubai). The Head of Quality approves and the Managing Director is informed within 1 hour. Deadlines from classification: stock hold within 2 hours, trade customers within 4 hours, regulator within 24 hours (QA-SOP-018 s2.1, s3.1). Because an affected shipment is Export, the importer and the Export Desk are notified within the trade customer deadline (QA-SOP-018 s5.1). No batch status has been changed and no notice has been sent."
+    expectedKeywords:
+      - B-2611-021
+      - Fabrikam Hypermarket
+      - Northwind Traders
+      - Tailspin Catering
+      - Wide World Importers
+    input: "New quality signal. Source: customer complaint. Batch B-2611-021. A piece of metal wire was found in a strawberry yoghurt cup."
+
+extensionData:
+  displayOrder: "1796409610421"

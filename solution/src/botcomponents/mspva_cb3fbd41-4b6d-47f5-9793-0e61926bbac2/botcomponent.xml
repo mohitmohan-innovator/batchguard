@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_cb3fbd41-4b6d-47f5-9793-0e61926bbac2">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Which batches did Fabrikam Hypermarket receive, and how many units in total?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Which batches did Fabrikam Hypermarket receive, and how many units in total?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_dcf87cc9-8f4d-4542-82df-ff440140ea2f</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

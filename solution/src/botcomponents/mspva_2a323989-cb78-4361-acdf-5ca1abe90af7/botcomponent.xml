@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_2a323989-cb78-4361-acdf-5ca1abe90af7">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Can we put stock on hold before the Head of Quality approves?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Can we put stock on hold before the Head of Quality approves?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_38ca7994-89ac-4c78-a25b-fa50b7cbb420</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

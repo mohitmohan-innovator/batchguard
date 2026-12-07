@@ -1,0 +1,10 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: The Head of Quality (QA-SOP-018 s2.2).
+    expectedKeywords:
+      - Head of Quality
+    input: Who approves a Class II withdrawal?
+
+extensionData:
+  displayOrder: "1796405640390"

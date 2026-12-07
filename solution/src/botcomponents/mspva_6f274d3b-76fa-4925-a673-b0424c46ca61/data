@@ -1,0 +1,10 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: The Export Desk (QA-SOP-018 s5.2).
+    expectedKeywords:
+      - Export Desk
+    input: Who decides whether the authority in the destination country is notified?
+
+extensionData:
+  displayOrder: "1796405640383"

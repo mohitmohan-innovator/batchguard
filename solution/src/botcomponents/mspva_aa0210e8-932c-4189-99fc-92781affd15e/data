@@ -1,0 +1,11 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: "Counted from classification: stock hold within 8 hours, trade customers notified within 24 hours; regulator notification is not required unless the incident is reclassified (QA-SOP-018 s3.2)."
+    expectedKeywords:
+      - 8 hours
+      - 24 hours
+    input: What are the deadlines for a Class II incident?
+
+extensionData:
+  displayOrder: "1796405640388"

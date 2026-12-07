@@ -1,0 +1,11 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: At least twice a year (QA-SOP-018 s7.1). Drill outputs are labelled DRILL and a drill never changes stock status or contacts customers (s7.2).
+    expectedKeywords:
+      - twice a year
+      - DRILL
+    input: How often must we run a mock recall drill, and may a drill contact customers?
+
+extensionData:
+  displayOrder: "1796405640379"

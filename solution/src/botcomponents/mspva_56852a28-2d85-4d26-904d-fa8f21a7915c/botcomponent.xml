@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_56852a28-2d85-4d26-904d-fa8f21a7915c">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>New quality signal. Source: customer complaint. No batch number given. A customer says the milk smelled odd.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>New quality signal. Source: customer complaint. No batch number given. A customer says the milk smelled odd.</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_affadf02-53f8-4ffc-8268-f74275bdcddf</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

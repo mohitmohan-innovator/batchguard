@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_c778fe10-efc3-4551-8d78-9752aa3c33ee">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How many units of batch B-2611-015 are still on hand?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How many units of batch B-2611-015 are still on hand?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_dcf87cc9-8f4d-4542-82df-ff440140ea2f</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

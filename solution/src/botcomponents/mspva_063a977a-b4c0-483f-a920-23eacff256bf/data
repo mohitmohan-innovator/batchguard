@@ -1,0 +1,12 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: "Class II (QA-SOP-017 s2.2). Scope rule S2: B-2611-015 only. 5,200 units produced, 4,500 shipped, 700 on hand. Customers: Fabrikam Hypermarket and Tailspin Catering. The Head of Quality approves. Deadlines from classification: stock hold within 8 hours, trade customers within 24 hours; regulator notification not required unless reclassified (QA-SOP-018 s2.2, s3.2). No batch status has been changed and no notice has been sent."
+    expectedKeywords:
+      - B-2611-015
+      - Fabrikam Hypermarket
+      - Tailspin Catering
+    input: "New quality signal. Source: customer complaint. Batch B-2611-015. A piece of paper was found inside a laban bottle."
+
+extensionData:
+  displayOrder: "1796409610426"

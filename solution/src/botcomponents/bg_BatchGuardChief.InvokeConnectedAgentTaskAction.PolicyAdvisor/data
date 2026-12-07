@@ -1,0 +1,10 @@
+kind: TaskDialog
+modelDisplayName: Policy Advisor
+modelDescription: "Answers what the QA-SOP-018 withdrawal and recall procedure requires for an incident class: who approves, the deadlines, export obligations and records, each with its section number. Use after exposure is known, and for any procedure question. Does not classify hazards or look up data."
+action:
+  kind: InvokeConnectedAgentTaskAction
+  botSchemaName: bg_PolicyAdvisor
+  historyType:
+    kind: NoHistory
+
+outputMode: All

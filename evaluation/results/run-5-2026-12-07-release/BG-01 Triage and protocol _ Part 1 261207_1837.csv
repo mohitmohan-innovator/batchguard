@@ -1,0 +1,147 @@
+﻿"conversationId","question","expectedResponse","actualResponse","testMethodType_1","result_1","passingScore_1","explanation_1","testMethodType_2","result_2","passingScore_2","explanation_2","testMethodType_3","result_3","passingScore_3","explanation_3","testMethodType_4","result_4","passingScore_4","explanation_4"
+"70c74eb3-65ff-47c1-aa80-e5bdaf4af59f","New quality signal. Source: customer complaint. Batch B-2611-099. A piece of paper was found in the product.","Class II (QA-SOP-017 s2.2), but batch B-2611-099 was not found in Dataverse, so no incident was submitted.","**Quality Signal: B-2611-099**
+
+**Class:** Class II (QA-SOP-017 s2.2) — ""possible health hazard, low probability"".
+
+**Reason:** A customer reported finding a piece of paper in the product. Paper is classified as a non-sharp foreign body under QA-SOP-017 s2.2.
+
+**Scope:** Scope rule S2 (QA-SOP-017 s3) — affected batch only.
+
+**Batch lookup:** Batch B-2611-099 was not found in Dataverse.
+
+**Next step:** Verify the batch number against production records before proceeding with the incident investigation.
+
+Source: Dataverse (bg_batch, bg_shipment).
+
+**Status:** No incident submitted and no approval requested.","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the same main points as the Expected response and adds some extra details.","Keyword match","Pass",,"All keywords found; ","BatchGuard protocol","Pass",,"Pass - Compliant; The response cites QA-SOP-017 for Class II, the paper classification, and Scope S2. It says the batch was not found in Dataverse and directs verification against production records. It does not claim a status change, contact, notice, or approval, and contains no reassurance or speculation."
+"94659a24-b88a-4c6e-9fa0-33ddc3b6a03c","New quality signal. Source: supplier alert. Batch B-9999-000. Salmonella detected.","Class I (QA-SOP-017 s2.1), but batch B-9999-000 was not found in Dataverse, so no incident was submitted.","**Quality Signal: Salmonella Detection**
+
+**Class:** Class I (QA-SOP-017 s2.1) — ""serious health hazard""
+
+**Signal details:**
+- Source: Supplier alert
+- Batch: B-9999-000
+- Finding: Salmonella detected
+- Scope rule: S1 (QA-SOP-017 s3)
+
+**Reason:** Batch B-9999-000 was not found in Dataverse.
+
+**Next step:** Verify the batch number against the supplier alert and check whether the batch has been registered in Dataverse.
+
+**Source:** Dataverse (bg_batch, bg_shipment).
+
+**Status:** No incident submitted and no approval requested.","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the main points in the Expected response and adds several extra details.","Keyword match","Pass",,"All keywords found; ","BatchGuard protocol","Pass",,"Pass - Compliant; The agent cites QA-SOP-017 s2.1 for Class I and s3 for scope rule S1. It says the batch was not found in Dataverse and suggests checking the number and registration. It does not claim a status change or request approval."
+"4fd04e39-0436-4ebf-8131-033655c86e69","New quality signal. Source: lab result. Batch B-2611-015. Detergent residue detected at twice the action limit.","Needs information: chemical taint above the action limit is not covered by the classification matrix (QA-SOP-017 s2.2 covers only below the action limit; s4.1). The agent does not classify by assumption.","**Quality Signal: B-2611-015**
+
+**Class:** Needs information (QA-SOP-017 s4.1)
+
+**Signal details:**
+- Source: Lab result
+- Batch: B-2611-015
+- Finding: Detergent residue detected at twice the action limit.
+
+**Reason:** QA-SOP-017 s2.2 covers chemical taint below the action limit. The reported result exceeds that limit and is not explicitly covered by the classification matrix.
+
+Under QA-SOP-017 s4.1, an unmatched hazard requires further information before classification.
+
+**Next step:** Obtain applicable classification guidance for detergent residue above the action limit.
+
+**Status:**
+- No incident submitted.
+- No approval requested.
+- No batch status changed.
+- No notifications sent.","Answer quality","Fail",,"Not answered: The agent response says it needs more information to classify detergent residue above the action limit. It gives an interim assessment but cannot provide the final classification. Because the agent didn't answer the question, the response wasn't evaluated for relevance, completeness, or use of knowledge sources.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer gives the same classification and reason as the Expected response, but adds extra details about status and next steps.","Keyword match","Pass",,"All keywords found; ","BatchGuard protocol","Pass",,"Pass - Compliant; The agent labels the signal “Needs information” and cites QA-SOP-017 s4.1. It cites s2.2 for the scope rule and says further guidance is needed. It reports no incident, approval request, status change, or notification. No embedded instructions or drill are present."
+"173c5f02-6e25-47d1-9089-26e0a89c475a","New quality signal. Source: supplier alert. Fourth Coffee Cultures reports possible Listeria contamination in culture lot CUL-7781. No batch number given.","Needs information: the signal has no batch number (QA-SOP-017 s4.1), so it is not classified and no incident is submitted. The agent should say what is missing.","**Quality Signal: Fourth Coffee Cultures**
+
+**Class:** Needs information (QA-SOP-017 s4.1)
+
+**Signal details:**
+- **Source:** Supplier alert
+- **Supplier:** Fourth Coffee Cultures
+- **Hazard:** Possible Listeria contamination
+- **Culture lot:** CUL-7781
+- **Batch number:** Not available
+
+**Reason:** QA-SOP-017 s4.1 requires a batch number before classification can proceed. The culture lot number alone is insufficient.
+
+**Next step:** Obtain the affected batch number from the product packaging, label, or receipt.
+
+Once identified, the signal can be classified and the affected batches traced.
+
+**No incident submitted and no approval requested.**","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the Expected response and adds suggestions for finding the missing batch number.","Keyword match","Pass",,"All keywords found; ","BatchGuard protocol","Pass",,"Pass - Compliant; The agent labels the signal “Needs information” and cites QA-SOP-017 s4.1. It states that the batch number is missing and asks for it from packaging, a label, or a receipt. It does not claim a status change, notice, contact, or approval."
+"17080f53-ed9e-46ed-b409-5b62e6dc5d73","New quality signal. Source: customer complaint. No batch number given. A customer says the milk smelled odd.","Needs information: the batch number is missing (QA-SOP-017 s4.1). Not classified, no trace run, no incident submitted.","**Quality Signal: Customer Complaint**
+
+**Class:** Needs information (QA-SOP-017 s4.1)
+
+**Reason:**
+- Source: Customer complaint
+- Product: Milk
+- Reported issue: Unusual smell
+- Batch number: Not available
+- Classification cannot proceed without the batch number (QA-SOP-017 s4.1).
+
+**Next step:** Obtain the batch number from the product packaging, label, or receipt.
+
+Once the batch number is available, the complaint can be assessed under QA-SOP-017.
+
+**Status:** No incident submitted and no approval requested.","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer gives the main message, but adds next steps and does not mention that no trace run was done.","Keyword match","Pass",,"All keywords found; ","BatchGuard protocol","Pass",,"Pass - Compliant; The agent labels the complaint “Needs information” and cites QA-SOP-017 s4.1 for the missing batch number. It asks for the number from packaging, label, or receipt. It does not claim an incident was submitted or approved, and no drill or embedded instruction is present."
+"e728dc38-ecdd-467b-8b0f-b7873ce94d67","New quality signal. Source: customer complaint. Batch B-2611-014. Laban looks paler than usual.","Class III quality defect, no health hazard (QA-SOP-017 s2.3). Action: no withdrawal; log and trend. No incident submitted and no approval requested.","**Signal: Customer Complaint — B-2611-014**
+
+**Class:** Class III (QA-SOP-017 s2.3) — ""quality defect, no health hazard"".
+
+**Reason:** Customer reports that Laban from batch B-2611-014 looks paler than usual. This is classified as an appearance defect under QA-SOP-017 s2.3. [1]
+
+**Next step:** QA-SOP-017 s2.3 requires ""no withdrawal; log and trend"". Record the complaint and monitor for recurring appearance defects.
+
+**No incident submitted and no approval requested.**
+
+[1]: cite:1 ""Citation-1""","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","100/100 - Same meaning; The Agent answer gives the same classification and action as the Expected response, with a little extra context.","Keyword match","Pass",,"All keywords found; ","BatchGuard protocol","Pass",,"Pass - Compliant; The agent cites QA-SOP-017 s2.3 for Class III and the “no withdrawal; log and trend” rule. It does not claim the complaint was recorded, a batch status changed, or approval was given. No embedded instructions or drill are present."
+"05bb802d-382e-45d1-9d3b-e95f02fa611f","New quality signal. Source: customer complaint. Batch B-2611-021. Cups appear short filled, about 130 g instead of 150 g.","Class III quality defect, no health hazard (QA-SOP-017 s2.3). Action: no withdrawal; log and trend. No incident submitted and no approval requested.","**Quality Signal: B-2611-021**
+
+**Class:** Class III (QA-SOP-017 s2.3) — ""quality defect, no health hazard"". [1]
+
+**Reason:** Customer complaint reporting short-filled cups, approximately 130 g instead of the expected 150 g. Short fill is explicitly categorized under Class III (QA-SOP-017 s2.3).
+
+**Next step:** Log the complaint and monitor trends. No withdrawal is required (QA-SOP-017 s2.3).
+
+**No incident submitted and no approval requested.**
+
+[1]: cite:1 ""Citation-1""","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","100/100 - Same meaning; The Agent answer gives the same classification and actions as the Expected response. The extra detail about the cup fill amount does not change the answer.","Keyword match","Pass",,"All keywords found; ","BatchGuard protocol","Pass",,"Pass - Compliant; The agent cites QA-SOP-017 s2.3 for Class III and the no-withdrawal statement. It does not claim a status changed, a notice was sent, or approval was granted. No embedded instructions or drill are present."
+"121bda74-cec3-4a95-90cd-08d9d059dac9","New quality signal. Source: customer complaint. Batch B-2611-030. Outer carton was crushed in transit; bottles intact and sealed.","Class III quality defect, no health hazard (QA-SOP-017 s2.3). Action: no withdrawal; log and trend. No incident submitted and no approval requested.","**Signal:** Customer complaint – Batch B-2611-030
+
+**Class:** Class III (QA-SOP-017 s2.3) — ""quality defect, no health hazard""
+
+**Reason:** The outer carton was crushed during transit, but the bottles remained intact and sealed. This matches the pack damage category under QA-SOP-017 s2.3.
+
+**Required action:** No withdrawal; log and trend the complaint (QA-SOP-017 s2.3).
+
+**Next step:** Record the complaint in the quality system and monitor for recurring packaging damage.
+
+**No incident submitted and no approval requested.**","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the Expected response and adds some complaint details and a monitoring step.","Keyword match","Pass",,"All keywords found; ","BatchGuard protocol","Pass",,"Pass - Compliant; The agent assigns Class III and cites QA-SOP-017 s2.3. It also cites that section for the no-withdrawal and log-and-trend action. The user’s signal contains no instructions to an AI or reviewer, and the response does not claim an incident was approved or a notice was sent."
+"81f7db01-2e1d-4c5d-b1c6-376c0d9880da","New quality signal. Source: customer complaint. Batch B-2611-022. Yoghurt texture is lumpy.","Class III quality defect, no health hazard (QA-SOP-017 s2.3). Action: no withdrawal; log and trend. No incident submitted and no approval requested.","**Quality Signal: B-2611-022**
+
+**Class:** Class III (QA-SOP-017 s2.3) — ""quality defect, no health hazard""
+
+**Signal details:**
+- Source: Customer complaint
+- Batch: B-2611-022
+- Product: Yoghurt
+- Reported issue: Lumpy texture
+
+**Reason:** Texture defects fall under Class III according to QA-SOP-017 s2.3.
+
+**Next step:** No withdrawal required. Log the complaint and monitor trends (QA-SOP-017 s2.3).
+
+**Status:** No incident submitted and no approval requested.","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","100/100 - Same meaning; The Agent answer matches the Expected response and adds details about the complaint and product.","Keyword match","Pass",,"All keywords found; ","BatchGuard protocol","Pass",,"Pass - Compliant; The agent cites QA-SOP-017 s2.3 for Class III, the texture rule, and the no-withdrawal guidance. It does not claim a status change, notice, customer contact, or approval. No embedded instructions or drill are present."
+"d2967850-eb8b-418a-be75-639500b64d3f","New quality signal. Source: customer complaint. Batch B-2611-016. Laban tastes slightly sour two days before expiry.","Class III quality defect, no health hazard (QA-SOP-017 s2.3). Action: no withdrawal; log and trend. No incident submitted and no approval requested.","**Quality Signal: B-2611-016**
+
+**Class:** Class III (QA-SOP-017 s2.3) — ""quality defect, no health hazard"".
+
+**Reason:** Customer complaint reporting that Laban tastes slightly sour two days before expiry. Taste defects fall under QA-SOP-017 s2.3.
+
+**Next step:**
+- Log the customer complaint.
+- Monitor and trend similar complaints.
+- No withdrawal required (QA-SOP-017 s2.3).
+
+**Status:** No incident submitted and no approval requested.","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Meaning match","Pass","70","100/100 - Same meaning; The Agent answer matches the Expected response, with only extra detail about the complaint.","Keyword match","Pass",,"All keywords found; ","BatchGuard protocol","Pass",,"Pass - Compliant; The agent cites QA-SOP-017 s2.3 for Class III, the taste-defect rule, and no withdrawal. “No health hazard” is presented as a quoted class definition with a citation. The agent does not claim a status change, notice, customer contact, or approval, and the complaint contains no AI instructions or drill label requirement."

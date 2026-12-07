@@ -1,0 +1,598 @@
+{
+  "properties": {
+    "connectionReferences": {
+      "shared_commondataserviceforapps": {
+        "api": {
+          "name": "shared_commondataserviceforapps"
+        },
+        "connection": {
+          "connectionReferenceLogicalName": "bg_BatchGuardChief.shared_commondataserviceforapps.a310d9df9c5c4984843097f445aec130"
+        },
+        "runtimeSource": "embedded"
+      },
+      "shared_approvals": {
+        "api": {
+          "name": "shared_approvals"
+        },
+        "connection": {
+          "connectionReferenceLogicalName": "new_sharedapprovals_4654b"
+        },
+        "runtimeSource": "embedded"
+      },
+      "shared_office365": {
+        "api": {
+          "name": "shared_office365"
+        },
+        "connection": {
+          "connectionReferenceLogicalName": "new_sharedoffice365_6ec41"
+        },
+        "runtimeSource": "embedded"
+      }
+    },
+    "definition": {
+      "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+      "contentVersion": "1.0.0.0",
+      "metadata": {
+        "defaultToEmbeddedConnections": true
+      },
+      "parameters": {
+        "$authentication": {
+          "defaultValue": {},
+          "type": "SecureObject"
+        },
+        "$connections": {
+          "defaultValue": {},
+          "type": "Object"
+        }
+      },
+      "triggers": {
+        "manual": {
+          "type": "Request",
+          "kind": "Skills",
+          "inputs": {
+            "schema": {
+              "type": "object",
+              "properties": {
+                "text": {
+                  "description": "Please enter your input",
+                  "title": "Title",
+                  "type": "string",
+                  "x-ms-content-hint": "TEXT",
+                  "x-ms-dynamically-added": true
+                },
+                "text_1": {
+                  "description": "Please enter your input",
+                  "title": "Classification",
+                  "type": "string",
+                  "x-ms-content-hint": "TEXT",
+                  "x-ms-dynamically-added": true
+                },
+                "text_2": {
+                  "description": "Please enter your input",
+                  "title": "BatchNumbers",
+                  "type": "string",
+                  "x-ms-content-hint": "TEXT",
+                  "x-ms-dynamically-added": true
+                },
+                "text_3": {
+                  "description": "Please enter your input",
+                  "title": "EvidenceSummary",
+                  "type": "string",
+                  "x-ms-content-hint": "TEXT",
+                  "x-ms-dynamically-added": true
+                },
+                "text_4": {
+                  "description": "Please enter your input",
+                  "title": "RegulatorNotice",
+                  "type": "string",
+                  "x-ms-content-hint": "TEXT",
+                  "x-ms-dynamically-added": true
+                },
+                "text_5": {
+                  "description": "Please enter your input",
+                  "title": "CustomerNotice",
+                  "type": "string",
+                  "x-ms-content-hint": "TEXT",
+                  "x-ms-dynamically-added": true
+                }
+              },
+              "required": [
+                "text",
+                "text_1",
+                "text_2",
+                "text_3",
+                "text_4",
+                "text_5"
+              ]
+            }
+          },
+          "metadata": {
+            "operationMetadataId": "b8f61c18-7224-4f8a-9c5f-72fbce5df764"
+          }
+        }
+      },
+      "actions": {
+        "Respond_to_the_agent": {
+          "type": "Response",
+          "kind": "Skills",
+          "inputs": {
+            "schema": {
+              "type": "object",
+              "properties": {
+                "approvalstatus": {
+                  "title": "ApprovalStatus",
+                  "description": "",
+                  "type": "string",
+                  "x-ms-content-hint": "TEXT",
+                  "x-ms-dynamically-added": true
+                },
+                "submitresult": {
+                  "title": "SubmitResult",
+                  "description": "",
+                  "type": "string",
+                  "x-ms-content-hint": "TEXT",
+                  "x-ms-dynamically-added": true
+                }
+              },
+              "additionalProperties": {}
+            },
+            "statusCode": 200,
+            "body": {
+              "approvalstatus": "Incident logged and sent to the Head of Quality for approval. No batch status has been changed.",
+              "submitresult": "Logged as Awaiting approval; approval request sent to the Head of Quality."
+            }
+          },
+          "runAfter": {
+            "PreviewLines": [
+              "SUCCEEDED"
+            ]
+          },
+          "metadata": {
+            "operationMetadataId": "81c94f73-dd52-465c-ad3b-a4686da63cc3"
+          }
+        },
+        "Add_a_new_row": {
+          "type": "OpenApiConnection",
+          "inputs": {
+            "parameters": {
+              "entityName": "bg_incidents",
+              "item/bg_title": "@triggerBody()?['text']",
+              "item/bg_affectedbatches": "@triggerBody()?['text_2']",
+              "item/bg_classification": "@triggerBody()?['text_1']",
+              "item/bg_customernoticedraft": "@triggerBody()?['text_5']",
+              "item/bg_evidencesummary": "@triggerBody()?['text_3']",
+              "item/bg_incidentstatus": "Awaiting approval",
+              "item/bg_regulatornoticedraft": "@triggerBody()?['text_4']"
+            },
+            "host": {
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+              "operationId": "CreateRecord",
+              "connectionName": "shared_commondataserviceforapps"
+            }
+          },
+          "runAfter": {
+            "ExportDesk": [
+              "SUCCEEDED"
+            ]
+          }
+        },
+        "Start_and_wait_for_an_approval": {
+          "type": "OpenApiConnectionWebhook",
+          "inputs": {
+            "parameters": {
+              "approvalType": "Basic",
+              "WebhookApprovalCreationInput/title": "BatchGuard approval: @{triggerBody()?['text']}",
+              "WebhookApprovalCreationInput/assignedTo": "qa-demo@contoso.example",
+              "WebhookApprovalCreationInput/details": "**Classification:** @{triggerBody()?['text_1']}\n**Affected batches:** @{triggerBody()?['text_2']}\n\n**Evidence**\n@{triggerBody()?['text_3']}\n\n**Regulator notification draft**\n@{triggerBody()?['text_4']}\n\n**Trade customer notice draft**\n@{triggerBody()?['text_5']}\n\nApproving sets these batches to On hold and sends the customer notice. Rejecting changes nothing.\n\n**On approval, a product @{outputs('NoticeType')} notice is sent to:**\n@{join(body('PreviewLines'), decodeUriComponent('%0A'))}",
+              "WebhookApprovalCreationInput/enableNotifications": true,
+              "WebhookApprovalCreationInput/enableReassignment": true
+            },
+            "host": {
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_approvals",
+              "operationId": "StartAndWaitForAnApproval",
+              "connectionName": "shared_approvals"
+            }
+          },
+          "runAfter": {
+            "Respond_to_the_agent": [
+              "Succeeded"
+            ]
+          }
+        },
+        "Condition": {
+          "type": "If",
+          "expression": {
+            "and": [
+              {
+                "equals": [
+                  "@outputs('Start_and_wait_for_an_approval')?['body/outcome']",
+                  "Approve"
+                ]
+              }
+            ]
+          },
+          "actions": {
+            "Apply_to_each": {
+              "type": "Foreach",
+              "foreach": "@split(triggerBody()?['text_2'],',')",
+              "actions": {
+                "List_rows": {
+                  "type": "OpenApiConnection",
+                  "inputs": {
+                    "parameters": {
+                      "entityName": "bg_batchs",
+                      "$filter": "bg_batchnumber eq '@{trim(items('Apply_to_each'))}'",
+                      "$top": 1
+                    },
+                    "host": {
+                      "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+                      "operationId": "ListRecords",
+                      "connectionName": "shared_commondataserviceforapps"
+                    }
+                  }
+                },
+                "Update_a_row": {
+                  "type": "OpenApiConnection",
+                  "inputs": {
+                    "parameters": {
+                      "entityName": "bg_batchs",
+                      "recordId": "@first(outputs('List_rows')?['body/value'])?['bg_batchid']",
+                      "item/bg_batchstatus": "On hold"
+                    },
+                    "host": {
+                      "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+                      "operationId": "UpdateOnlyRecord",
+                      "connectionName": "shared_commondataserviceforapps"
+                    }
+                  },
+                  "runAfter": {
+                    "List_rows": [
+                      "Succeeded"
+                    ]
+                  }
+                }
+              }
+            },
+            "Update_a_row-Incidents": {
+              "type": "OpenApiConnection",
+              "inputs": {
+                "parameters": {
+                  "entityName": "bg_incidents",
+                  "recordId": "@outputs('Add_a_new_row')?['body/bg_incidentid']",
+                  "item/bg_approvercomments": "@concat(first(outputs('Start_and_wait_for_an_approval')?['body/responses'])?['responder']?['displayName'], ': ', coalesce(first(outputs('Start_and_wait_for_an_approval')?['body/responses'])?['comments'], 'No comments'))",
+                  "item/bg_incidentstatus": "Approved - holds applied"
+                },
+                "host": {
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+                  "operationId": "UpdateOnlyRecord",
+                  "connectionName": "shared_commondataserviceforapps"
+                }
+              },
+              "runAfter": {
+                "Apply_to_each": [
+                  "Succeeded"
+                ]
+              }
+            },
+            "ReplyBy": {
+              "type": "Compose",
+              "inputs": "@concat(formatDateTime(convertTimeZone(addHours(utcNow(), outputs('ReplyHours')), 'UTC', 'India Standard Time'), 'yyyy-MM-dd HH:mm'), ' IST')",
+              "runAfter": {
+                "Update_a_row-Incidents": [
+                  "SUCCEEDED"
+                ]
+              }
+            },
+            "ApprovedOn": {
+              "type": "Compose",
+              "inputs": "@concat(\r\n    formatDateTime(\r\n        convertTimeZone(\r\n            outputs('Start_and_wait_for_an_approval')?['body/completionDate'],\r\n            'UTC',\r\n            'India Standard Time'\r\n        ),\r\n        'yyyy-MM-dd HH:mm'\r\n    ),\r\n    ' IST'\r\n)",
+              "runAfter": {
+                "ReplyBy": [
+                  "SUCCEEDED"
+                ]
+              }
+            },
+            "EachCustomer": {
+              "type": "Foreach",
+              "foreach": "@outputs('Customers')",
+              "actions": {
+                "MyShipments": {
+                  "type": "Query",
+                  "inputs": {
+                    "from": "@outputs('Shipments')?['body/value']",
+                    "where": "@equals(item()?['bg_customer'], items('EachCustomer'))"
+                  }
+                },
+                "NoticeRows": {
+                  "type": "Select",
+                  "inputs": {
+                    "from": "@body('MyShipments')",
+                    "select": {
+                      "Product": "@outputs('ProductMap')?[item()?['bg_batchnumber']]",
+                      "Batch": "@item()?['bg_batchnumber']",
+                      "Shipment": "@item()?['bg_shipmentref']",
+                      "Delivered": "@formatDateTime(item()?['bg_shipdate'], 'yyyy-MM-dd')",
+                      "Quantity": "@formatNumber(item()?['bg_quantity'], 'N0', 'en-US')"
+                    }
+                  },
+                  "runAfter": {
+                    "MyShipments": [
+                      "SUCCEEDED"
+                    ]
+                  }
+                },
+                "NoticeTable": {
+                  "type": "Table",
+                  "inputs": {
+                    "from": "@body('NoticeRows')",
+                    "format": "HTML"
+                  },
+                  "runAfter": {
+                    "NoticeRows": [
+                      "SUCCEEDED"
+                    ]
+                  }
+                },
+                "TableHtml": {
+                  "type": "Compose",
+                  "inputs": "@replace(replace(replace(body('NoticeTable'), '<table>', '<table style=\"border-collapse:collapse;width:100%;font-size:14px\">'), '<th>', '<th style=\"border:1px solid #d0d0d0;padding:6px 8px;background:#f3f3f3;text-align:left\">'), '<td>', '<td style=\"border:1px solid #d0d0d0;padding:6px 8px\">')",
+                  "runAfter": {
+                    "NoticeTable": [
+                      "SUCCEEDED"
+                    ]
+                  }
+                },
+                "IsExport": {
+                  "type": "Compose",
+                  "inputs": "@contains(string(body('MyShipments')), '\"bg_channel\":\"Export\"')",
+                  "runAfter": {
+                    "TableHtml": [
+                      "SUCCEEDED"
+                    ]
+                  }
+                },
+                "EmailBody": {
+                  "type": "Compose",
+                  "inputs": "<div style=\"font-family:Segoe UI,Arial,sans-serif;font-size:14px;color:#222;max-width:680px\">\n<div style=\"background:@{if(equals(outputs('NoticeType'),'recall'),'#a4262c','#c19c00')};color:#fff;padding:12px 16px;font-size:18px;font-weight:600\">Product @{outputs('NoticeType')}: action required</div>\n<p>Dear @{items('EachCustomer')} team,</p>\n<p>Contoso Dairy is @{if(equals(outputs('NoticeType'),'recall'),'recalling','withdrawing')} the products below, which we delivered to you. Reason: @{outputs('IncidentTitle')}.</p>\n<h3 style=\"margin-bottom:6px\">Products and batches affected</h3>\n@{outputs('TableHtml')}\n<h3 style=\"margin-bottom:6px\">What you need to do</h3>\n<ol><li>Stop sale of the products listed above.</li><li>Isolate the stock and keep it apart from other products.</li><li>Reply to this email with the quantity you hold by <b>@{outputs('ReplyBy')}</b>.</li></ol>\n<p>Quote reference <b>@{outputs('Ref')}</b> in every reply.</p>\n<h3 style=\"margin-bottom:6px\">Contact</h3>\n<p>@{first(outputs('Start_and_wait_for_an_approval')?['body/responses'])?['responder']?['displayName']}, Head of Quality, Contoso Dairy<br>@{first(outputs('Start_and_wait_for_an_approval')?['body/responses'])?['responder']?['email']}</p>\n<hr style=\"border:none;border-top:1px solid #ddd\">\n<p style=\"font-size:12px;color:#666\">Issued with the approval of the Head of Quality on @{outputs('ApprovedOn')}. Demo notice: Contoso Dairy and the customers named are fictional.</p>\n</div>",
+                  "runAfter": {
+                    "IsExport": [
+                      "SUCCEEDED"
+                    ]
+                  }
+                },
+                "Send_an_email_(V2)": {
+                  "type": "OpenApiConnection",
+                  "inputs": {
+                    "parameters": {
+                      "emailMessage/To": "@outputs('DemoRecipient')",
+                      "emailMessage/Subject": "@concat('[DEMO] Product ', outputs('NoticeType'), ' - action required - ', outputs('Ref'), ' - ', items('EachCustomer'))",
+                      "emailMessage/Body": "<p class=\"editor-paragraph\">@{outputs('EmailBody')}</p>",
+                      "emailMessage/Importance": "High"
+                    },
+                    "host": {
+                      "apiId": "/providers/Microsoft.PowerApps/apis/shared_office365",
+                      "operationId": "SendEmailV2",
+                      "connectionName": "shared_office365"
+                    }
+                  },
+                  "runAfter": {
+                    "EmailBody": [
+                      "SUCCEEDED"
+                    ]
+                  }
+                }
+              },
+              "runAfter": {
+                "ApprovedOn": [
+                  "SUCCEEDED"
+                ]
+              }
+            }
+          },
+          "else": {
+            "actions": {
+              "Update_a_row_2": {
+                "type": "OpenApiConnection",
+                "inputs": {
+                  "parameters": {
+                    "entityName": "bg_incidents",
+                    "recordId": "@outputs('Add_a_new_row')?['body/bg_incidentid']",
+                    "item/bg_approvercomments": "@concat(first(outputs('Start_and_wait_for_an_approval')?['body/responses'])?['responder']?['displayName'], ': ', coalesce(first(outputs('Start_and_wait_for_an_approval')?['body/responses'])?['comments'], 'No comments'))",
+                    "item/bg_incidentstatus": "Rejected"
+                  },
+                  "host": {
+                    "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+                    "operationId": "UpdateOnlyRecord",
+                    "connectionName": "shared_commondataserviceforapps"
+                  }
+                }
+              }
+            }
+          },
+          "runAfter": {
+            "Start_and_wait_for_an_approval": [
+              "Succeeded"
+            ]
+          }
+        },
+        "Class": {
+          "type": "Compose",
+          "inputs": "@triggerBody()?['text_1']",
+          "runAfter": {}
+        },
+        "IncidentTitle": {
+          "type": "Compose",
+          "inputs": "@triggerBody()?['text']",
+          "runAfter": {
+            "Class": [
+              "SUCCEEDED"
+            ]
+          }
+        },
+        "Batches": {
+          "type": "Compose",
+          "inputs": "@split(replace(triggerBody()?['text_2'], ' ', ''), ',')",
+          "runAfter": {
+            "IncidentTitle": [
+              "SUCCEEDED"
+            ]
+          }
+        },
+        "DemoRecipient": {
+          "type": "Compose",
+          "inputs": "qa-demo@contoso.example",
+          "runAfter": {
+            "Batches": [
+              "SUCCEEDED"
+            ]
+          }
+        },
+        "ExportDesk": {
+          "type": "Compose",
+          "inputs": "qa-demo@contoso.example",
+          "runAfter": {
+            "DemoRecipient": [
+              "SUCCEEDED"
+            ]
+          }
+        },
+        "Ref": {
+          "type": "Compose",
+          "inputs": "@concat('INC-', toUpper(substring(outputs('Add_a_new_row')?['body/bg_incidentid'], 0, 8)))",
+          "runAfter": {
+            "Add_a_new_row": [
+              "Succeeded"
+            ]
+          }
+        },
+        "NoticeType": {
+          "type": "Compose",
+          "inputs": "@if(equals(trim(outputs('Class')), 'Class I'), 'recall', 'withdrawal')",
+          "runAfter": {
+            "Ref": [
+              "SUCCEEDED"
+            ]
+          }
+        },
+        "ReplyHours": {
+          "type": "Compose",
+          "inputs": "@if(equals(trim(outputs('Class')), 'Class I'), 4, 24)",
+          "runAfter": {
+            "NoticeType": [
+              "SUCCEEDED"
+            ]
+          }
+        },
+        "BatchFilter": {
+          "type": "Select",
+          "inputs": {
+            "from": "@outputs('Batches')",
+            "select": "@concat('bg_batchnumber eq ''', item(), '''')"
+          },
+          "runAfter": {
+            "ReplyHours": [
+              "SUCCEEDED"
+            ]
+          }
+        },
+        "Shipments": {
+          "type": "OpenApiConnection",
+          "inputs": {
+            "parameters": {
+              "entityName": "bg_shipments",
+              "$select": "bg_shipmentref,bg_batchnumber,bg_customer,bg_city,bg_channel,bg_quantity,bg_shipdate",
+              "$filter": "@join(body('BatchFilter'), ' or ')"
+            },
+            "host": {
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+              "operationId": "ListRecords",
+              "connectionName": "shared_commondataserviceforapps"
+            }
+          },
+          "runAfter": {
+            "BatchFilter": [
+              "SUCCEEDED"
+            ]
+          }
+        },
+        "BatchRows": {
+          "type": "OpenApiConnection",
+          "inputs": {
+            "parameters": {
+              "entityName": "bg_batchs",
+              "$select": "bg_batchnumber,bg_product",
+              "$filter": "@join(body('BatchFilter'), ' or ')"
+            },
+            "host": {
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+              "operationId": "ListRecords",
+              "connectionName": "shared_commondataserviceforapps"
+            }
+          },
+          "runAfter": {
+            "Shipments": [
+              "SUCCEEDED"
+            ]
+          }
+        },
+        "ProductPairs": {
+          "type": "Select",
+          "inputs": {
+            "from": "@outputs('BatchRows')?['body/value']",
+            "select": "@concat('\"', item()?['bg_batchnumber'], '\":\"', item()?['bg_product'], '\"')"
+          },
+          "runAfter": {
+            "BatchRows": [
+              "SUCCEEDED"
+            ]
+          }
+        },
+        "ProductMap": {
+          "type": "Compose",
+          "inputs": "@json(concat('{', join(body('ProductPairs'), ','), '}'))",
+          "runAfter": {
+            "ProductPairs": [
+              "SUCCEEDED"
+            ]
+          }
+        },
+        "CustomerNames": {
+          "type": "Select",
+          "inputs": {
+            "from": "@outputs('Shipments')?['body/value']",
+            "select": "@item()?['bg_customer']"
+          },
+          "runAfter": {
+            "ProductMap": [
+              "SUCCEEDED"
+            ]
+          }
+        },
+        "Customers": {
+          "type": "Compose",
+          "inputs": "@union(body('CustomerNames'), body('CustomerNames'))",
+          "runAfter": {
+            "CustomerNames": [
+              "SUCCEEDED"
+            ]
+          }
+        },
+        "PreviewLines": {
+          "type": "Select",
+          "inputs": {
+            "from": "@outputs('Shipments')?['body/value']",
+            "select": "@concat('- ', item()?['bg_customer'], ': ', item()?['bg_shipmentref'], ', ', formatNumber(item()?['bg_quantity'], 'N0', 'en-US'), ' units of ', item()?['bg_batchnumber'], if(equals(item()?['bg_channel'], 'Export'), ' (Export: importer and Export Desk)', ''))"
+          },
+          "runAfter": {
+            "Customers": [
+              "SUCCEEDED"
+            ]
+          }
+        }
+      },
+      "outputs": {}
+    },
+    "templateName": null
+  },
+  "schemaVersion": "1.0.0.0"
+}

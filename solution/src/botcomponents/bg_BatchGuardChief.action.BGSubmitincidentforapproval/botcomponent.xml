@@ -1,0 +1,10 @@
+<botcomponent schemaname="bg_BatchGuardChief.action.BGSubmitincidentforapproval">
+  <componenttype>9</componenttype>
+  <iscustomizable>0</iscustomizable>
+  <name>BG Submit incident for approval</name>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

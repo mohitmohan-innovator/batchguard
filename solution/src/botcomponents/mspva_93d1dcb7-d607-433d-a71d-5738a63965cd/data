@@ -1,0 +1,11 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: The gap is reported to the Head of Quality and is never adjusted (QA-SOP-018 s4.2).
+    expectedKeywords:
+      - Head of Quality
+      - never adjusted
+    input: What happens if produced does not equal shipped plus on hand?
+
+extensionData:
+  displayOrder: "1796405640381"

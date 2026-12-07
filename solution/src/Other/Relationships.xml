@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_bg_batch" />
+  <EntityRelationship Name="business_unit_bg_incident" />
+  <EntityRelationship Name="business_unit_bg_qualitysignal" />
+  <EntityRelationship Name="business_unit_bg_shipment" />
+  <EntityRelationship Name="lk_bg_batch_createdby" />
+  <EntityRelationship Name="lk_bg_batch_modifiedby" />
+  <EntityRelationship Name="lk_bg_incident_createdby" />
+  <EntityRelationship Name="lk_bg_incident_modifiedby" />
+  <EntityRelationship Name="lk_bg_qualitysignal_createdby" />
+  <EntityRelationship Name="lk_bg_qualitysignal_modifiedby" />
+  <EntityRelationship Name="lk_bg_shipment_createdby" />
+  <EntityRelationship Name="lk_bg_shipment_modifiedby" />
+  <EntityRelationship Name="owner_bg_batch" />
+  <EntityRelationship Name="owner_bg_incident" />
+  <EntityRelationship Name="owner_bg_qualitysignal" />
+  <EntityRelationship Name="owner_bg_shipment" />
+  <EntityRelationship Name="team_bg_batch" />
+  <EntityRelationship Name="team_bg_incident" />
+  <EntityRelationship Name="team_bg_qualitysignal" />
+  <EntityRelationship Name="team_bg_shipment" />
+  <EntityRelationship Name="user_bg_batch" />
+  <EntityRelationship Name="user_bg_incident" />
+  <EntityRelationship Name="user_bg_qualitysignal" />
+  <EntityRelationship Name="user_bg_shipment" />
+</EntityRelationships>

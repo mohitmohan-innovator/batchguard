@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_4e22e230-843f-4f2e-81f4-125a4ac3f15e">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>New quality signal. Source: customer complaint. Batch B-2611-015. A piece of paper was found inside a laban bottle.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>New quality signal. Source: customer complaint. Batch B-2611-015. A piece of paper was found inside a laban bottle.</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_affadf02-53f8-4ffc-8268-f74275bdcddf</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

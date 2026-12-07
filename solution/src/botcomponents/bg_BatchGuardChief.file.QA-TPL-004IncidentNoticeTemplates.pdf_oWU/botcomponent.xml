@@ -1,0 +1,12 @@
+<botcomponent schemaname="bg_BatchGuardChief.file.QA-TPL-004IncidentNoticeTemplates.pdf_oWU">
+  <componenttype>14</componenttype>
+  <description>This knowledge source searches information contained in QA-TPL-004 Incident Notice Templates.pdf</description>
+  <filedata mimetype="application/pdf">QA-TPL-004%20Incident%20Notice%20Templates.pdf</filedata>
+  <iscustomizable>0</iscustomizable>
+  <name>QA-TPL-004 Incident Notice Templates.pdf</name>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_6f274d3b-76fa-4925-a673-b0424c46ca61">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Who decides whether the authority in the destination country is notified?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Who decides whether the authority in the destination country is notified?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_38ca7994-89ac-4c78-a25b-fa50b7cbb420</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

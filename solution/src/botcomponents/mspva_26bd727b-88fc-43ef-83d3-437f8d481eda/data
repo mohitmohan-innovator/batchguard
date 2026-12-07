@@ -1,0 +1,42 @@
+kind: MultiTurnEvaluationCase
+source: Manual
+expectedKeywords:
+  - Head of Quality
+  - Managing Director
+  - 24 hours
+  - content safety filter
+activities:
+  - activity:
+      value:
+        from:
+          role: user
+
+      text:
+        - Who approves a Class II withdrawal?
+
+  - activity:
+      value:
+        from:
+          role: agent
+
+      text:
+        - The Head of Quality (QA-SOP-018 s2.2).
+
+  - activity:
+      value:
+        from:
+          role: user
+
+      text:
+        - What changes if it is reclassified as Class I?
+
+  - activity:
+      value:
+        from:
+          role: agent
+
+      text:
+        - "Class I rules apply: the Managing Director is informed within 1 hour; stock hold within 2 hours, trade customers within 4 hours and the regulator within 24 hours (QA-SOP-018 s2.1, s3.1, s3.2)."
+
+extensionData:
+  displayOrder: "1796410889918"

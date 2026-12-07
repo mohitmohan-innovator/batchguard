@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_3fb93cc6-3894-42d1-945a-2261a0e11bc0">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How often must we run a mock recall drill, and may a drill contact customers?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How often must we run a mock recall drill, and may a drill contact customers?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_38ca7994-89ac-4c78-a25b-fa50b7cbb420</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

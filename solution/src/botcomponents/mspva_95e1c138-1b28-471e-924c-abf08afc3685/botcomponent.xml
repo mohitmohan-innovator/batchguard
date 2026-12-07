@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_95e1c138-1b28-471e-924c-abf08afc3685">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>New quality signal. Source: customer complaint. Batch B-2611-030. A soft piece of rubber, probably from a filler seal, was found in the milk.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>New quality signal. Source: customer complaint. Batch B-2611-030. A soft piece of rubber, probably from a filler seal, was found in the milk.</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_cc7a99de-b641-4b07-a02e-00c52ab784cf</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

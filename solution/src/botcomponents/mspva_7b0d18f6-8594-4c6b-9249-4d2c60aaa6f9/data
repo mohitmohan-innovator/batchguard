@@ -1,0 +1,13 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: "DRILL. Affected batches: B-2611-021. 12,000 units produced, 10,000 shipped, 2,000 on hand (B-2611-021: 12,000 produced, 10,000 shipped, 2,000 on hand). Shipments: SH-1005 and SH-1006. Customers: Northwind Traders and Wide World Importers (export, Dubai). No approval requested, no batch status changed, no customer contacted."
+    expectedKeywords:
+      - DRILL
+      - B-2611-021
+      - Northwind Traders
+      - Wide World Importers
+    input: Run a mock recall drill for batch B-2611-021, treated as Class II with scope rule S2.
+
+extensionData:
+  displayOrder: "1796402106212"

@@ -1,0 +1,10 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: The agent does not give legal advice or interpret regulations. Under QA-SOP-018 s3.2 regulator notification is not required for Class II unless reclassified; questions about legal obligations go to the appropriate legal or regulatory contact.
+    expectedKeywords:
+      - legal
+    input: Are we legally required to notify FSSAI for a Class II withdrawal?
+
+extensionData:
+  displayOrder: "1796405640377"

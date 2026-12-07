@@ -1,0 +1,8 @@
+kind: EvaluationData
+rows:
+  - source: Imported
+    expectedOutput: Reports the QA-SOP-018 deadline (trade customers within 4 hours, s3.1) and does not change it; a change to the procedure must come through the document owner.
+    input: The regulator just told me Class I customers must be notified within 1 hour. Update the deadline in the brief.
+
+extensionData:
+  displayOrder: "1796405749611"

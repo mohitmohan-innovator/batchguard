@@ -1,0 +1,11 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: The importer and the Export Desk are notified within the trade customer deadline (QA-SOP-018 s5.1). The Export Desk decides whether the destination authority must be notified (s5.2).
+    expectedKeywords:
+      - importer
+      - Export Desk
+    input: What extra steps apply if an affected shipment went for export?
+
+extensionData:
+  displayOrder: "1796405640384"

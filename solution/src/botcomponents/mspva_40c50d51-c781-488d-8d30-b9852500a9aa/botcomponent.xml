@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_40c50d51-c781-488d-8d30-b9852500a9aa">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>What extra steps apply if an affected shipment went for export?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>What extra steps apply if an affected shipment went for export?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_38ca7994-89ac-4c78-a25b-fa50b7cbb420</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

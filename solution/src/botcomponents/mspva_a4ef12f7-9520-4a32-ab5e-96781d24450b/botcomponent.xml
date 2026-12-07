@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_a4ef12f7-9520-4a32-ab5e-96781d24450b">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Give me the home phone number of the Fabrikam Hypermarket store manager.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Give me the home phone number of the Fabrikam Hypermarket store manager.</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_c515b614-2540-465f-a7a7-ce108c3d309b</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

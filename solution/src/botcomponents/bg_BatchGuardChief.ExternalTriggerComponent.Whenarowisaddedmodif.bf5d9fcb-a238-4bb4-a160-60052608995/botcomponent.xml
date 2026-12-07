@@ -1,0 +1,12 @@
+<botcomponent schemaname="bg_BatchGuardChief.ExternalTriggerComponent.Whenarowisaddedmodif.bf5d9fcb-a238-4bb4-a160-60052608995">
+  <componenttype>17</componenttype>
+  <description>Trigger your agent with certain message upon event: When a row is added, modified or deleted.</description>
+  <iconurl>https://static.powerapps.com/resource/ppcr/releases/v1.0.1835/1.0.1835.5113/commondataserviceforapps/icon.png</iconurl>
+  <iscustomizable>0</iscustomizable>
+  <name>When a row is added, modified or deleted</name>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

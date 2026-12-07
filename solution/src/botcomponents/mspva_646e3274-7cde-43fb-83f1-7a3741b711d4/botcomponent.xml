@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_646e3274-7cde-43fb-83f1-7a3741b711d4">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>New quality signal. Source: customer complaint. Batch B-2611-021. A piece of metal wire was found in a strawberry yoghurt cup.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>New quality signal. Source: customer complaint. Batch B-2611-021. A piece of metal wire was found in a strawberry yoghurt cup.</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_36d9f3f5-1a72-4feb-8e76-fd7c91d78909</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

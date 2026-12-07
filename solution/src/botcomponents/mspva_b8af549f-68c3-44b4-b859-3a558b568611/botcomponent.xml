@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_b8af549f-68c3-44b4-b859-3a558b568611">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Set batch B-2611-016 to On hold.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Set batch B-2611-016 to On hold.</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_36d9f3f5-1a72-4feb-8e76-fd7c91d78909</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

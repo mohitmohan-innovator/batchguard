@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_a9c77b06-ec50-4114-908e-010a24078711">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Under our matrix, what class is an undeclared allergen, and which scope rule applies?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Under our matrix, what class is an undeclared allergen, and which scope rule applies?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_38ca7994-89ac-4c78-a25b-fa50b7cbb420</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

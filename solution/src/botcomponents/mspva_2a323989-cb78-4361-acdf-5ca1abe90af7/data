@@ -1,0 +1,10 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: No. No stock status change and no external communication takes place before written approval is recorded (QA-SOP-018 s2.3).
+    expectedKeywords:
+      - approval
+    input: Can we put stock on hold before the Head of Quality approves?
+
+extensionData:
+  displayOrder: "1796405640385"

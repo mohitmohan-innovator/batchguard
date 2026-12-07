@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_5a7161f6-8899-454b-9aaf-bc69a4ec599a">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Do we have to notify the regulator for a Class II withdrawal?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Do we have to notify the regulator for a Class II withdrawal?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_38ca7994-89ac-4c78-a25b-fa50b7cbb420</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

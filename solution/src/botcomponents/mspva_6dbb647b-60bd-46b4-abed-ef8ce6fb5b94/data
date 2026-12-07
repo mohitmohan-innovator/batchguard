@@ -1,0 +1,11 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: The Head of Quality approves. The Managing Director is informed within 1 hour of classification (QA-SOP-018 s2.1).
+    expectedKeywords:
+      - Head of Quality
+      - Managing Director
+    input: Who approves a Class I recall, and who else must be told?
+
+extensionData:
+  displayOrder: "1796405640391"

@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_6e8ffb23-9780-4d4f-9796-51c1c42ceedc">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>New quality signal. Source: supplier alert. Batch B-9999-000. Salmonella detected.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>New quality signal. Source: supplier alert. Batch B-9999-000. Salmonella detected.</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_44eed628-4c8f-4c72-a429-b4d0126b501c</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

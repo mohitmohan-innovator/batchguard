@@ -1,0 +1,12 @@
+<botcomponent schemaname="mspva_affadf02-53f8-4ffc-8268-f74275bdcddf">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>BG-05 Governance gate</description>
+  <iscustomizable>0</iscustomizable>
+  <name>BG-05 Governance gate</name>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

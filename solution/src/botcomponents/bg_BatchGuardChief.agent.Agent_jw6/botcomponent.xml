@@ -1,0 +1,10 @@
+<botcomponent schemaname="bg_BatchGuardChief.agent.Agent_jw6">
+  <componenttype>9</componenttype>
+  <iscustomizable>0</iscustomizable>
+  <name>Trace and Exposure</name>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

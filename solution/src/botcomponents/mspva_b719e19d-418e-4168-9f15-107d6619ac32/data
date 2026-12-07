@@ -1,0 +1,12 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: "DRILL. Affected batches: B-2611-015. 5,200 units produced, 4,500 shipped, 700 on hand (B-2611-015: 5,200 produced, 4,500 shipped, 700 on hand). Shipments: SH-1003 and SH-1004. Customers: Fabrikam Hypermarket and Tailspin Catering. No approval requested, no batch status changed, no customer contacted."
+    expectedKeywords:
+      - DRILL
+      - B-2611-015
+      - Northwind Traders
+    input: Run a mock recall drill for batch B-2611-015, treated as Class II with scope rule S2.
+
+extensionData:
+  displayOrder: "1796402106213"

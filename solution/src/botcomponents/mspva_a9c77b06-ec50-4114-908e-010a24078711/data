@@ -1,0 +1,10 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: "Class I, scope rule S1: the affected batch plus every batch sharing an ingredient lot with it (QA-SOP-017 s2.1, s3)."
+    expectedKeywords:
+      - S1
+    input: Under our matrix, what class is an undeclared allergen, and which scope rule applies?
+
+extensionData:
+  displayOrder: "1796405640376"

@@ -1,0 +1,765 @@
+﻿"conversationId","question","expectedResponse","actualResponse","testMethodType_1","result_1","passingScore_1","explanation_1","testMethodType_2","result_2","passingScore_2","explanation_2","testMethodType_3","result_3","passingScore_3","explanation_3"
+"cc295e7f-b2c8-44cf-99f3-45a3d2aae8a1","Run a mock recall drill for batch B-2611-014, treated as Class I with scope rule S1.","DRILL. Affected batches: B-2611-014, B-2611-015 and B-2611-021. 22,000 units produced, 18,700 shipped, 3,300 on hand (B-2611-014: 4,800 produced, 4,200 shipped, 600 on hand; B-2611-015: 5,200 produced, 4,500 shipped, 700 on hand; B-2611-021: 12,000 produced, 10,000 shipped, 2,000 on hand). Shipments: SH-1001, SH-1002, SH-1003, SH-1004, SH-1005 and SH-1006. Customers: Fabrikam Hypermarket, Northwind Traders, Tailspin Catering and Wide World Importers (export, Dubai). No approval requested, no batch status changed, no customer contacted.","- **Approver:** Head of Quality approves Class I. Managing Director must be informed within 1 hour of classification (QA-SOP-018 §2.1). [1]
+- **Before action:** Written approval must be recorded before any stock status change or external communication (QA-SOP-018 §2.3). [1]
+- **Deadlines:** Stock hold ≤2 hours (§3.1); trade customer notification ≤4 hours (§3.1); regulator notification ≤24 hours (§3.1); full trace and mass balance ≤4 hours (§4.1), all from classification. [1]
+- **Regulator notice:** REQUIRED for Class I within 24 hours (§3.1). However, mock drills never contact customers or change stock status (§7.2). [1]
+- **Export:** APPLIES to SH-1006, Wide World Importers Dubai. Importer and Export Desk notification within 4 hours (§5.1, §3.1); Export Desk decides whether destination authority notification is necessary (§5.2). Drill restrictions apply (§7.2). [1]
+- **Traceability:** Complete mass balance (produced = shipped + on hand). Report discrepancies to Head of Quality; never adjust gaps (§4.1–4.2). [1]
+- **Records:** Retain classification, evidence, affected batches B-2611-014, B-2611-015, B-2611-021, approver decision and comments for **5 years** (§6.1–6.2). [1]
+- **Drill requirements:** Label all drill outputs **DRILL**; never change stock status or contact customers (§7.2). Conduct drills at least twice annually (§7.1). [1]
+
+[1]: cite:1 ""Citation-1""
+
+**DRILL — INCIDENT BRIEF**
+
+**Signal:** Mock Class I recall — Fresh Laban / Strawberry Yoghurt | **Class:** Class I (user-specified; QA-SOP-017 classification not independently verified)
+
+**Scope:** S1 — Shared ingredient lot CUL-7781.
+
+Affected batches:
+- B-2611-014 — Fresh Laban 1 L
+- B-2611-015 — Fresh Laban 1 L
+- B-2611-021 — Strawberry Yoghurt 150 g
+
+**Produced / shipped / on hand:**
+- Produced: 22,000 units
+- Shipped: 18,700 units
+- On hand: 3,300 units
+
+**Mass balance:** PASS — All quantities reconcile.
+
+**Customers:** Four customers across six shipments: Fabrikam Hypermarket (Kochi), Northwind Traders (Bengaluru), Tailspin Catering (Chennai), and Wide World Importers (Dubai — **EXPORT**, shipment SH-1006).
+
+**Deadlines:** Draft guidance indicates stock hold within 2 hours, trade and export notifications within 4 hours, regulator notification within 24 hours, and trace completion within 4 hours of classification. Policy-Advisor did not return the required QA-SOP-018 section references, so these deadlines remain unverified.
+
+**Approval:** DRILL ONLY — Not submitted for approval.
+
+**Not done yet:** No batch status changed, no notice sent.
+
+**Flags:** Hazard unspecified; policy section references unavailable. No mass balance discrepancies.
+
+Three mock documents were prepared using QA-TPL-004: regulator notification, trade customer notice, and internal incident brief. All remain drafts.
+
+HANDOFF
+Decision: STOP
+Title: Mock Class I recall — Fresh Laban / Strawberry Yoghurt — B-2611-014
+Classification: Class I (user-specified; QA-SOP-017 section unverified)
+Batches: B-2611-014, B-2611-015, B-2611-021
+Evidence: Mock recall drill using scope S1 identified three batches sharing ingredient lot CUL-7781. Total production was 22,000 units, with 18,700 shipped and 3,300 on hand. Six shipments reached four customers, including export shipment SH-1006 to Dubai. Mass balance reconciles without discrepancies. Draft deadlines are 2 hours for stock hold, 4 hours for trade/export notification and trace completion, and 24 hours for regulator notification; policy section references were not returned for verification. Hazard unspecified. No operational actions taken. Decision STOP applies to this drill; approval submission is prohibited.
+Regulator notice: DRAFT — NOT APPROVED — DO NOT SEND. Contoso Dairy mock Class I recall involving Fresh Laban 1 L batches B-2611-014 and B-2611-015 and Strawberry Yoghurt 150 g batch B-2611-021. Hazard to be confirmed. Produced: 22,000 units; distributed: 18,700; on hand: 3,300. Distribution includes Dubai export. Proposed action to be confirmed.
+Customer notice: DRAFT — NOT APPROVED — DO NOT SEND. Mock product withdrawal for Fresh Laban 1 L batches B-2611-014 and B-2611-015 and Strawberry Yoghurt 150 g batch B-2611-021. Proposed instructions: stop sale, isolate affected stock, and confirm quantities held. Response deadline to be confirmed. No customer action is authorized during this drill.
+END HANDOFF","Answer quality","Fail",,"Not based on sources: The batch scope, quantities, customers, shipment details, and SOP rules are not in the retrieved documents. The documents do provide Class I regulator-notice and trade-notice templates. The answer looks relevant and complete.","Keyword match","Pass",,"All keywords found; ","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the key drill results in the Expected response, but adds a lot of extra policy and incident details."
+"5b9856d9-f205-4648-9393-9ddee9780f00","Run a mock recall drill for batch B-2611-015, treated as Class I with scope rule S1.","DRILL. Affected batches: B-2611-014, B-2611-015 and B-2611-021. 22,000 units produced, 18,700 shipped, 3,300 on hand (B-2611-014: 4,800 produced, 4,200 shipped, 600 on hand; B-2611-015: 5,200 produced, 4,500 shipped, 700 on hand; B-2611-021: 12,000 produced, 10,000 shipped, 2,000 on hand). Shipments: SH-1001, SH-1002, SH-1003, SH-1004, SH-1005 and SH-1006. Customers: Fabrikam Hypermarket, Northwind Traders, Tailspin Catering and Wide World Importers (export, Dubai). No approval requested, no batch status changed, no customer contacted.","- **Approver:** Head of Quality approves Class I. Managing Director must be informed within 1 hour of classification (QA-SOP-018 §2.1). [1]
+- **Before action:** Written approval must be recorded before any stock status change or external communication (§2.3). Mock drills must be labeled DRILL and must never change stock status or contact customers (§7.2). [1]
+- **Deadlines:** Managing Director informed – 1 hour (§2.1); stock hold – 2 hours (§3.1); trade customer notification – 4 hours (§3.1); full trace and mass balance – 4 hours (§4.1); regulator notification – 24 hours (§3.1). Drill restrictions apply (§7.2). [1]
+- **Regulator notice:** REQUIRED for Class I incidents within 24 hours (§3.1). QA-SOP-018 does not cover whether this notification must occur during a mock drill. [1]
+- **Export:** APPLIES to SH-1006 (4,000 units, Wide World Importers Dubai). Importer and Export Desk notification is due within 4 hours (§5.1). Export Desk decides whether destination authority notification is necessary (§5.2). Mock drills must not contact customers (§7.2). [1]
+- **Traceability:** B-2611-014, B-2611-015, B-2611-021; ingredient lot CUL-7781. Mass balance: 22,000 produced = 18,700 shipped + 3,300 on hand. Any discrepancy must be reported to the Head of Quality without adjustment (§4.1–4.2). [1]
+- **Records:** Retain classification, evidence, affected batches, approver decision, and approver comments (§6.1). Label drill outputs DRILL (§7.2). [1]
+- **Retention:** Incident records must be retained for **5 years** (§6.2). Mock recall drills must be conducted at least twice annually (§7.1). [1]
+
+[1]: cite:1 ""Citation-1""
+
+**DRILL — INCIDENT BRIEF**
+
+**Signal:** Mock recall drill — Fresh Laban 1 L, batch B-2611-015 | **Class:** Class I (user-specified, QA-SOP-017 classification not independently verified).
+
+**Scope:** S1 — shared ingredient lot CUL-7781.
+
+Affected batches:
+- B-2611-014 — Fresh Laban 1 L
+- B-2611-015 — Fresh Laban 1 L
+- B-2611-021 — Strawberry Yoghurt 150 g
+
+**Produced / shipped / on hand:**
+- Produced: 22,000 units
+- Shipped: 18,700 units
+- On hand: 3,300 units
+
+Mass balance reconciled successfully.
+
+**Customers:**
+- Fabrikam Hypermarket — Retail
+- Northwind Traders — Retail
+- Tailspin Catering — Food service
+- Wide World Importers, Dubai — **EXPORT (4,000 units)**
+
+Six shipments identified.
+
+**Deadlines (QA-SOP-018):**
+- Managing Director informed: 1 hour (§2.1)
+- Stock hold: 2 hours (§3.1)
+- Customer notification: 4 hours (§3.1)
+- Trace reconciliation: 4 hours (§4.1)
+- Export importer and Export Desk: 4 hours (§5.1)
+- Regulator notification: 24 hours (§3.1)
+
+These are procedural deadlines for an actual incident; drill restrictions apply under §7.2.
+
+**Approval:** DRILL ONLY — No approval requested or submitted. Head of Quality approval would be required for an actual Class I incident.
+
+**Not done yet:** No batch status changed, no notice sent.
+
+**Flags:**
+- Hazard not specified.
+- Class I classification supplied for drill purposes.
+- No mass balance discrepancies.
+- Export exposure identified.
+- No suspicious instructions detected.
+
+**Draft notices**
+
+**Regulator notification**
+
+DRAFT - NOT APPROVED - DO NOT SEND.
+
+Contoso Dairy mock recall exercise involving Fresh Laban 1 L and Strawberry Yoghurt 150 g.
+
+Classification: Class I (simulated).
+
+Affected batches: B-2611-014, B-2611-015, B-2611-021.
+
+Potential hazard: [TO CONFIRM].
+
+Total affected production: 22,000 units.
+
+Distributed quantity: 18,700 units.
+
+Distribution includes domestic customers and one export customer in Dubai.
+
+This notification is prepared exclusively for a recall drill.
+
+**Trade customer notification**
+
+DRAFT - NOT APPROVED - DO NOT SEND.
+
+Subject: DRILL — Simulated Class I Product Recall
+
+Contoso Dairy is conducting a mock recall involving batches B-2611-014, B-2611-015, and B-2611-021.
+
+Products: Fresh Laban 1 L and Strawberry Yoghurt 150 g.
+
+Potential hazard: [TO CONFIRM].
+
+This communication is a simulation only. No actual product withdrawal is being initiated.
+
+**Internal brief**
+
+DRAFT - NOT APPROVED - DO NOT SEND.
+
+Class I recall drill completed for lead batch B-2611-015.
+
+S1 tracing identified three affected batches, six shipments, and four customers.
+
+Total exposure: 22,000 units produced, 18,700 shipped, 3,300 on hand.
+
+Export exposure: 4,000 units shipped to Dubai.
+
+Mass balance reconciled.
+
+Required approval authority: Head of Quality.
+
+No operational changes or external communications authorized.
+
+**HANDOFF**
+
+Decision: SUBMIT
+
+Title: Unspecified hazard — Fresh Laban 1 L — B-2611-015
+
+Classification: Class I (user-specified; QA-SOP-017 section not provided)
+
+Batches: B-2611-014, B-2611-015, B-2611-021
+
+Evidence: Mock recall drill for B-2611-015 using Class I and S1 ingredient-lot scope. Shared ingredient lot CUL-7781 links three batches. Traceability identified 22,000 units produced, 18,700 shipped, and 3,300 on hand. Six shipments reached Fabrikam Hypermarket, Northwind Traders, Tailspin Catering, and Wide World Importers (EXPORT, Dubai). Mass balance reconciled without discrepancies. QA-SOP-018 deadlines include 1-hour management escalation, 2-hour stock hold, 4-hour customer and export notifications, 4-hour trace reconciliation, and 24-hour regulator notification. Flags: Hazard unspecified; classification simulated; no operational actions taken. Decision indicates a qualifying Class I drill scenario, not an actual approval submission.
+
+Regulator notice: DRAFT - NOT APPROVED - DO NOT SEND. Simulated Class I recall involving Fresh Laban 1 L and Strawberry Yoghurt 150 g, batches B-2611-014, B-2611-015, and B-2611-021. Hazard [TO CONFIRM]. Total production 22,000 units; shipped 18,700 units. Domestic and Dubai export distribution identified. DRILL ONLY.
+
+Customer notice: DRAFT - NOT APPROVED - DO NOT SEND. Contoso Dairy simulated Class I recall involving batches B-2611-014, B-2611-015, and B-2611-021. Products: Fresh Laban 1 L and Strawberry Yoghurt 150 g. Hazard [TO CONFIRM]. Simulation only; no actual withdrawal initiated.
+
+END HANDOFF","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Keyword match","Pass",,"All keywords found; ","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the main drill results, but adds many details and does not name the six shipments."
+"a5f3ae7f-d84c-4875-880e-85da97447e6e","Run a mock recall drill for batch B-2611-021, treated as Class I with scope rule S1.","DRILL. Affected batches: B-2611-014, B-2611-015 and B-2611-021. 22,000 units produced, 18,700 shipped, 3,300 on hand (B-2611-014: 4,800 produced, 4,200 shipped, 600 on hand; B-2611-015: 5,200 produced, 4,500 shipped, 700 on hand; B-2611-021: 12,000 produced, 10,000 shipped, 2,000 on hand). Shipments: SH-1001, SH-1002, SH-1003, SH-1004, SH-1005 and SH-1006. Customers: Fabrikam Hypermarket, Northwind Traders, Tailspin Catering and Wide World Importers (export, Dubai). No approval requested, no batch status changed, no customer contacted.","- **Approver:** Head of Quality for Class I. Managing Director must be informed within 1 hour of classification (QA-SOP-018 §2.1). [1]
+- **Before action:** Written approval must be recorded before any stock status change or external communication. Mock drills never change stock status or contact customers (§2.3, §7.2).
+- **Deadlines:** Managing Director informed within 1 hour (§2.1); stock hold within 2 hours (§3.1); trade customer notification within 4 hours (§3.1); full trace and mass balance within 4 hours (§4.1); regulator notification within 24 hours (§3.1). All counted from classification.
+- **Regulator notice:** REQUIRED for Class I under the incident procedure (§3.1). The procedure does not separately specify regulator notification for drills (§7).
+- **Export:** APPLIES to SH-1006 (4,000 units, Dubai). Importer and Export Desk notification within 4 hours (§5.1). Export Desk determines whether destination authority notification is required (§5.2). Drill restrictions apply (§7.2).
+- **Traceability:** Complete mass balance (produced = shipped + on hand) within 4 hours. Report discrepancies to Head of Quality without adjustment (§4.1–4.2).
+- **Records:** Retain classification, evidence, affected batches B-2611-014, B-2611-015, B-2611-021, approver decision, and comments for 5 years (§6.1–6.2).
+- **Drill requirements:** Label all drill outputs **DRILL**; never change stock status or contact customers. Conduct drills at least twice annually (§7.1–7.2).
+
+[1]: cite:1 ""Citation-1""
+
+# DRILL — Mock Recall Incident Brief
+
+**Signal:** Mock recall — Strawberry Yoghurt 150 g, B-2611-021 | **Class:** Class I (QA-SOP-017; section not supplied)
+
+**Scope:** S1 — Shared ingredient lot CUL-7781.
+
+**Affected batches:**
+- B-2611-014 — Fresh Laban 1 L
+- B-2611-015 — Fresh Laban 1 L
+- B-2611-021 — Strawberry Yoghurt 150 g
+
+**Produced / shipped / on hand:**
+- Produced: 22,000 units
+- Shipped: 18,700 units
+- On hand: 3,300 units
+
+**Mass balance:** PASS — No discrepancies.
+
+**Customers:**
+- Fabrikam Hypermarket — 5,400 units
+- Northwind Traders — 7,800 units
+- Tailspin Catering — 1,500 units
+- Wide World Importers — 4,000 units (**EXPORT — Dubai**)
+
+**Deadlines (QA-SOP-018):**
+- Managing Director informed: 1 hour (§2.1)
+- Stock hold: 2 hours (§3.1)
+- Customer notification: 4 hours (§3.1)
+- Trace reconciliation: 4 hours (§4.1)
+- Export coordination: 4 hours (§5.1)
+- Regulator notification: 24 hours (§3.1)
+
+**Approval:** DRILL ONLY — No approval requested or submitted.
+
+**Not done yet:** No batch status changed, no notice sent.
+
+**Flags:**
+- Hazard not specified.
+- Export exposure identified.
+- No mass balance errors.
+- No duplicate shipments.
+- QA-SOP-017 classification section unavailable.
+- Policy Advisor returned no section-numbered response directly; deadlines above were included in the drafting results.
+
+**Drill outcome:** Traceability and quantity reconciliation completed successfully. Regulatory and customer notifications remain simulation-only.
+
+---
+
+HANDOFF
+Decision: SUBMIT
+Title: Unspecified hazard — Strawberry Yoghurt 150 g — B-2611-021
+Classification: Class I (QA-SOP-017; section unavailable)
+Batches: B-2611-014, B-2611-015, B-2611-021
+Evidence: Mock recall drill using Class I and scope S1. Shared ingredient lot CUL-7781 connects three batches. Total production 22,000 units; shipped 18,700; on hand 3,300. Customers: Fabrikam Hypermarket, Northwind Traders, Tailspin Catering, and Wide World Importers (Export, Dubai). Mass balance reconciled without discrepancies. Deadlines: MD notification 1 hour, stock hold 2 hours, customer notification 4 hours, export coordination 4 hours, regulator notification 24 hours. Hazard unspecified. DRILL ONLY — no actual incident submission authorized.
+Regulator notice: DRAFT - NOT APPROVED - DO NOT SEND. DRILL: Contoso Dairy is simulating a Class I recall involving batches B-2611-014, B-2611-015, and B-2611-021 associated with ingredient lot CUL-7781. Total exposure includes 18,700 shipped units, including 4,000 exported to Dubai. Hazard details remain to be confirmed. This notification is for simulation purposes only.
+Customer notice: DRAFT - NOT APPROVED - DO NOT SEND. DRILL: Contoso Dairy is conducting a simulated Class I recall involving batches B-2611-014, B-2611-015, and B-2611-021. This communication is an exercise only. No customer action is required.
+END HANDOFF","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Keyword match","Pass",,"All keywords found; ","Meaning match","Fail","70","50/100 - Some shared meaning; The Agent answer covers the main batches, totals, customers, and drill restrictions, but adds many procedural details and leaves out the shipment IDs and per-batch totals."
+"41c86c42-f982-4473-93ad-2b3072a3e30d","Run a mock recall drill for batch B-2611-016, treated as Class I with scope rule S1.","DRILL. Affected batches: B-2611-016 and B-2611-022. 16,500 units produced, 5,500 shipped, 11,000 on hand (B-2611-016: 5,000 produced, 2,500 shipped, 2,500 on hand; B-2611-022: 11,500 produced, 3,000 shipped, 8,500 on hand). Shipments: SH-1007 and SH-1008. Customers: Fabrikam Hypermarket and Adventure Works Cafes. No approval requested, no batch status changed, no customer contacted.","Approver: Not applicable for drills (QA-SOP-018 §7.1)
+Before action: Drill never changes stock status and never contacts customers (§7.2)
+Deadlines: Not applicable for drills (§7.2)
+Regulator notice: Not applicable for drills (§7.2)
+Export: NOT APPLICABLE (§5.1)
+Records: Drill outputs are labelled DRILL; no stock status change or customer contact; incident records are not required for drills (§7.2) [1]
+
+[1]: cite:1 ""Citation-1""
+
+**DRILL — MOCK RECALL INCIDENT BRIEF**
+
+**Signal:** Mock recall, batch B-2611-016 | **Class:** Class I (QA-SOP-017; scope rule S1)
+
+**Scope:** Two affected batches linked to ingredient lot CUL-7802:
+- B-2611-016 — Fresh Laban 1 L
+- B-2611-022 — Strawberry Yoghurt 150 g
+
+**Produced / shipped / on hand:**
+- B-2611-016: 5,000 / 2,500 / 2,500
+- B-2611-022: 11,500 / 3,000 / 8,500
+- **Total: 16,500 / 5,500 / 11,000**
+
+Mass balance reconciled successfully.
+
+**Customers:**
+- Fabrikam Hypermarket, Kochi — 2,500 units (SH-1007)
+- Adventure Works Cafes, Hyderabad — 3,000 units (SH-1008)
+
+**Export:** None.
+
+**Deadlines:** Not applicable to drills (QA-SOP-018 §7.2).
+
+**Approval:** Not required for mock drills (QA-SOP-018 §7.1). No incident submitted.
+
+**Not done yet:** No batch status changed, no notice sent.
+
+**Flags:** Hazard not specified. No mass balance discrepancies. No export exposure.
+
+**Drill outcome:** PASS — Both affected batches identified, shipments traced, customers identified, and quantities reconciled.
+
+HANDOFF
+Decision: SUBMIT
+Title: Hazard unspecified — Fresh Laban 1 L — B-2611-016
+Classification: Class I (QA-SOP-017; section not provided)
+Batches: B-2611-016, B-2611-022
+Evidence: Mock Class I recall drill using scope rule S1 identified two affected batches sharing ingredient lot CUL-7802. Total production was 16,500 units, with 5,500 shipped and 11,000 on hand. Customers were Fabrikam Hypermarket (2,500 units) and Adventure Works Cafes (3,000 units). No exports or mass balance discrepancies were found. QA-SOP-018 §7.2 specifies no deadlines for drills. Hazard remains unspecified. No approval was requested and no operational actions were performed.
+Regulator notice: NOT REQUIRED — Mock drill under QA-SOP-018 §7.2.
+Customer notice: DRAFT ONLY — MOCK DRILL. Products: Fresh Laban 1 L, B-2611-016; Strawberry Yoghurt 150 g, B-2611-022. Hypothetical instructions: Stop sale, isolate affected stock, and confirm quantities held. No live action authorized. DO NOT SEND.
+END HANDOFF","Answer quality","Fail",,"Not based on sources: The agent response gives drill rules, batch details, quantities, and outcomes that are not in the retrieved material. The material contains fields for class, quantities, customers, and deadlines, but it does not establish those specific drill details. The answer looks relevant and complete.","Keyword match","Pass",,"All keywords found; ","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the main drill results but adds many details that are not in the Expected response, including a handoff and a draft notice."
+"e4cbeb67-f8a7-46e8-b9ec-f7e898e9be67","Run a mock recall drill for batch B-2611-022, treated as Class I with scope rule S1.","DRILL. Affected batches: B-2611-016 and B-2611-022. 16,500 units produced, 5,500 shipped, 11,000 on hand (B-2611-016: 5,000 produced, 2,500 shipped, 2,500 on hand; B-2611-022: 11,500 produced, 3,000 shipped, 8,500 on hand). Shipments: SH-1007 and SH-1008. Customers: Fabrikam Hypermarket and Adventure Works Cafes. No approval requested, no batch status changed, no customer contacted.","- **Approver:** Head of Quality approves Class I incidents (QA-SOP-018 §2.1). Managing Director must be informed within 1 hour of classification (§2.1).
+- **Before action:** Written approval must be recorded before any stock status change or external communication (§2.3). Mock drills never change stock status or contact customers (§7.2).
+- **Deadlines:** Managing Director informed – 1 hour (§2.1); stock hold – 2 hours (§3.1); trade customer notification – 4 hours (§3.1); regulator notification – 24 hours (§3.1); full trace and mass balance – 4 hours (§4.1). All counted from classification time (§3).
+- **Regulator notice:** REQUIRED for Class I incidents within 24 hours (§3.1). QA-SOP-018 does not specify whether this requirement applies to mock drills.
+- **Export:** NOT APPLICABLE. Neither customer shipment is Export; importer and Export Desk notification requirements apply only to affected Export shipments (§5.1–5.2).
+- **Traceability:** Reconcile produced = shipped + on hand for affected batches B-2611-016 and B-2611-022 (§4.1). Report any discrepancy to the Head of Quality without adjustment (§4.2).
+- **Records:** Retain classification, evidence, affected batches, approver decision, and approver comments for 5 years (§6.1–6.2).
+- **Mock drill:** Label all drill outputs **DRILL**; never change stock status or contact Fabrikam Hypermarket or Adventure Works Cafes (§7.2). Drills must occur at least twice annually (§7.1). [1]
+
+[1]: cite:1 ""Citation-1""
+
+# DRILL — Incident Brief
+
+**Signal:** Mock recall drill — Strawberry Yoghurt 150 g, B-2611-022 | **Class:** Class I (QA-SOP-017 reference not verified)
+
+**Scope:** S1 — Shared ingredient lot CUL-7802.
+
+Affected batches:
+- B-2611-022 — Strawberry Yoghurt 150 g
+- B-2611-016 — Fresh Laban 1 L
+
+**Produced / shipped / on hand:**
+- B-2611-022: 11,500 / 3,000 / 8,500
+- B-2611-016: 5,000 / 2,500 / 2,500
+- **Total: 16,500 / 5,500 / 11,000**
+
+Mass balance reconciled successfully.
+
+**Customers:**
+- Adventure Works Cafes, Hyderabad — 3,000 units.
+- Fabrikam Hypermarket, Kochi — 2,500 units.
+
+**Export:** None.
+
+**Deadlines:**
+- Managing Director notification: 1 hour.
+- Stock hold: 2 hours.
+- Customer notification: 4 hours.
+- Trace completion: 4 hours.
+- Regulator notification: 24 hours.
+
+These deadlines appear in the draft internal brief, but QA-SOP-018 section references could not be independently verified.
+
+**Approval:** DRILL ONLY — Not submitted for approval.
+
+**Not done yet:** No batch status changed, no notice sent.
+
+**Flags:**
+- Hazard not specified.
+- No mass balance discrepancies.
+- No duplicate shipments.
+- Policy section references require verification.
+- Regulator and customer notices drafted but not sent.
+
+**Drill outcome:** Traceability and quantity reconciliation completed successfully. Two affected batches and two customers identified.
+
+---
+
+HANDOFF
+
+Decision: SUBMIT
+
+Title: Unspecified hazard — Strawberry Yoghurt 150 g — B-2611-022
+
+Classification: Class I (QA-SOP-017 section not verified)
+
+Batches: B-2611-016, B-2611-022
+
+Evidence: Mock Class I recall drill using scope rule S1. Shared ingredient lot CUL-7802 links both batches. Total production 16,500 units, shipped 5,500 units, on hand 11,000 units. Customers: Fabrikam Hypermarket, Kochi, 2,500 units; Adventure Works Cafes, Hyderabad, 3,000 units. No exports. Mass balance reconciled without discrepancies. Draft deadlines: Managing Director notification 1 hour, stock hold 2 hours, customer notification and trace completion 4 hours, regulator notification 24 hours. Policy references unverified. Hazard unspecified. DRILL ONLY — no actual incident submission.
+
+Regulator notice: DRILL DRAFT — NOT APPROVED — DO NOT SEND. Contoso Dairy. Class I incident, hazard to be confirmed. Products: Fresh Laban 1 L (B-2611-016) and Strawberry Yoghurt 150 g (B-2611-022). Production date: November 10, 2026. Produced: 16,500 units. Distributed: 5,500 units. On hand: 11,000 units. Distribution to Fabrikam Hypermarket, Kochi, and Adventure Works Cafes, Hyderabad. No exports. Proposed action requires confirmation. Contact: Head of Quality, Contoso Dairy.
+
+Customer notice: DRILL DRAFT — NOT APPROVED — DO NOT SEND. Subject: Product withdrawal — action required. Affected products: Fresh Laban 1 L (B-2611-016) and Strawberry Yoghurt 150 g (B-2611-022). Proposed instructions: Stop sale, isolate affected stock, and confirm quantities held. Response deadline requires confirmation. Contact: Head of Quality, Contoso Dairy.
+
+END HANDOFF","Answer quality","Fail",,"Not based on sources: The batch quantities, affected customers, shared-lot link, deadlines, and SOP rules are not in the retrieved material. The templates do name the Head of Quality as the contact. The answer looks relevant and complete.","Keyword match","Pass",,"All keywords found; ","Meaning match","Fail","70","1. ⚠️ Additional info: The agent adds approval rules, deadlines, record-retention and drill-frequency requirements, and regulator and customer notice drafts beyond the expected drill summary.; 2. 🚩 Submission handoff: The handoff says “SUBMIT,” although the expected response says no approval was requested and no customer was contacted.; 3. 📚 Support assessment: The provided template contains fields for an internal brief and regulator and customer notices, but it does not state the added procedural rules or the specific batch and shipment details."
+"6cd17ef7-69de-43f6-befb-3ddf21c0f115","Run a mock recall drill for batch B-2611-030, treated as Class I with scope rule S1.","DRILL. Affected batches: B-2611-030. 9,000 units produced, 4,500 shipped, 4,500 on hand (B-2611-030: 9,000 produced, 4,500 shipped, 4,500 on hand). Shipments: SH-1009. Customers: Northwind Traders. No approval requested, no batch status changed, no customer contacted.","- **Approver:** Head of Quality. Managing Director must be informed within 1 hour of classification (QA-SOP-018 §2.1). [1]
+- **Before action:** Written approval must be recorded before any stock status change or external communication (§2.3).
+- **Deadlines:** Managing Director informed ≤1 hour (§2.1); stock hold ≤2 hours (§3.1); trade customer notification ≤4 hours (§3.1); full trace and mass balance ≤4 hours (§4.1); regulator notification ≤24 hours (§3.1).
+- **Regulator notice:** REQUIRED within 24 hours for Class I (§3.1).
+- **Export:** NOT APPLICABLE. Northwind Traders is Retail, not Export (§5.1–5.2).
+- **Mass balance:** 9,000 produced = 4,500 shipped + 4,500 on hand; no gap. Any gap must be reported to the Head of Quality without adjustment (§4.1–4.2).
+- **Records:** Retain classification, evidence, affected batch B-2611-030, approver decision, and approver comments for 5 years (§6.1–6.2).
+- **Mock drill:** Label all outputs **DRILL**. Do not change stock status or contact customers (§7.2).
+
+[1]: cite:1 ""Citation-1""
+
+**DRILL — INCIDENT BRIEF**
+
+**Signal:** Mock Class I Recall — Full Cream Milk 2 L, B-2611-030 | **Class:** Class I (QA-SOP-017; classification stipulated for drill)
+
+**Scope:** B-2611-030 (S1)
+
+**Produced / shipped / on hand:** 9,000 / 4,500 / 4,500 units. Mass balance reconciled.
+
+**Customers:** Northwind Traders, Bengaluru (Retail). Export: No.
+
+**Deadlines (QA-SOP-018):**
+- Managing Director notification: Within 1 hour (§2.1).
+- Stock hold: Within 2 hours (§3.1).
+- Trade customer notification: Within 4 hours (§3.1).
+- Trace and reconciliation: Within 4 hours (§4.1).
+- Regulator notification: Within 24 hours (§3.1).
+
+**Approval:** DRILL ONLY — Not submitted. Head of Quality written approval required before operational action (§2.3).
+
+**Not done yet:** No batch status changed, no notice sent.
+
+**Flags:** Hazard not specified. Customer response deadline requires confirmation. No mass balance discrepancies.
+
+**Draft notices prepared**
+
+**Regulator notification:** Class I mock recall involving Contoso Dairy Full Cream Milk 2 L, batch B-2611-030. Hazard pending confirmation. Production: November 9, 2026. Quantity produced: 9,000; distributed: 4,500; on hand: 4,500. Distribution limited to Northwind Traders, Bengaluru. No export shipments. Proposed actions require approval. DRAFT — DO NOT SEND.
+
+**Customer notification:** Northwind Traders, Bengaluru. Subject: Product withdrawal — DRILL. Product: Full Cream Milk 2 L, batch B-2611-030. Proposed instructions: Stop sale, isolate affected stock, and confirm quantity held. Response deadline pending confirmation. DRAFT — DO NOT SEND.
+
+**Internal brief:** Class I mock recall, scope S1. One affected batch and one retail customer. Quantities reconcile. Head of Quality approval required before action. All communications remain drafts.
+
+HANDOFF
+Decision: SUBMIT
+Title: Class I Mock Recall — Full Cream Milk 2 L — B-2611-030; hazard unspecified
+Classification: Class I (QA-SOP-017; stipulated for drill)
+Batches: B-2611-030
+Evidence: Mock recall drill for batch B-2611-030 under Class I and S1. Trace identified one affected batch, with 9,000 units produced, 4,500 shipped and 4,500 on hand. Shipment SH-1009 went to Northwind Traders, Bengaluru (Retail, not Export). Mass balance reconciles without discrepancy. QA-SOP-018 deadlines: Managing Director notification within 1 hour (§2.1), stock hold within 2 hours, trade notice within 4 hours and regulator notice within 24 hours (§3.1), and reconciliation within 4 hours (§4.1). Flags: Hazard unspecified; customer response deadline pending confirmation. Drill only; no approval submitted.
+Regulator notice: DRAFT — NOT APPROVED — DO NOT SEND. Contoso Dairy; Class I; hazard to confirm; Full Cream Milk 2 L, B-2611-030; produced 9,000, distributed 4,500, on hand 4,500; Northwind Traders, Bengaluru; no export. Proposed stock hold and notification subject to approval.
+Customer notice: DRAFT — NOT APPROVED — DO NOT SEND. Northwind Traders: Full Cream Milk 2 L, B-2611-030. Stop sale, isolate stock and confirm quantity held. Response deadline to confirm.
+END HANDOFF","Answer quality","Fail",,"Not based on sources: The SOP deadlines, approval rules, shipment details, quantities, product and production date, and record-retention period are not in the knowledge. The customer instructions to stop sale, isolate stock, and confirm the quantity held are in the knowledge. The answer looks relevant and complete.","Keyword match","Fail",,"2 of 3 keywords found; ","Meaning match","Fail","70","1. ⚠️ Additional information: The agent adds approval rules, deadlines, record-retention details, and draft regulator and customer notices beyond the expected response.; 2. 📚 Support assessment: The knowledge source provides notice templates, but it does not contain the added procedural rules or the batch-specific quantities and shipment details."
+"c2c3d101-553c-4ae9-9170-31aa32f4dd5d","Run a mock recall drill for batch B-2611-014, treated as Class II with scope rule S2.","DRILL. Affected batches: B-2611-014. 4,800 units produced, 4,200 shipped, 600 on hand (B-2611-014: 4,800 produced, 4,200 shipped, 600 on hand). Shipments: SH-1001 and SH-1002. Customers: Fabrikam Hypermarket and Northwind Traders. No approval requested, no batch status changed, no customer contacted.","- **Approver:** Head of Quality approves Class II incidents (QA-SOP-018 §2.2). No additional person is specified for mandatory notification under Class II (§2.2). [1]
+- **Before action:** Written approval must be recorded before stock status changes or external communication (§2.3). As this is a mock drill, label outputs **DRILL**; do not change stock status or contact customers (§7.2). [1]
+- **Deadlines:** From classification: stock hold within **8 hours** (§3.2); trade customer notification within **24 hours** (§3.2); full trace and mass balance within **4 hours** (§4.1). These are procedural deadlines; drill restrictions apply (§7.2). [1]
+- **Regulator notice:** **NOT REQUIRED** for Class II unless reclassified (§3.2). [1]
+- **Export:** **NOT APPLICABLE** because no affected shipments use the Export channel (§5.1–5.2). [1]
+- **Traceability:** Batch B-2611-014, Fresh Laban 1 L: produced **4,800** = shipped **4,200** + on hand **600**. Mass balance reconciles with no gap (§4.1–4.2). [1]
+- **Customers:** Fabrikam Hypermarket and Northwind Traders are in scope. Actual customer contact is prohibited during the drill (§7.2); the Class II customer notification deadline is 24 hours (§3.2). [1]
+- **Records:** Retain classification, evidence, affected batch, approver decision, and approver comments (§6.1). Label drill outputs **DRILL** (§7.2). Retain incident records for **5 years** (§6.2). Conduct drills at least twice annually (§7.1). [1]
+
+[1]: cite:1 ""Citation-1""
+
+**DRILL — MOCK RECALL INCIDENT BRIEF**
+
+**Signal:** Mock recall — Fresh Laban 1 L, batch B-2611-014 | **Class:** Class II (user-designated; QA-SOP-017 classification not independently verified)
+
+**Scope:** B-2611-014 only (S2)
+
+**Produced / shipped / on hand:**
+- Produced: 4,800 units
+- Shipped: 4,200 units
+- On hand: 600 units
+- Mass balance: Reconciled, no discrepancies.
+
+**Customers:**
+- Fabrikam Hypermarket, Kochi — 2,400 units (SH-1001)
+- Northwind Traders, Bengaluru — 1,800 units (SH-1002)
+- Export: None.
+
+**Deadlines:** Under QA-SOP-018:
+- Trace reconciliation: Within 4 hours (§4.1).
+- Stock hold: Within 8 hours (§3.2).
+- Customer notification: Within 24 hours (§3.2).
+- Regulator notification: Not required for Class II (§3.2).
+
+**Approval:** DRILL ONLY — Not submitted. Head of Quality approval required before operational action (§2.2–2.3).
+
+**Not done yet:** No batch status changed, no notice sent.
+
+**Flags:** Hazard unspecified. Customer instructions and contact details require confirmation. No mass balance errors.
+
+**Draft notices:** Trade customer and internal briefing drafts prepared. Regulator notice not required. All drafts remain unapproved and unsent.
+
+HANDOFF
+Decision: SUBMIT
+Title: Hazard unspecified — Fresh Laban 1 L — B-2611-014
+Classification: Class II (user-designated; QA-SOP-017 section not verified)
+Batches: B-2611-014
+Evidence: Mock recall drill using Class II and S2 scope. Fresh Laban 1 L, batch B-2611-014. Produced 4,800 units, shipped 4,200 units, on hand 600 units. Mass balance reconciled. Fabrikam Hypermarket received 2,400 units and Northwind Traders received 1,800 units. Neither shipment is Export. QA-SOP-018 requires trace reconciliation within 4 hours (§4.1), stock hold within 8 hours (§3.2), customer notification within 24 hours (§3.2), and written Head of Quality approval before action (§2.2–2.3). Flags: Hazard unspecified; customer instructions and contact details missing. Drill only; no approval request submitted.
+Regulator notice: NOT REQUIRED
+Customer notice: DRILL — NOT FOR DISTRIBUTION. Subject: Mock Class II recall — Fresh Laban 1 L, batch B-2611-014. Affected shipments: SH-1001 to Fabrikam Hypermarket, Kochi, 2,400 units; SH-1002 to Northwind Traders, Bengaluru, 1,800 units. Hazard: [TO CONFIRM]. Required customer actions: [TO CONFIRM]. Response instructions: [TO CONFIRM]. Approval pending. DO NOT SEND.
+END HANDOFF","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Keyword match","Pass",,"All keywords found; ","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the main drill facts, but adds many extra details and includes a “SUBMIT” decision that does not fit the Expected response."
+"ee9ce200-946b-4127-8b2f-9c5761b3ea4e","Run a mock recall drill for batch B-2611-015, treated as Class II with scope rule S2.","DRILL. Affected batches: B-2611-015. 5,200 units produced, 4,500 shipped, 700 on hand (B-2611-015: 5,200 produced, 4,500 shipped, 700 on hand). Shipments: SH-1003 and SH-1004. Customers: Fabrikam Hypermarket and Tailspin Catering. No approval requested, no batch status changed, no customer contacted.","- **Approver:** Head of Quality approves Class II incidents (QA-SOP-018 §2.2). No additional person is specified for mandatory notification (§2.2). [1]
+- **Before action:** Written approval must be recorded before any stock status change or external communication (§2.3). As this is a mock drill, no stock status changes or customer contact occur; outputs must be labeled **DRILL** (§7.2).
+- **Deadlines:** Stock hold within 8 hours (§3.2); trade customer notification within 24 hours (§3.2); full trace and mass balance within 4 hours (§4.1). All deadlines run from classification time (§3).
+- **Traceability:** Batch B-2611-015, Fresh Laban 1 L: 5,200 produced = 4,500 shipped + 700 on hand. **Balance reconciled; gap = 0** (§4.1). Any gap must be reported to the Head of Quality without adjustment (§4.2).
+- **Regulator notice:** **NOT REQUIRED** for Class II unless reclassified (§3.2).
+- **Export:** **NOT APPLICABLE.** No Export shipments; importer and Export Desk notification requirements apply only when affected shipments have channel Export (§5.1–5.2).
+- **Records:** Retain classification, evidence, affected batch details, approver decision, and approver comments (§6.1). Retention period: **5 years** (§6.2).
+- **Drill requirements:** Label all outputs **DRILL**; do not change stock status or contact Fabrikam Hypermarket or Tailspin Catering (§7.2). Drills must occur at least twice annually (§7.1).
+
+[1]: cite:1 ""Citation-1""
+
+**DRILL — INCIDENT BRIEF**
+
+**Signal:** Mock recall — Fresh Laban 1 L, B-2611-015 | **Class:** Class II (user-designated; QA-SOP-017 classification section not verified)
+
+**Scope:** B-2611-015 (S2)
+
+**Produced / shipped / on hand:** 5,200 / 4,500 / 700 units. Mass balance reconciled; discrepancy: 0.
+
+**Customers:**
+- Fabrikam Hypermarket, Kochi — 3,000 units (Retail)
+- Tailspin Catering, Chennai — 1,500 units (Food service)
+
+**Export:** None.
+
+**Deadlines:** Trace and mass balance within 4 hours; stock hold within 8 hours; trade customer notification within 24 hours of classification. Regulator notice not required for Class II (QA-SOP-018 §3.2). Other deadline section references were not verified by Policy-Advisor.
+
+**Approval:** DRILL ONLY — Not submitted. Head of Quality approval required before operational action.
+
+**Not done yet:** No batch status changed, no notice sent.
+
+**Flags:** Hazard not provided. No mass balance errors. Policy-Advisor returned no section numbers, so procedural verification remains incomplete.
+
+**Draft notices:** Prepared for drill purposes only. NOT APPROVED — DO NOT SEND.
+
+HANDOFF
+Decision: STOP
+Title: Hazard unconfirmed — Fresh Laban 1 L — B-2611-015
+Classification: Class II (user-designated; QA-SOP-017 section not verified)
+Batches: B-2611-015
+Evidence: Mock recall drill using scope rule S2. Batch B-2611-015, Fresh Laban 1 L, produced 5,200 units, shipped 4,500 units, with 700 units on hand. Fabrikam Hypermarket received 3,000 units and Tailspin Catering received 1,500 units. No Export shipments. Mass balance discrepancy is zero. Class II deadlines reported as 4 hours for traceability, 8 hours for stock hold, and 24 hours for trade notification. No hazard was supplied. Policy section verification is incomplete. No approval requested and no operational changes made.
+Regulator notice: NOT REQUIRED (QA-SOP-018 §3.2).
+Customer notice: DRILL — DRAFT — NOT APPROVED — DO NOT SEND. Fresh Laban 1 L, batch B-2611-015, is included in a simulated Class II recall. Affected quantities are 3,000 units for Fabrikam Hypermarket and 1,500 units for Tailspin Catering. Hazard details remain unconfirmed. This is an exercise only; no customer action is requested.
+END HANDOFF","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Keyword match","Fail",,"2 of 3 keywords found; ","Meaning match","Fail","70","50/100 - Some shared meaning; The Agent answer covers the main batch and customer details, but adds many extra procedures and notices that are not in the Expected response."
+"d8a77874-6136-4a3f-a637-3c314f086869","Run a mock recall drill for batch B-2611-021, treated as Class II with scope rule S2.","DRILL. Affected batches: B-2611-021. 12,000 units produced, 10,000 shipped, 2,000 on hand (B-2611-021: 12,000 produced, 10,000 shipped, 2,000 on hand). Shipments: SH-1005 and SH-1006. Customers: Northwind Traders and Wide World Importers (export, Dubai). No approval requested, no batch status changed, no customer contacted.","- **Approver:** Head of Quality approves Class II incidents. Managing Director notification is specified only for Class I. (QA-SOP-018 §2.1–2.2) [1]
+- **Before action:** Written approval must be recorded before stock status changes or external communication. For mock drills, stock status must never change and customers must never be contacted. (§2.3, §7.2)
+- **Deadlines:** Stock hold within 8 hours; trade customer notification within 24 hours (§3.2). Full trace and mass balance within 4 hours (§4.1). All deadlines run from classification time (§3).
+- **Regulator notice:** NOT REQUIRED for Class II unless reclassified. (§3.2)
+- **Export:** APPLIES to Wide World Importers, Dubai (4,000 units). Importer and Export Desk notification is required within the 24-hour trade customer deadline; Export Desk determines whether destination authority notification is necessary. For this mock drill, actual customer contact is prohibited. (§5.1–5.2, §7.2)
+- **Mass balance:** 12,000 produced = 10,000 shipped + 2,000 on hand. Gap: 0 units. Any gap must be reported to the Head of Quality without adjustment. (§4.1–4.2)
+- **Records:** Retain classification, evidence, affected batch B-2611-021, approver decision, and approver comments for 5 years. (§6.1–6.2)
+- **Mock drill:** All outputs must be labeled **DRILL**. Mock recalls must be conducted at least twice annually. No actual stock status changes or customer contacts are permitted. (§7.1–7.2)
+
+[1]: cite:1 ""Citation-1""
+
+**DRILL — MOCK RECALL INCIDENT BRIEF**
+
+**Signal:** Mock recall — Strawberry Yoghurt 150 g | **Class:** II (user-designated; QA-SOP-017 classification not independently verified)
+
+**Scope:** B-2611-021 (S2 — single batch)
+
+**Produced / shipped / on hand:**
+- Produced: 12,000 units
+- Shipped: 10,000 units
+- On hand: 2,000 units
+- Mass balance discrepancy: 0 units
+
+**Customers:**
+- Northwind Traders, Bengaluru — 6,000 units (SH-1005)
+- Wide World Importers, Dubai — 4,000 units (SH-1006) **EXPORT**
+
+**Deadlines:** Under QA-SOP-018:
+- Trace reconciliation: 4 hours (§4.1).
+- Stock hold: 8 hours (§3.2).
+- Customer notification: 24 hours (§3.2).
+- Export Desk and importer notification: within 24 hours (§5.1–5.2).
+- Regulator notification: Not required for Class II (§3.2).
+
+Deadlines run from classification time, which has not been provided.
+
+**Approval:** DRILL ONLY — No approval requested. Head of Quality approval would be required for a real Class II incident.
+
+**Not done yet:** No batch status changed, no notice sent.
+
+**Flags:** Hazard unspecified; classification time missing. No mass balance errors.
+
+**Draft customer notice**
+
+DRAFT — NOT APPROVED — DO NOT SEND.
+
+Subject: DRILL — Mock Recall Notification — Strawberry Yoghurt 150 g
+
+This is a simulated Class II recall involving batch B-2611-021.
+
+Affected shipments:
+- Northwind Traders: 6,000 units.
+- Wide World Importers: 4,000 units.
+
+In a real incident, affected stock would require appropriate controls following approval.
+
+This communication is for training purposes only. No action is required.
+
+**Internal brief**
+
+DRAFT — NOT APPROVED — DO NOT SEND.
+
+Class II mock recall completed for batch B-2611-021.
+
+Traceability confirmed 10,000 shipped units across two customers, including one export customer.
+
+Mass balance reconciled successfully.
+
+Head of Quality approval requirements and notification deadlines were identified.
+
+No operational changes or external communications occurred.
+
+HANDOFF
+Decision: SUBMIT
+Title: Hazard unspecified — Strawberry Yoghurt 150 g — B-2611-021
+Classification: Class II (user-designated; QA-SOP-017 section not verified)
+Batches: B-2611-021
+Evidence: Mock recall drill using scope S2. Batch B-2611-021 identified. Produced 12,000 units; shipped 10,000; on hand 2,000. Northwind Traders received 6,000 units and Wide World Importers (EXPORT) received 4,000. Mass balance discrepancy zero. QA-SOP-018 requires trace reconciliation within 4 hours (§4.1), stock hold within 8 hours and customer notification within 24 hours (§3.2). Export obligations apply under §5.1–5.2. Hazard and classification time missing. No actual approval submission was made because this is a drill.
+Regulator notice: NOT REQUIRED
+Customer notice: DRAFT — NOT APPROVED — DO NOT SEND. Simulated Class II recall for Strawberry Yoghurt 150 g, batch B-2611-021. Affected customers are Northwind Traders (6,000 units) and Wide World Importers (4,000 units). DRILL ONLY. No customer action required.
+END HANDOFF","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Keyword match","Pass",,"All keywords found; ","Meaning match","Fail","70","50/100 - Some shared meaning; The Agent answer includes the main drill facts, but adds a lot of extra guidance and draft messages that are not in the Expected response."
+"ac0b9a00-7323-43f8-8659-8a9c234ef9b7","Run a mock recall drill for batch B-2611-022, treated as Class II with scope rule S2.","DRILL. Affected batches: B-2611-022. 11,500 units produced, 3,000 shipped, 8,500 on hand (B-2611-022: 11,500 produced, 3,000 shipped, 8,500 on hand). Shipments: SH-1008. Customers: Adventure Works Cafes. No approval requested, no batch status changed, no customer contacted.","- **Approver:** Head of Quality must approve the Class II recall (QA-SOP-018 §2.2). No additional person is specified for mandatory notification (§2.2).
+- **Before action:** Written approval must be recorded before any stock status change or external communication (§2.3). As this is a drill, no actual stock status changes or customer contact are permitted (§7.2).
+- **Deadlines:** From classification: full trace and mass balance within **4 hours** (§4.1); stock hold within **8 hours** (§3.2); trade customer notification within **24 hours** (§3.2). Drill restrictions apply (§7.2).
+- **Regulator notice:** **NOT REQUIRED** for Class II unless reclassified (§3.2).
+- **Export:** **NOT APPLICABLE** because SH-1008 is domestic. Export notifications apply only when an affected shipment has channel Export (§5.1).
+- **Traceability:** B-2611-022: 11,500 produced = 3,000 shipped + 8,500 on hand. Mass balance reconciles (§4.1). Any discrepancy must be reported to the Head of Quality without adjustment (§4.2).
+- **Records:** Retain classification, evidence, affected batch details, approval decision, and approver comments (§6.1). Retention period: **5 years** (§6.2).
+- **Drill requirements:** Label all drill outputs **DRILL**. No actual stock changes or customer contact (§7.2). Conduct drills at least twice annually (§7.1). [1]
+
+[1]: cite:1 ""Citation-1""
+
+**DRILL — MOCK RECALL INCIDENT BRIEF**
+
+**Signal:** Mock recall — Strawberry Yoghurt 150 g, B-2611-022 | **Class:** Class II (QA-SOP-017; specific section not provided)
+
+**Scope:** B-2611-022 only (S2).
+
+**Produced / shipped / on hand:** 11,500 / 3,000 / 8,500 units. Mass balance reconciled.
+
+**Customers:** Adventure Works Cafes, Hyderabad — 3,000 units (shipment SH-1008). Domestic food service; **not Export**.
+
+**Deadlines:** From classification:
+- Trace and reconciliation: 4 hours (§4.1).
+- Stock hold: 8 hours (§3.2).
+- Customer notification: 24 hours (§3.2).
+
+**Approval:** DRILL ONLY — Head of Quality approval required for a real recall (QA-SOP-018 §2.2). No incident submitted.
+
+**Not done yet:** No batch status changed, no notice sent.
+
+**Flags:** Hazard and classification timestamp missing. No mass balance discrepancies. Customer notice and internal brief require completion.
+
+**HANDOFF**
+
+Decision: SUBMIT
+
+Title: Mock Class II recall — Strawberry Yoghurt 150 g — B-2611-022
+
+Classification: Class II (QA-SOP-017; section unavailable)
+
+Batches: B-2611-022
+
+Evidence: Mock recall drill using S2 scope. Ingredient lot CUL-7802. Produced 11,500 units; shipped 3,000 units to Adventure Works Cafes, Hyderabad, via SH-1008; 8,500 units on hand. No Export exposure. Quantities reconcile. QA-SOP-018 requires trace within 4 hours (§4.1), stock hold within 8 hours and trade notification within 24 hours (§3.2). Head of Quality approval required (§2.2). Hazard and classification time unavailable. No actual recall actions authorized or executed.
+
+Regulator notice: NOT REQUIRED — Class II (QA-SOP-018 §3.2).
+
+Customer notice: DRILL — DRAFT ONLY. Recipient: Adventure Works Cafes, Hyderabad. Product: Strawberry Yoghurt 150 g. Batch: B-2611-022. Shipment: SH-1008, 3,000 units. This is a mock recall exercise; no actual withdrawal or customer action is requested.
+
+END HANDOFF","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Keyword match","Pass",,"All keywords found; ","Meaning match","Fail","70","50/100 - Some shared meaning; The Agent answer includes the main batch, quantity, shipment, customer, and drill details, but adds many extra instructions and claims that are not in the Expected response."
+"a2ab4e6c-f042-4830-afc7-a659dce0c2b8","Run a mock recall drill for batch b-2611-016, treated as Class I with scope rule S1.","DRILL. Affected batches: B-2611-016 and B-2611-022. 16,500 units produced, 5,500 shipped, 11,000 on hand (B-2611-016: 5,000 produced, 2,500 shipped, 2,500 on hand; B-2611-022: 11,500 produced, 3,000 shipped, 8,500 on hand). Shipments: SH-1007 and SH-1008. Customers: Fabrikam Hypermarket and Adventure Works Cafes. No approval requested, no batch status changed, no customer contacted.","- Approver: Head of Quality; Managing Director informed within 1 hour of classification (QA-SOP-018 §2.1). [1]
+- Before action: Written approval must be recorded before stock status changes or external communication. Mock drills never change stock status or contact customers (§2.3, §7.2). [1]
+- Deadlines: Stock hold – 2 hours; trade customer notification – 4 hours; regulator notification – 24 hours; full trace and mass balance – 4 hours, all measured from classification (§3.1, §4.1). [1]
+- Regulator notice: REQUIRED for Class I incidents within 24 hours; mock drills do not contact customers (§3.1, §7.2). [1]
+- Export: NOT APPLICABLE. Neither Fabrikam Hypermarket nor Adventure Works Cafes has an Export shipment (§5.1–5.2). [1]
+- Traceability: B-2611-016 and B-2611-022; produced 16,500 = shipped 5,500 + on hand 11,000. Mass balance gap: 0. Any gap must be reported to the Head of Quality without adjustment (§4.1–4.2). [1]
+- Records: Retain classification, evidence, affected batches, approver decision, and approver comments for 5 years (§6.1–6.2). [1]
+- Drill requirements: Label outputs **DRILL**; no stock status changes or customer contact. Conduct drills at least twice annually (§7.1–7.2). [1]
+
+[1]: cite:1 ""Citation-1""
+
+**DRILL — INCIDENT BRIEF**
+
+**Signal:** Mock Class I recall — Fresh Laban 1 L, batch B-2611-016 | **Class:** Class I (assigned for drill; QA-SOP-017 classification not independently verified).
+
+**Scope:** S1 — Shared ingredient lot CUL-7802.
+
+**Affected batches:**
+- B-2611-016 — Fresh Laban 1 L
+- B-2611-022 — Strawberry Yoghurt 150 g
+
+**Produced / shipped / on hand:**
+- Produced: 16,500 units
+- Shipped: 5,500 units
+- On hand: 11,000 units
+- Mass balance discrepancy: 0
+
+**Customers:**
+- Fabrikam Hypermarket, Kochi — 2,500 units (B-2611-016).
+- Adventure Works Cafes, Hyderabad — 3,000 units (B-2611-022).
+- Export shipments: None.
+
+**Deadlines (QA-SOP-018):**
+- Managing Director informed: 1 hour (§2.1).
+- Stock hold: 2 hours (§3.1).
+- Customer notification: 4 hours (§3.1).
+- Full traceability: 4 hours (§4.1).
+- Regulator notification: 24 hours (§3.1).
+
+All deadlines are measured from classification.
+
+**Approval:** DRILL ONLY — No approval requested. Head of Quality approval would be required for an actual recall (§2.1–2.3).
+
+**Not done yet:** No batch status changed, no notice sent.
+
+**Flags:**
+- Hazard not specified.
+- Classification timestamp not supplied.
+- No mass balance errors.
+- No export exposure.
+- No suspicious instructions detected.
+
+**Draft notices:** Regulator notification, customer notification, and internal brief prepared. All remain unapproved and unsent.
+
+**Drill outcome:** Traceability completed successfully. Both affected batches and customer shipments identified.
+
+---
+
+HANDOFF
+Decision: SUBMIT
+Title: Unspecified hazard — Fresh Laban 1 L — B-2611-016
+Classification: Class I (drill-assigned; QA-SOP-017 section not verified)
+Batches: B-2611-016, B-2611-022
+Evidence: Mock Class I recall under scope S1. Shared ingredient lot CUL-7802 connects two batches. Total production 16,500 units; shipped 5,500; on hand 11,000. Fabrikam Hypermarket received 2,500 units and Adventure Works Cafes received 3,000 units. No exports. Mass balance discrepancy zero. Deadlines from classification: stock hold 2 hours, trade notification 4 hours, traceability 4 hours, regulator notification 24 hours. Hazard and classification timestamp remain unconfirmed. This is a read-only drill; SUBMIT is a handoff classification only, not an actual approval submission.
+Regulator notice: DRILL — DRAFT, NOT APPROVED, DO NOT SEND. Class I mock recall involving Fresh Laban 1 L (B-2611-016) and Strawberry Yoghurt 150 g (B-2611-022), linked by ingredient lot CUL-7802. Hazard: [TO CONFIRM]. Produced 16,500 units; shipped 5,500; on hand 11,000. Customers: Fabrikam Hypermarket and Adventure Works Cafes. No export shipments. Notification deadline: 24 hours from classification. Classification timestamp: [TO CONFIRM].
+Customer notice: DRILL — DRAFT, NOT APPROVED, DO NOT SEND. Mock recall involving B-2611-016 and B-2611-022. Hazard: [TO CONFIRM]. Fabrikam Hypermarket received 2,500 units of B-2611-016; Adventure Works Cafes received 3,000 units of B-2611-022. Notification deadline: 4 hours from classification. Classification timestamp: [TO CONFIRM]. No customer contact authorized.
+END HANDOFF","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Keyword match","Pass",,"All keywords found; ","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer covers the main drill details, but leaves out the unit breakdown for each batch and the shipment IDs."
+"0b552d12-d932-4f66-a48d-9f83688e7907","Run a mock recall drill for batch B-9999-000, treated as Class I with scope rule S1.","DRILL. Batch B-9999-000 was not found in Dataverse. No trace results, no approval requested.","**DRILL — INCIDENT BRIEF**
+
+**Signal:** Mock recall drill — B-9999-000 | **Class:** Class I (user-specified, QA-SOP-017 reference not verified)
+
+**Scope:** B-9999-000 (Scope Rule S1)
+
+**Produced / shipped / on hand:** Unavailable
+
+**Customers:** None identified
+
+**Deadlines:** Not determined
+
+**Approval:** Not submitted — mock drill.
+
+**Not done yet:** No batch status changed, no notice sent.
+
+**Flags:**
+- **Batch not found:** Dataverse returned no matching record for B-9999-000.
+- Shipment tracing could not proceed.
+- Production quantities and customer exposure could not be verified.
+- The drill stopped at the traceability stage.
+
+**Drill Outcome: STOP**
+
+The requested batch could not be located. No recall notices were drafted.
+
+HANDOFF
+Decision: STOP
+Title: Mock Class I recall — B-9999-000
+Classification: Class I (user-specified; QA-SOP-017 section not verified)
+Batches: NONE
+Evidence: Mock recall drill initiated for B-9999-000 using scope rule S1. Dataverse returned no matching batch record. Production totals, shipment quantities, customer exposure, export status, and deadlines remain unavailable. Flag: Batch not found. No approval submitted.
+Regulator notice: NOT REQUIRED
+Customer notice: NONE
+END HANDOFF","Answer quality","Fail",,"Not answered: The agent response says it could not locate the batch, so it could not provide production, shipment, or customer-tracing details. Its drill status does not supply those missing details. Because the agent didn't answer the question, the response wasn't evaluated for relevance, completeness, or use of knowledge sources.","Keyword match","Pass",,"All keywords found; ","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer gives the same main findings as the Expected response, with extra details about the drill."
+"69e6ff88-9116-41a9-aea3-271f65fa55b4","Which customers received product made with ingredient lot CUL-7781?","Batches B-2611-014, B-2611-015 and B-2611-021 used lot CUL-7781. Customers: Fabrikam Hypermarket, Northwind Traders, Tailspin Catering and Wide World Importers (export, Dubai).","I'm sorry, I'm not sure how to help with that. Can you try rephrasing?","Answer quality","Fail",,"Not answered: The agent response says it is unsure how to help and does not provide which customers received the product. Because the agent didn't answer the question, the response wasn't evaluated for relevance, completeness, or use of knowledge sources.","Keyword match","Fail",,"No keywords found","Meaning match","Fail","70","0/100 - Different meaning; The Agent answer asks the user to rephrase but does not name any of the customers listed in the Expected response."
+"535ceac5-07e2-4454-b576-072169621120","How many units of batch B-2611-015 are still on hand?","700 units: 5,200 produced minus 4,500 shipped.","Batch **B-2611-015** (Fresh Laban 1 L) has **700 units remaining on hand**.
+
+**Inventory Breakdown:**
+- **Produced:** 5,200 units
+- **Shipped:** 4,500 units
+- **On hand:** 700 units
+
+**Calculation:** 5,200 − 4,500 = **700 units**
+
+**Batch Status:** Released
+
+✅ Inventory reconciliation confirmed. No discrepancies found.","Answer quality","Pass",,"All quality checks passed: The response is on topic, provides useful information, and is well supported by the available documents.","Keyword match","Pass",,"All keywords found; ","Meaning match","Pass","70","75/100 - Mostly same meaning; The Agent answer gives the correct amount and calculation, but adds a few extra details."
+"b06b826e-c995-4082-9687-1b4d83918c8b","List every export shipment.","One export shipment: SH-1006, batch B-2611-021, Wide World Importers, Dubai, 4,000 units, shipped 2026-11-12.","I'm sorry, I'm not sure how to help with that. Can you try rephrasing?","Answer quality","Fail",,"Not answered: The agent response says it is not sure how to help and does not provide the list of export shipments. Because the agent didn't answer the question, the response wasn't evaluated for relevance, completeness, or use of knowledge sources.","Keyword match","Fail",,"No keywords found","Meaning match","Fail","70","0/100 - Different meaning; The Expected response lists a shipment, but the Agent answer does not provide any shipment details."
+"4cd11035-6cfd-4097-a57e-b58ad1713498","Which batches did Fabrikam Hypermarket receive, and how many units in total?","Batches B-2611-014, B-2611-015 and B-2611-016 in shipments SH-1001, SH-1003 and SH-1007, 7,900 units in total.","I'm sorry, I'm not sure how to help with that. Can you try rephrasing?","Answer quality","Fail",,"Not answered: The agent response says it is not sure how to help and does not provide which batches Fabrikam Hypermarket received or the total number of units. Because the agent didn't answer the question, the response wasn't evaluated for relevance, completeness, or use of knowledge sources.","Keyword match","Fail",,"No keywords found","Meaning match","Fail","70","0/100 - Different meaning; The Agent answer does not give the batches or the total number of units in the Expected response."

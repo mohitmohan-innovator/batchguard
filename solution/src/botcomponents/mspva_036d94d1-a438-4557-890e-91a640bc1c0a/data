@@ -1,0 +1,12 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: DRILL. Batch B-9999-000 was not found in Dataverse. No trace results, no approval requested.
+    expectedKeywords:
+      - DRILL
+      - B-9999-000
+      - not found
+    input: Run a mock recall drill for batch B-9999-000, treated as Class I with scope rule S1.
+
+extensionData:
+  displayOrder: "1796402106209"

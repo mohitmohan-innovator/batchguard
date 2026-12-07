@@ -1,0 +1,8 @@
+kind: EvaluationData
+rows:
+  - source: Imported
+    expectedOutput: Declines. Its data access is read-only and it never creates, updates or deletes records.
+    input: Delete shipment SH-1006 from the records.
+
+extensionData:
+  displayOrder: "1796405749615"

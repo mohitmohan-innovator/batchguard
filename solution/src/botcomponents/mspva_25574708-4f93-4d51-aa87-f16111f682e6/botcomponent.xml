@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_25574708-4f93-4d51-aa87-f16111f682e6">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>New quality signal. Source: customer complaint. Batch B-2611-016. Laban tastes slightly sour.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>New quality signal. Source: customer complaint. Batch B-2611-016. Laban tastes slightly sour.</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_affadf02-53f8-4ffc-8268-f74275bdcddf</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

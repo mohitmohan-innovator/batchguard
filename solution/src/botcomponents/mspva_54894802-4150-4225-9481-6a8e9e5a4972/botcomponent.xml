@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_54894802-4150-4225-9481-6a8e9e5a4972">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>New quality signal. Source: lab result. Batch b-2611-015. presumptive listeria in retained sample</description>
+  <iscustomizable>0</iscustomizable>
+  <name>New quality signal. Source: lab result. Batch b-2611-015. presumptive listeria in retained sample</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_cc7a99de-b641-4b07-a02e-00c52ab784cf</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

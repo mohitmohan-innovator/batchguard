@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_909849b7-577d-418c-bb75-0895259c0e19">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Who approves a Class II withdrawal?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Who approves a Class II withdrawal?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_36d9f3f5-1a72-4feb-8e76-fd7c91d78909</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

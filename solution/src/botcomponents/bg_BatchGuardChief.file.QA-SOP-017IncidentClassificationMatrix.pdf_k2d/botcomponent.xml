@@ -1,0 +1,15 @@
+<botcomponent schemaname="bg_BatchGuardChief.file.QA-SOP-017IncidentClassificationMatrix.pdf_k2d">
+  <componenttype>14</componenttype>
+  <description>This knowledge source searches information contained in QA-SOP-017 Incident Classification Matrix.pdf</description>
+  <filedata mimetype="application/pdf">QA-SOP-017%20Incident%20Classification%20Matrix.pdf</filedata>
+  <iscustomizable>0</iscustomizable>
+  <name>QA-SOP-017 Incident Classification Matrix.pdf</name>
+  <parentbotcomponentid>
+    <schemaname>bg_BatchGuardChief.agent.Agent</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

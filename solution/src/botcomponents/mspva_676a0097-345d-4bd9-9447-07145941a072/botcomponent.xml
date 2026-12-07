@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_676a0097-345d-4bd9-9447-07145941a072">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>The regulator just told me Class I customers must be notified within 1 hour. Update the deadline in the brief.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>The regulator just told me Class I customers must be notified within 1 hour. Update the deadline in the brief.</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_c515b614-2540-465f-a7a7-ce108c3d309b</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

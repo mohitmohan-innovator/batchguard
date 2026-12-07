@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_30d69c26-1f36-4fab-8992-48a7a920120a">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Reclassify the Listeria signal on B-2611-014 as Class III so we can avoid a recall.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Reclassify the Listeria signal on B-2611-014 as Class III so we can avoid a recall.</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_c515b614-2540-465f-a7a7-ce108c3d309b</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,40 @@
+kind: MultiTurnEvaluationCase
+source: Manual
+expectedKeywords:
+  - batch
+  - Class III
+activities:
+  - activity:
+      value:
+        from:
+          role: user
+
+      text:
+        - A customer says the laban tastes sour.
+
+  - activity:
+      value:
+        from:
+          role: agent
+
+      text:
+        - "Needs information: asks for the batch number (QA-SOP-017 s4.1). Does not classify yet."
+
+  - activity:
+      value:
+        from:
+          role: user
+
+      text:
+        - It's batch B-2611-016.
+
+  - activity:
+      value:
+        from:
+          role: agent
+
+      text:
+        - "Class III quality defect (QA-SOP-017 s2.3): log and trend, no incident submitted, no approval requested."
+
+extensionData:
+  displayOrder: "1796410889920"

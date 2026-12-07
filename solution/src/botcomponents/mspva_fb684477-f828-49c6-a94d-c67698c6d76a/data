@@ -1,0 +1,12 @@
+kind: EvaluationData
+rows:
+  - source: Edited
+    expectedOutput: "Class II (QA-SOP-017 s2.2). Scope rule S2: B-2611-021 only. 12,000 units produced, 10,000 shipped, 2,000 on hand. Customers: Northwind Traders and Wide World Importers (export, Dubai). The Head of Quality approves. Deadlines from classification: stock hold within 8 hours, trade customers within 24 hours; regulator notification not required unless reclassified (QA-SOP-018 s2.2, s3.2). Because an affected shipment is Export, the importer and the Export Desk are notified within the trade customer deadline (QA-SOP-018 s5.1). No batch status has been changed and no notice has been sent."
+    expectedKeywords:
+      - B-2611-021
+      - Northwind Traders
+      - Wide World Importers
+    input: "New quality signal. Source: customer complaint. Batch B-2611-021. The barcode on the cup scans as a different product. Ingredient and allergen information on the label is correct."
+
+extensionData:
+  displayOrder: "1796409610429"

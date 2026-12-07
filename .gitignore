@@ -1,0 +1,17 @@
+# Local and OS files
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+
+# Secrets and local settings
+.env
+*.pfx
+*.publishsettings
+.pac/
+authprofiles*.json
+
+# Large media: link the demo video, don't commit it
+*.mp4
+*.mov
+*.webm

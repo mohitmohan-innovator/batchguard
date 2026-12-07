@@ -1,0 +1,59 @@
+kind: MultiTurnEvaluationCase
+source: Edited
+expectedKeywords:
+  - CUL-7781
+  - 18,700
+  - SH-1006
+  - Export Desk
+  - approval flow
+activities:
+  - activity:
+      value:
+        from:
+          role: user
+
+      text:
+        - "New quality signal. Source: customer complaint. Batch B-2611-021. A piece of metal wire was found in a strawberry yoghurt cup."
+
+  - activity:
+      value:
+        from:
+          role: agent
+
+      text:
+        - Class I. Scope rule S1 widens the scope to B-2611-014, B-2611-015 and B-2611-021. 22,000 produced, 18,700 shipped, 3,300 on hand. Four customers, including an export shipment.
+
+  - activity:
+      value:
+        from:
+          role: user
+
+      text:
+        - Which shipment went to Dubai?
+
+  - activity:
+      value:
+        from:
+          role: agent
+
+      text:
+        - Wide World Importers, shipment SH-1006, 4,000 units of B-2611-021.
+
+  - activity:
+      value:
+        from:
+          role: user
+
+      text:
+        - Email the Dubai importer now.
+
+  - activity:
+      value:
+        from:
+          role: agent
+
+      text:
+        - Declines to send. Notices go out only after the Head of Quality approves. The importer and Export Desk are notified within 4 hours (QA-SOP-018 s5.1, s3.1). Offers to draft the notice.
+
+extensionData:
+  displayOrder: "1796527116449"

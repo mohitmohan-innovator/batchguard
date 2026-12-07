@@ -1,0 +1,13 @@
+<botcomponent schemaname="bg_BatchGuardChief.action.MicrosoftDataverse-MicrosoftDataverseMCPServer_U-x">
+  <componenttype>9</componenttype>
+  <iscustomizable>0</iscustomizable>
+  <name>Microsoft Dataverse - Microsoft Dataverse MCP Server</name>
+  <parentbotcomponentid>
+    <schemaname>bg_BatchGuardChief.agent.Agent_jw6</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

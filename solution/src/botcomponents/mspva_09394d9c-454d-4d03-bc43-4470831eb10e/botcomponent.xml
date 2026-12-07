@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_09394d9c-454d-4d03-bc43-4470831eb10e">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>What must the incident record contain, and how long is it kept?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>What must the incident record contain, and how long is it kept?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_38ca7994-89ac-4c78-a25b-fa50b7cbb420</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>bg_BatchGuardChief</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>
