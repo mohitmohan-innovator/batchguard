@@ -11,7 +11,7 @@ Submitted to the Microsoft Agent-a-thon, Level 2 (Maker).
 > **Technical architecture:** [BatchGuard Technical Architecture.docx](/docs/BatchGuard%20Technical%20Architecture.docx)
 
 ![BatchGuard solution architecture](/docs/BatchGuard%20Solution%20Architecture.png)
-
+![BatchGuard Interface](/docs/BatchGuard%20M365%20Copilot%20Interface.png)
 ## What it does
 
 | Scenario | Result |
