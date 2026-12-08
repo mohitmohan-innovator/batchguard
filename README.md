@@ -2,7 +2,7 @@
 
 **Multi-agent food-safety incident response, built in Microsoft Copilot Studio and Dataverse.**
 
-A positive Listeria result on one batch of laban is rarely about one batch. The culture lot used in that batch went into two others, one of them a strawberry yoghurt shipped to an importer in Dubai. Working that out, counting what left the warehouse and what is still on site, checking who must approve the recall and how many hours are left on each deadline, then drafting the notices, usually takes several people most of a morning.
+A positive Listeria result on one batch of Laban is rarely about one batch. The culture lot used in that batch went into two others, one of them a strawberry yoghurt shipped to an importer in Dubai. Working that out, counting what left the warehouse and what is still on site, checking who must approve the recall and how many hours are left on each deadline, then drafting the notices, usually takes several people most of a morning.
 
 BatchGuard does the investigation in minutes and leaves the decision to a person. A quality signal lands in Dataverse and the orchestrator agent starts on its own. Specialist agents classify the hazard, trace every batch that shares an ingredient lot, reconcile the mass balance and draft the regulator and customer notices. The package goes to the Head of Quality as one approval request. **No batch is put on hold and no customer is contacted until that person approves.**
 
