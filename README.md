@@ -1,6 +1,6 @@
 # BatchGuard
 
-**Multi-agent food-safety incident response, built in Microsoft Copilot Studio and Dataverse.**
+**Multi-agent food-safety incident response, built in Microsoft Copilot Studio and Dataverse**
 
 A positive Listeria result on one batch of Laban is rarely about one batch. The culture lot used in that batch went into two others, one of them a strawberry yoghurt shipped to an importer in Dubai. Working that out, counting what left the warehouse and what is still on site, checking who must approve the recall and how many hours are left on each deadline, then drafting the notices, usually takes several people most of a morning.
 
